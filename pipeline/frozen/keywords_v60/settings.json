@@ -1,0 +1,132 @@
+{
+ "specter2 production 0": {
+  "epochs": 3,
+  "clip": 1.0,
+  "inner_nll": 1.3788288831710815
+ },
+ "specter2 production 1": {
+  "epochs": 5,
+  "clip": null,
+  "inner_nll": 1.3065935373306274
+ },
+ "specter2 production 2": {
+  "epochs": 5,
+  "clip": null,
+  "inner_nll": 1.3525997400283813
+ },
+ "specter2 old 0": {
+  "epochs": 5,
+  "clip": null,
+  "inner_nll": 1.356726050376892
+ },
+ "specter2 old 1": {
+  "epochs": 4,
+  "clip": null,
+  "inner_nll": 1.3637163639068604
+ },
+ "specter2 old 2": {
+  "epochs": 4,
+  "clip": null,
+  "inner_nll": 1.3497406244277954
+ },
+ "specter2 fresh 0": {
+  "epochs": 3,
+  "clip": null,
+  "inner_nll": 1.4088906049728394
+ },
+ "specter2 fresh 1": {
+  "epochs": 5,
+  "clip": null,
+  "inner_nll": 1.3393913507461548
+ },
+ "specter2 fresh 2": {
+  "epochs": 4,
+  "clip": null,
+  "inner_nll": 1.3984882831573486
+ },
+ "specter2 third 0": {
+  "epochs": 5,
+  "clip": null,
+  "inner_nll": 1.3259186744689941
+ },
+ "specter2 third 1": {
+  "epochs": 4,
+  "clip": null,
+  "inner_nll": 1.3633583784103394
+ },
+ "specter2 third 2": {
+  "epochs": 4,
+  "clip": null,
+  "inner_nll": 1.3514955043792725
+ },
+ "specter2 test -1": {
+  "epochs": 3,
+  "clip": null,
+  "inner_nll": 1.3698316812515259
+ },
+ "qwen production 0": {
+  "epochs": 2,
+  "clip": null,
+  "inner_nll": 1.3425554037094116
+ },
+ "qwen production 1": {
+  "epochs": 2,
+  "clip": null,
+  "inner_nll": 1.3269290924072266
+ },
+ "qwen production 2": {
+  "epochs": 2,
+  "clip": null,
+  "inner_nll": 1.3769623041152954
+ },
+ "qwen old 0": {
+  "epochs": 3,
+  "clip": 1.0,
+  "inner_nll": 1.3854821920394897
+ },
+ "qwen old 1": {
+  "epochs": 2,
+  "clip": 1.0,
+  "inner_nll": 1.373437523841858
+ },
+ "qwen old 2": {
+  "epochs": 3,
+  "clip": null,
+  "inner_nll": 1.3317453861236572
+ },
+ "qwen fresh 0": {
+  "epochs": 2,
+  "clip": null,
+  "inner_nll": 1.4046320915222168
+ },
+ "qwen fresh 1": {
+  "epochs": 3,
+  "clip": 1.0,
+  "inner_nll": 1.3244441747665405
+ },
+ "qwen fresh 2": {
+  "epochs": 3,
+  "clip": null,
+  "inner_nll": 1.3848156929016113
+ },
+ "qwen third 0": {
+  "epochs": 3,
+  "clip": null,
+  "inner_nll": 1.379067301750183
+ },
+ "qwen third 1": {
+  "epochs": 3,
+  "clip": null,
+  "inner_nll": 1.370485782623291
+ },
+ "qwen third 2": {
+  "epochs": 3,
+  "clip": null,
+  "inner_nll": 1.3363347053527832
+ },
+ "qwen test -1": {
+  "epochs": 2,
+  "clip": null,
+  "inner_nll": 1.3559086322784424
+ }
+}

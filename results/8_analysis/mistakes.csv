@@ -1,0 +1,31 @@
+id,venue,year,label,P_read,expected_gain,title,kind
+1045,kr,2019,5,0.12955377995967865,0.09340915459324606,"Artificial Intelligence in Medicine: Knowledge Representation and Transparent and Explainable Systems - AIME 2019 International Workshops, KR4HC/ProHealth and TEAAM, Poznan, Poland, June 26-29, 2019, Revised Selected Papers",bỏ sót bài mức 4–5
+2521,lics,2022,4,0.17372886836528778,0.07352431741310284,Curry and Howard Meet Borel.,bỏ sót bài mức 4–5
+2271,cav,2016,4,0.2641678601503372,0.11407842836342752,Liveness of Randomised Parameterised Systems under Arbitrary Schedulers.,bỏ sót bài mức 4–5
+1942,cav,2020,4,0.3056865781545639,0.14674204878974706,Collaborative Collision Avoidance for CAVs in Unpredictable Scenarios.,bỏ sót bài mức 4–5
+162,iclp,2023,4,0.30690842866897583,0.12976480170618743,Recursive Aggregates as Intensional Functions.,bỏ sót bài mức 4–5
+1684,cav,2022,4,0.34685662388801575,0.13959051889833063,Distilling Constraints in Zero-Knowledge Protocols.,bỏ sót bài mức 4–5
+1073,kr,2018,5,0.35993877053260803,0.16589707997627556,Better Eager Than Lazy? How Agent Types Impact the Successfulness of Implicit Coordination.,bỏ sót bài mức 4–5
+2516,lics,2022,4,0.3876943290233612,0.16918637533672154,"Reasonable Space for the λ-Calculus, Logarithmically.",bỏ sót bài mức 4–5
+2758,lics,2019,4,0.38846518099308014,0.18200781277846545,Topology is relevant (in a dichotomy conjecture for infinite-domain constraint satisfaction problems).,bỏ sót bài mức 4–5
+2731,lics,2020,4,0.40945469588041306,0.17655139090493321,Extended Kripke lemma and decidability for hypersequent substructural logics.,bỏ sót bài mức 4–5
+1344,lpnmr,2022,4,0.41319234669208527,0.22101058019325137,QMaxSATpb: A Certified MaxSAT Solver.,bỏ sót bài mức 4–5
+2605,lics,2021,4,0.4240226298570633,0.22225638024974614,Higher Lenses.,bỏ sót bài mức 4–5
+366,iclp,2019,4,0.4333532303571701,0.2118642235873267,Google vs IBM: A Constraint Solving Challenge on the Job-Shop Scheduling Problem.,bỏ sót bài mức 4–5
+1041,kr,2019,4,0.4624113142490387,0.22672757296822965,Intelligent Clustering as a Means to Improve K-means Based Horizontal Attacks.,bỏ sót bài mức 4–5
+1689,cav,2022,4,0.46858856081962585,0.2459351746365428,SMT-Based Translation Validation for Machine Learning Compiler.,bỏ sót bài mức 4–5
+174,iclp,2023,1,0.9836948066949844,0.8346041180193424,Argument analysis using Answer Set Programming and Semantics-guided Large Language Models.,gợi ý nhầm bài mức 1
+158,iclp,2023,1,0.9826183766126633,0.8250033329240978,Geometric reasoning on the Traveling Salesperson Problem: comparing Answer Set Programming and Constraint Logic Programming Approaches.,gợi ý nhầm bài mức 1
+109,iclp,2024,1,0.9729067981243134,0.882680679904297,On Teaching Logic Programming in the Era of Generative AI.,gợi ý nhầm bài mức 1
+206,iclp,2023,1,0.9641738533973694,0.7654868103563786,Explainable and Trustworthy Traffic Sign Detection for Safe Autonomous Driving: An Inductive Logic Programming Approach.,gợi ý nhầm bài mức 1
+217,iclp,2022,1,0.9628127366304398,0.7750583253800869,Epistemic Logic Programs: a Novel Perspective and Some Extensions.,gợi ý nhầm bài mức 1
+622,kr,2024,1,0.9615686386823654,0.7813122970983386,Explaining Decisions in ML Models: A Parameterized Complexity Analysis.,gợi ý nhầm bài mức 1
+376,iclp,2019,1,0.9575291275978088,0.724905357696116,Conversational AI : Open Domain Question Answering and Commonsense Reasoning.,gợi ý nhầm bài mức 1
+344,iclp,2020,1,0.9502045065164566,0.7311426568776369,Logic Programming and Machine Ethics.,gợi ý nhầm bài mức 1
+1763,cav,2021,1,0.9483525902032852,0.7045464203692973,PAYNT: A Tool for Inductive Synthesis of Probabilistic Programs.,gợi ý nhầm bài mức 1
+479,kr,2025,1,0.9472888857126236,0.6926130596548319,FastFound: Easing the ASP Bottleneck via Predicate-Decoupled Grounding.,gợi ý nhầm bài mức 1
+524,kr,2025,1,0.9406006634235382,0.599281894043088,A Planning Compilation to Reason About Goal Achievement at Planning Time.,gợi ý nhầm bài mức 1
+2678,lics,2020,1,0.932331845164299,0.6173925399780273,Space-efficient Query Evaluation over Probabilistic Event Streams.,gợi ý nhầm bài mức 1
+184,iclp,2023,1,0.9320014417171478,0.7149089737795293,ABA Learning via ASP.,gợi ý nhầm bài mức 1
+608,kr,2024,1,0.9309735745191574,0.7271110247820616,LAD-based Feature Selection for Optimal Decision Trees and Other Classifiers.,gợi ý nhầm bài mức 1
+639,kr,2024,1,0.9291806221008301,0.7056472068652511,MTLearn: Extracting Temporal Rules Using Datalog Rule Learners.,gợi ý nhầm bài mức 1

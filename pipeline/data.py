@@ -1,4 +1,4 @@
-"""Raw competition data -> cleaned records, publication groups, folds and the 84 read-head features."""
+"""Raw competition data -> cleaned records, publication groups, group folds and simple per-paper columns."""
 import csv
 import html
 import io
@@ -15,59 +15,6 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 DATA_ZIP = ROOT / 'data/assignment-data-mining-261.zip'
 ABSTRACTS = ROOT / 'data/abstracts_collected.csv'
-
-# Fixed keyword flags, applied separately to title and abstract.
-RULES = {
-    'type': {
-        'collection': '\\b(?:proceedings|revised selected papers|international workshops?)\\b',
-        'survey': '\\b(?:survey|systematic review|literature review|overview)\\b',
-        'invited': '\\b(?:invited talk|keynote|invited paper)\\b',
-        'short': '\\b(?:extended abstract|short paper|poster|demonstration)\\b',
-    },
-    'problem': {
-        'verification': '\\b(?:verif(?:y|ication)|model checking|soundness|correctness|termination|reachability)\\b',
-        'inference': '\\b(?:inference|entailment|reasoning|query answering|deduction)\\b',
-        'learning': '\\b(?:learning|classification|prediction|clustering|recognition)\\b',
-        'planning': '\\b(?:planning|scheduling|coordination|decision making|control synthesis)\\b',
-        'explanation': '\\b(?:explainab\\w*|interpretab\\w*|explanations?|transparency)\\b',
-        'optimization': '\\b(?:optimization|optimisation|maxsat|minimi[sz]ation|constraint solving)\\b',
-        'semantics': '\\b(?:semantics|expressiveness|equivalence|bisimulation|definability)\\b',
-        'complexity': '\\b(?:complexity|decidability|undecidability|lower bounds?|upper bounds?)\\b',
-    },
-    'method': {
-        'logic_programming': '\\b(?:logic programming|logic programs?|answer set(?:s| programming)?|datalog|prolog|ASP)\\b',
-        'inductive_logic': '\\b(?:inductive logic programming|ILP)\\b',
-        'epistemic': '\\b(?:epistemic|world views?|possible worlds?)\\b',
-        'argumentation': '\\b(?:argumentation|assumption.based arguments?)\\b',
-        'temporal_logic': '\\b(?:temporal logic|linear temporal|LTL|CTL|metric temporal)\\b',
-        'sat_smt': '\\b(?:SAT|SMT|satisfiability|satisfiability modulo theories)\\b',
-        'automata_nets': '\\b(?:automata|automaton|Petri nets?|workflow nets?|reset nets?)\\b',
-        'type_theory': '\\b(?:type theory|type systems?|dependent types?|lambda calculus|typed)\\b',
-        'neural': '\\b(?:neural|deep learning|transformers?|large language models?|LLMs?)\\b',
-        'probabilistic': '\\b(?:probabilistic|Bayesian|stochastic|Markov)\\b',
-        'abstract_interpretation': '\\b(?:abstract interpretation|static analysis|program analysis)\\b',
-        'causal': '\\b(?:causal|causality|counterfactuals?)\\b',
-    },
-    'contribution': {
-        'algorithm': '\\b(?:algorithms?|procedures?|computational methods?)\\b',
-        'tool': '\\b(?:tools?|solvers?|implementation|implemented|prototype|software|system description)\\b',
-        'theory': '\\b(?:theorems?|proofs?|prove|proven|characteri[sz]ation|formal foundations?)\\b',
-        'empirical': '\\b(?:experiments?|experimental|empirical|benchmarks?|evaluation|case stud(?:y|ies))\\b',
-        'dataset': '\\b(?:datasets?|corpus|corpora|data collection)\\b',
-    },
-    'domain': {
-        'health': '\\b(?:medic\\w*|health\\w*|clinical|patients?|diagnos\\w*|diseases?|ICU|antimicrobial|bacterial|viral)\\b',
-        'transport': '\\b(?:vehicles?|driving|traffic|transport\\w*|aerial|autonomous)\\b',
-        'biology': '\\b(?:biolog\\w*|metabolic|genes?|genomic\\w*|proteins?|bioinformatics)\\b',
-        'security': '\\b(?:security|privacy|cryptograph\\w*|attacks?|vulnerabilit\\w*|authentication)\\b',
-        'law': '\\b(?:legal|law|normative|regulations?|compliance|legislation)\\b',
-        'education': '\\b(?:education\\w*|schools?|students?|teaching|curricul\\w*)\\b',
-        'hardware': '\\b(?:hardware|circuits?|processors?|embedded|digital systems?)\\b',
-        'multiagent': '\\b(?:multi.agent|agents?|games?|strategies|strategic)\\b',
-        'databases': '\\b(?:databases?|knowledge graphs?|ontolog\\w*|relational data)\\b',
-        'finance': '\\b(?:financ\\w*|banking|trading|economic\\w*|auctions?)\\b',
-    },
-}
 
 
 def clean(text):
@@ -106,7 +53,7 @@ def load():
         frame = frame.copy()
         frame['raw_title'] = frame.title
         frame['title'] = frame.title.map(clean)
-        # An abstract flagged during identity review belongs to a different record and is dropped.
+        # Abstracts flagged in identity review (source authors or version differ from the record) are not used.
         frame['abstract'] = [('' if meta.loc[i].identity_review_note.strip() else clean(meta.loc[i].abstract)) for i in frame.id]
         out.append(frame)
     return out[0], out[1]
@@ -155,7 +102,7 @@ def group_folds(group, k=3, seed=20261031):
 
 
 def features(frame):
-    """84 columns: venue, year and, for title and abstract, availability, log length and 39 keyword flags."""
+    """Venue, year and, for title and abstract, availability and log word count."""
     rows = []
     for d in frame.to_dict('records'):
         row = {'venue': str(d.get('venue') or 'unknown').strip().lower(), 'year': float(d.get('year') or 0)}
@@ -163,8 +110,5 @@ def features(frame):
             text = str(d.get(field) or '')
             row[f'{field}_available'] = int(bool(text.strip()))
             row[f'{field}_log_words'] = math.log1p(len(text.split()))
-            for block, rules in RULES.items():
-                for name, pattern in rules.items():
-                    row[f'{field}_{block}_{name}'] = int(bool(re.search(pattern, text, re.I)))
         rows.append(row)
     return pd.DataFrame(rows)

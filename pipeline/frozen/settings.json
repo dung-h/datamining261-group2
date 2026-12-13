@@ -2,131 +2,131 @@
  "specter2 production 0": {
   "epochs": 3,
   "clip": 1.0,
-  "inner_nll": 1.3788288831710815
+  "inner_nll": 1.37552011013031
  },
  "specter2 production 1": {
   "epochs": 5,
   "clip": null,
-  "inner_nll": 1.3065935373306274
+  "inner_nll": 1.314249873161316
  },
  "specter2 production 2": {
-  "epochs": 5,
+  "epochs": 6,
   "clip": null,
-  "inner_nll": 1.3525997400283813
+  "inner_nll": 1.3625118732452393
  },
  "specter2 old 0": {
   "epochs": 5,
   "clip": null,
-  "inner_nll": 1.356726050376892
+  "inner_nll": 1.3662207126617432
  },
  "specter2 old 1": {
   "epochs": 4,
   "clip": null,
-  "inner_nll": 1.3637163639068604
+  "inner_nll": 1.362936019897461
  },
  "specter2 old 2": {
   "epochs": 4,
   "clip": null,
-  "inner_nll": 1.3497406244277954
+  "inner_nll": 1.3558932542800903
  },
  "specter2 fresh 0": {
   "epochs": 3,
   "clip": null,
-  "inner_nll": 1.4088906049728394
+  "inner_nll": 1.4075746536254883
  },
  "specter2 fresh 1": {
   "epochs": 5,
   "clip": null,
-  "inner_nll": 1.3393913507461548
+  "inner_nll": 1.3405537605285645
  },
  "specter2 fresh 2": {
   "epochs": 4,
   "clip": null,
-  "inner_nll": 1.3984882831573486
+  "inner_nll": 1.3964762687683105
  },
  "specter2 third 0": {
   "epochs": 5,
   "clip": null,
-  "inner_nll": 1.3259186744689941
+  "inner_nll": 1.3287694454193115
  },
  "specter2 third 1": {
   "epochs": 4,
   "clip": null,
-  "inner_nll": 1.3633583784103394
+  "inner_nll": 1.3716310262680054
  },
  "specter2 third 2": {
   "epochs": 4,
   "clip": null,
-  "inner_nll": 1.3514955043792725
+  "inner_nll": 1.3611570596694946
  },
  "specter2 test -1": {
-  "epochs": 3,
+  "epochs": 4,
   "clip": null,
-  "inner_nll": 1.3698316812515259
+  "inner_nll": 1.371329665184021
  },
  "qwen production 0": {
   "epochs": 2,
-  "clip": null,
-  "inner_nll": 1.3425554037094116
+  "clip": 1.0,
+  "inner_nll": 1.3441044092178345
  },
  "qwen production 1": {
   "epochs": 2,
   "clip": null,
-  "inner_nll": 1.3269290924072266
+  "inner_nll": 1.3245537281036377
  },
  "qwen production 2": {
   "epochs": 2,
   "clip": null,
-  "inner_nll": 1.3769623041152954
+  "inner_nll": 1.3762662410736084
  },
  "qwen old 0": {
   "epochs": 3,
   "clip": 1.0,
-  "inner_nll": 1.3854821920394897
+  "inner_nll": 1.3819060325622559
  },
  "qwen old 1": {
   "epochs": 2,
   "clip": 1.0,
-  "inner_nll": 1.373437523841858
+  "inner_nll": 1.375726342201233
  },
  "qwen old 2": {
   "epochs": 3,
   "clip": null,
-  "inner_nll": 1.3317453861236572
+  "inner_nll": 1.3311207294464111
  },
  "qwen fresh 0": {
   "epochs": 2,
   "clip": null,
-  "inner_nll": 1.4046320915222168
+  "inner_nll": 1.4067071676254272
  },
  "qwen fresh 1": {
   "epochs": 3,
   "clip": 1.0,
-  "inner_nll": 1.3244441747665405
+  "inner_nll": 1.3164641857147217
  },
  "qwen fresh 2": {
   "epochs": 3,
   "clip": null,
-  "inner_nll": 1.3848156929016113
+  "inner_nll": 1.3813529014587402
  },
  "qwen third 0": {
   "epochs": 3,
   "clip": null,
-  "inner_nll": 1.379067301750183
+  "inner_nll": 1.375683069229126
  },
  "qwen third 1": {
   "epochs": 3,
   "clip": null,
-  "inner_nll": 1.370485782623291
+  "inner_nll": 1.3651536703109741
  },
  "qwen third 2": {
   "epochs": 3,
-  "clip": null,
-  "inner_nll": 1.3363347053527832
+  "clip": 1.0,
+  "inner_nll": 1.3367842435836792
  },
  "qwen test -1": {
   "epochs": 2,
   "clip": null,
-  "inner_nll": 1.3559086322784424
+  "inner_nll": 1.3579049110412598
  }
 }

@@ -2,3 +2,5 @@ data/assignment-data-mining-261.zip
 pipeline/runs/
 pipeline/out/
 __pycache__/
+results/1_prepare/papers.csv
+results/7_submit/retrained.csv

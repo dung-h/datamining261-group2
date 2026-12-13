@@ -1,7 +1,7 @@
-"""Network outputs -> submission CSV (CPU, seconds).
+"""Step 7: network outputs -> recommended list -> submission CSV (CPU, seconds).
 
-  python pipeline/submit.py                                    # saved outputs -> pipeline/out/submission.csv
-  python pipeline/submit.py --arrays pipeline/runs/NAME --out pipeline/out/retrained.csv --reference pipeline/out/submission.csv
+  python pipeline/submit.py                                    # saved outputs -> results/7_submit/submission.csv
+  python pipeline/submit.py --arrays pipeline/runs/NAME --out results/7_submit/retrained.csv --reference results/7_submit/submission.csv
 """
 import argparse
 import hashlib
@@ -20,7 +20,7 @@ HERE = Path(__file__).resolve().parent
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--arrays', type=Path, default=HERE / 'frozen')
-    ap.add_argument('--out', type=Path, default=HERE / 'out/submission.csv')
+    ap.add_argument('--out', type=Path, default=HERE.parent / 'results/7_submit/submission.csv')
     ap.add_argument('--reference', type=Path)
     args = ap.parse_args()
     _, test = data.load()

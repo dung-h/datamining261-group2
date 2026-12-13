@@ -1,4 +1,4 @@
-"""Two text encoders and one hurdle head over the five rating levels."""
+"""Two text encoders and one hurdle head over the five rating levels; side inputs from metadata and mined rules."""
 import math
 import os
 
@@ -10,7 +10,7 @@ from torch import nn
 from torch.nn import functional as F
 
 import data
-from model_constants import GAIN
+import patterns
 
 ENCODERS = ('specter2', 'qwen')
 SPECTER = ('allenai/specter2_base', '3447645e1def9117997203454fa4495937bfbd83')
@@ -20,18 +20,29 @@ SEEDS = (20261021, 20261022)
 BATCH, MICRO, MAX_LEN = 32, 16, 128
 # Training length and gradient clipping per encoder, chosen by select_settings.py on all 2,494 labelled papers
 # (see frozen/settings.json). None means no clipping.
-SETTINGS = {'specter2': dict(epochs=3, clip=None), 'qwen': dict(epochs=2, clip=None)}
+SETTINGS = {'specter2': dict(epochs=4, clip=None), 'qwen': dict(epochs=2, clip=None)}
 VENUES = ['cav', 'iclp', 'kr', 'lics', 'lpnmr']
 
 
-def side_inputs(frame):
-    """Venue one-hot, scaled year, and the keyword and length columns of title and abstract (88 numbers)."""
-    venue = np.array([[v == k for k in VENUES] for v in frame.venue], np.float32)
-    year = ((frame.year.astype(float).to_numpy() - 2020) / 5).astype(np.float32)[:, None]
-    f = data.features(frame).drop(columns=['venue', 'year'])
-    f['title_log_words'] /= 3
-    f['abstract_log_words'] /= 5
-    return np.c_[venue, year, f.to_numpy(np.float32)].astype(np.float32)
+def base_inputs(frame):
+    """Venue one-hot, scaled year, and title / abstract availability and scaled log length (10 numbers)."""
+    f = data.features(frame)
+    venue = np.array([[v == k for k in VENUES] for v in f.venue], np.float32)
+    year = ((f.year.to_numpy(float) - 2020) / 5)[:, None]
+    rest = np.c_[f.title_available, f.title_log_words / 3, f.abstract_available, f.abstract_log_words / 5]
+    return np.c_[venue, year, rest].astype(np.float32)
+
+
+def side_inputs(items, base, y, group, fit_rows, query_items, query_base):
+    """Side inputs (10 base + 6 rule features) for the training rows `fit_rows` and for the query papers.
+
+    Rules are mined on fit_rows only; training rows get cross-fitted rule features (patterns.rule_features). Returns a
+    full-length array (rows outside fit_rows are zero and unused) and the query array.
+    """
+    fr, fq = patterns.rule_features([items[i] for i in fit_rows], y[fit_rows], group[fit_rows], query_items)
+    side = np.zeros((len(base), base.shape[1] + fr.shape[1]), np.float32)
+    side[fit_rows] = np.c_[base[fit_rows], fr]
+    return side, np.c_[query_base, fq].astype(np.float32)
 
 
 class Hurdle(nn.Module):

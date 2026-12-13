@@ -1,0 +1,2132 @@
+cls,support,hits,confidence,low_lift,stable,rule
+high,78,68,0.8717948717948718,2.9061527362181767,True,title:answer & abstract:asp
+high,76,66,0.868421052631579,2.882664745892771,True,title:set & abstract:asp
+high,75,65,0.8666666666666667,2.8705025007598115,False,title:answer set & abstract:asp
+high,18,18,1.0,2.8516869582983935,False,title:set programming & abstract:different
+high,17,17,1.0,2.8072083493611304,True,title:answer & abstract:declarative
+high,35,32,0.9142857142857143,2.8041002077384176,True,title:answer & abstract:programs
+high,55,48,0.8727272727272727,2.794975547312742,True,title:answer & year:2019-2022
+high,105,87,0.8285714285714286,2.791022878863562,True,title:set & abstract:programming
+high,91,76,0.8351648351648352,2.7828644779178466,True,title:programming & abstract:answer
+high,63,54,0.8571428571428571,2.7705436093583473,True,title:programming & abstract:asp
+high,16,16,1.0,2.7587998014690673,True,title:answer & abstract:paradigm
+high,16,16,1.0,2.7587998014690673,True,title:set programming & abstract:programs
+high,16,16,1.0,2.7587998014690673,True,title:set programming & abstract:sets
+high,86,71,0.8255813953488372,2.724483204127765,True,title:set programming
+high,86,71,0.8255813953488372,2.724483204127765,False,title:programming & title:set
+high,32,29,0.90625,2.720271729876503,True,title:set & abstract:programs
+high,32,29,0.90625,2.720271729876503,True,title:answer set & abstract:programs
+high,15,15,1.0,2.705916392320162,False,title:set & abstract:declarative
+high,15,15,1.0,2.705916392320162,False,title:answer set & abstract:declarative
+high,21,20,0.9523809523809523,2.705266683277603,True,title:answer & abstract:complex
+high,26,24,0.9230769230769231,2.6902339911614,True,title:answer & abstract:given
+high,91,74,0.8131868131868132,2.6855765226213437,True,title:programming & abstract:set
+high,130,103,0.7923076923076923,2.6836647855288978,True,title:answer
+high,49,42,0.8571428571428571,2.6790334611987565,False,title:answer set & year:2019-2022
+high,20,19,0.95,2.6605787340694023,True,title:answer set & abstract:complex
+high,119,94,0.7899159663865546,2.6529981251861914,True,title:answer set
+high,14,14,1.0,2.647907572898445,False,title:set & abstract:paradigm
+high,14,14,1.0,2.647907572898445,False,title:answer set & abstract:paradigm
+high,14,14,1.0,2.647907572898445,False,title:set programming & abstract:present
+high,14,14,1.0,2.647907572898445,False,title:neural & abstract:work
+high,19,18,0.9473684210526315,2.612434984600837,True,title:programming & abstract:sets
+high,24,22,0.9166666666666666,2.6121872381799722,True,title:answer set & abstract:given
+high,24,22,0.9166666666666666,2.6121872381799722,True,title:answer & venue:lpnmr
+high,46,39,0.8478260869565217,2.611529916933531,False,title:answer & year:>=2023
+high,33,29,0.8787878787878788,2.6053798395210395,False,title:answer & abstract:sets
+high,45,38,0.8444444444444444,2.587356230031241,False,title:answer & abstract:reasoning
+high,28,25,0.8928571428571429,2.586478004898283,True,title:neural & venue:cav
+high,125,96,0.768,2.571119841813568,True,title:set
+high,23,21,0.9130434782608695,2.5692903332422548,True,title:set & abstract:constraints
+high,23,21,0.9130434782608695,2.5692903332422548,True,title:answer set & abstract:constraints
+high,23,21,0.9130434782608695,2.5692903332422548,True,title:answer & abstract:constraints
+high,44,37,0.8409090909090909,2.5622679588454838,False,title:answer set & year:>=2023
+high,18,17,0.9444444444444444,2.560419938652925,True,title:set programming & abstract:constraints
+high,18,17,0.9444444444444444,2.560419938652925,True,title:set programming & abstract:given
+high,35,30,0.8571428571428571,2.534487516994,False,title:answer & abstract:knowledge
+high,22,20,0.9090909090909091,2.5234601164118233,True,title:set & abstract:complex
+high,46,38,0.8260869565217391,2.5145192919824164,False,title:set & year:>=2023
+high,12,12,1.0,2.513213334994674,False,title:set programming & abstract:declarative
+high,12,12,1.0,2.513213334994674,False,title:set programming & abstract:performance
+high,42,35,0.8333333333333334,2.509134450643669,False,title:set & abstract:reasoning
+high,26,23,0.8846153846153846,2.5076312496461375,False,title:answer & abstract:different
+high,26,23,0.8846153846153846,2.5076312496461375,True,title:set & abstract:given
+high,26,23,0.8846153846153846,2.5076312496461375,False,title:answer & abstract:present
+high,38,32,0.8421052631578947,2.504672893610201,False,title:set & abstract:using
+high,17,16,0.9411764705882353,2.504049098350388,True,title:programming & abstract:explanations
+high,17,16,0.9411764705882353,2.504049098350388,True,title:answer & abstract:novel
+high,21,19,0.9047619047619048,2.4743875757313627,False,title:answer & venue:kr
+high,25,22,0.88,2.4645850956009467,True,title:programming & abstract:constraints
+high,25,22,0.88,2.4645850956009467,False,title:answer set & abstract:different
+high,25,22,0.88,2.4645850956009467,False,title:answer set & abstract:present
+high,16,15,0.9375,2.4427541540912308,True,title:set & abstract:design
+high,16,15,0.9375,2.4427541540912308,True,title:answer set & abstract:design
+high,16,15,0.9375,2.4427541540912308,True,title:answer & abstract:design
+high,16,15,0.9375,2.4427541540912308,False,title:answer & abstract:introduce
+high,16,15,0.9375,2.4427541540912308,True,title:set & abstract:introduce
+high,16,15,0.9375,2.4427541540912308,False,title:set & abstract:novel
+high,16,15,0.9375,2.4427541540912308,False,title:answer set & abstract:novel
+high,16,15,0.9375,2.4427541540912308,False,title:set & abstract:solve
+high,16,15,0.9375,2.4427541540912308,False,title:answer set & abstract:solve
+high,11,11,1.0,2.434409881098658,False,title:knowledge & abstract:novel
+high,45,36,0.8,2.392368231995912,True,title:neural
+high,27,23,0.8518518518518519,2.3810296388983034,False,title:neural & abstract:network
+high,15,14,0.9333333333333333,2.3758642491958786,False,title:learning & abstract:asp
+high,15,14,0.9333333333333333,2.3758642491958786,False,title:neural & abstract:deep
+high,15,14,0.9333333333333333,2.3758642491958786,False,title:set & abstract:tasks
+high,15,14,0.9333333333333333,2.3758642491958786,False,title:programming & abstract:understanding
+high,34,28,0.8235294117647058,2.3723750594482347,False,title:set & abstract:knowledge
+high,19,17,0.8947368421052632,2.3650492447672713,True,title:deep
+high,19,17,0.8947368421052632,2.3650492447672713,False,title:answer & abstract:existing
+high,19,17,0.8947368421052632,2.3650492447672713,True,title:answer & abstract:solve
+high,19,17,0.8947368421052632,2.3650492447672713,False,title:answer set & venue:kr
+high,30,25,0.8333333333333334,2.3544521640875966,True,title:neural networks
+high,30,25,0.8333333333333334,2.3544521640875966,True,title:networks & abstract:neural
+high,10,10,1.0,2.346132453292917,False,title:answer & abstract:base
+high,10,10,1.0,2.346132453292917,False,title:answer & abstract:combinatorial
+high,10,10,1.0,2.346132453292917,False,title:set & abstract:combinatorial
+high,10,10,1.0,2.346132453292917,False,title:answer set & abstract:data
+high,10,10,1.0,2.346132453292917,False,title:answer & abstract:data
+high,10,10,1.0,2.346132453292917,False,title:answer & abstract:empirical
+high,10,10,1.0,2.346132453292917,False,title:set programming & abstract:explanations
+high,10,10,1.0,2.346132453292917,False,title:answer & abstract:extended
+high,10,10,1.0,2.346132453292917,False,title:programming & abstract:neural
+high,10,10,1.0,2.346132453292917,False,title:answer & abstract:process
+high,10,10,1.0,2.346132453292917,False,title:answer & abstract:temporal
+high,26,22,0.8461538461538461,2.3359569250673444,False,title:set & abstract:different
+high,26,22,0.8461538461538461,2.3359569250673444,False,title:set & abstract:present
+high,26,22,0.8461538461538461,2.3359569250673444,False,title:answer set & abstract:sets
+high,22,19,0.8636363636363636,2.318062090487428,True,title:programming & abstract:given
+high,22,19,0.8636363636363636,2.318062090487428,False,title:answer set & abstract:semantics
+high,22,19,0.8636363636363636,2.318062090487428,False,title:answer & abstract:semantics
+high,22,19,0.8636363636363636,2.318062090487428,False,title:neural & year:2019-2022
+high,18,16,0.8888888888888888,2.303909077189214,False,title:set & abstract:existing
+high,18,16,0.8888888888888888,2.303909077189214,False,title:answer set & abstract:existing
+high,18,16,0.8888888888888888,2.303909077189214,False,venue:lpnmr & abstract:sets
+high,18,16,0.8888888888888888,2.303909077189214,False,title:set programming & abstract:solving
+high,18,16,0.8888888888888888,2.303909077189214,False,title:neural networks & venue:cav
+high,18,16,0.8888888888888888,2.303909077189214,False,title:set & venue:lpnmr
+high,18,16,0.8888888888888888,2.303909077189214,False,title:answer set & venue:lpnmr
+high,14,13,0.9285714285714286,2.3025820837472066,False,title:set programming & abstract:complex
+high,14,13,0.9285714285714286,2.3025820837472066,False,title:answer & abstract:extensions
+high,14,13,0.9285714285714286,2.3025820837472066,False,title:answer set & abstract:introduce
+high,14,13,0.9285714285714286,2.3025820837472066,False,title:set programming & abstract:program
+high,14,13,0.9285714285714286,2.3025820837472066,False,title:programming & abstract:search
+high,14,13,0.9285714285714286,2.3025820837472066,False,title:set programming & abstract:semantics
+high,14,13,0.9285714285714286,2.3025820837472066,False,title:answer set & abstract:tasks
+high,14,13,0.9285714285714286,2.3025820837472066,False,title:answer & abstract:tasks
+high,14,13,0.9285714285714286,2.3025820837472066,False,title:explainable & year:>=2023
+high,138,96,0.6956521739130435,2.2938184166834863,True,title:programming & abstract:programming
+high,21,18,0.8571428571428571,2.2624329919204302,True,title:explainable
+high,21,18,0.8571428571428571,2.2624329919204302,False,title:asp & abstract:rules
+high,21,18,0.8571428571428571,2.2624329919204302,True,title:programming & abstract:solving
+high,21,18,0.8571428571428571,2.2624329919204302,True,title:programming & venue:kr
+high,31,25,0.8064516129032258,2.255717208923334,True,title:programming & abstract:semantics
+high,17,15,0.8823529411764706,2.2377558151553583,True,title:programming & abstract:declarative
+high,17,15,0.8823529411764706,2.2377558151553583,False,title:answer & abstract:information
+high,17,15,0.8823529411764706,2.2377558151553583,False,title:set programming & abstract:research
+high,24,20,0.8333333333333334,2.2374136879076976,False,title:set & abstract:framework
+high,13,12,0.9230769230769231,2.2219531812708992,False,title:set programs
+high,13,12,0.9230769230769231,2.2219531812708992,False,title:answer & abstract:algorithms
+high,13,12,0.9230769230769231,2.2219531812708992,False,title:set programming & abstract:approaches
+high,13,12,0.9230769230769231,2.2219531812708992,False,title:set & abstract:develop
+high,13,12,0.9230769230769231,2.2219531812708992,False,title:answer set & abstract:develop
+high,13,12,0.9230769230769231,2.2219531812708992,False,title:answer & abstract:develop
+high,13,12,0.9230769230769231,2.2219531812708992,False,title:answer & abstract:explanations
+high,13,12,0.9230769230769231,2.2219531812708992,False,title:programming & abstract:focus
+high,13,12,0.9230769230769231,2.2219531812708992,False,title:answer & abstract:methods
+high,13,12,0.9230769230769231,2.2219531812708992,False,title:set & abstract:understanding
+high,13,12,0.9230769230769231,2.2219531812708992,False,title:answer set & abstract:understanding
+high,13,12,0.9230769230769231,2.2219531812708992,False,title:answer & abstract:understanding
+high,13,12,0.9230769230769231,2.2219531812708992,False,title:set programming & venue:kr
+high,13,12,0.9230769230769231,2.2219531812708992,False,title:neural networks & year:2019-2022
+high,20,17,0.85,2.202810176448716,False,title:set & abstract:use
+high,23,19,0.8260869565217391,2.1834164365131974,False,title:set & abstract:semantics
+high,50,37,0.74,2.182259338363393,True,title:programming & abstract:using
+high,44,33,0.75,2.1743342989950665,True,year:2019-2022 & abstract:neural
+high,35,27,0.7714285714285715,2.166306059941655,True,title:programming & abstract:programs
+high,16,14,0.875,2.1659570482525345,False,title:answer set & abstract:information
+high,16,14,0.875,2.1659570482525345,False,title:neural & abstract:using
+high,16,14,0.875,2.1659570482525345,True,title:neural & abstract:verification
+high,16,14,0.875,2.1659570482525345,False,title:answer set & title:programs
+high,16,14,0.875,2.1659570482525345,False,title:answer & title:programs
+high,16,14,0.875,2.1659570482525345,False,title:programs & title:set
+high,52,38,0.7307692307692307,2.159001856010178,True,title:programming & abstract:reasoning
+high,19,16,0.8421052631578947,2.138757222652349,False,title:set & abstract:approaches
+high,19,16,0.8421052631578947,2.138757222652349,True,venue:iclp & abstract:combinatorial
+high,40,30,0.75,2.1359455662448763,True,title:programming & abstract:knowledge
+high,12,11,0.9166666666666666,2.1328260380418986,False,title:answer & abstract:artificial
+high,12,11,0.9166666666666666,2.1328260380418986,False,title:answer & abstract:computational
+high,12,11,0.9166666666666666,2.1328260380418986,False,title:set programming & abstract:design
+high,12,11,0.9166666666666666,2.1328260380418986,False,title:set programming & abstract:develop
+high,12,11,0.9166666666666666,2.1328260380418986,False,title:answer & abstract:dynamic
+high,12,11,0.9166666666666666,2.1328260380418986,False,title:answer & abstract:evaluation
+high,12,11,0.9166666666666666,2.1328260380418986,False,title:set & abstract:explanations
+high,12,11,0.9166666666666666,2.1328260380418986,False,title:answer set & abstract:explanations
+high,12,11,0.9166666666666666,2.1328260380418986,False,title:answer & abstract:extension
+high,12,11,0.9166666666666666,2.1328260380418986,False,title:neural & abstract:framework
+high,12,11,0.9166666666666666,2.1328260380418986,False,title:answer & abstract:general
+high,12,11,0.9166666666666666,2.1328260380418986,False,title:answer & abstract:input
+high,12,11,0.9166666666666666,2.1328260380418986,False,title:answer & abstract:intelligence
+high,12,11,0.9166666666666666,2.1328260380418986,False,title:set & abstract:methods
+high,12,11,0.9166666666666666,2.1328260380418986,False,title:answer set & abstract:methods
+high,12,11,0.9166666666666666,2.1328260380418986,False,title:set programming & abstract:modeling
+high,12,11,0.9166666666666666,2.1328260380418986,False,title:knowledge & abstract:results
+high,12,11,0.9166666666666666,2.1328260380418986,False,title:set programming & abstract:results
+high,12,11,0.9166666666666666,2.1328260380418986,False,title:neural & abstract:systems
+high,12,11,0.9166666666666666,2.1328260380418986,False,title:set programming & abstract:tasks
+high,12,11,0.9166666666666666,2.1328260380418986,False,title:set programming & abstract:understanding
+high,12,11,0.9166666666666666,2.1328260380418986,False,title:set programming & venue:lpnmr
+high,22,18,0.8181818181818182,2.1258628147716703,True,title:programming & abstract:model
+high,22,18,0.8181818181818182,2.1258628147716703,False,title:set & abstract:research
+high,223,139,0.6233183856502242,2.097098687744876,True,abstract:asp
+high,111,73,0.6576576576576577,2.0908948410871373,True,abstract:neural
+high,15,13,0.8666666666666667,2.087772552690792,False,title:answer & abstract:allows
+high,15,13,0.8666666666666667,2.087772552690792,False,title:set & abstract:model
+high,15,13,0.8666666666666667,2.087772552690792,False,title:answer set & abstract:model
+high,15,13,0.8666666666666667,2.087772552690792,False,title:answer & abstract:model
+high,15,13,0.8666666666666667,2.087772552690792,False,title:programming & abstract:modeling
+high,15,13,0.8666666666666667,2.087772552690792,False,title:answer & abstract:modeling
+high,15,13,0.8666666666666667,2.087772552690792,False,title:answer & abstract:natural
+high,15,13,0.8666666666666667,2.087772552690792,False,title:set & abstract:natural
+high,18,15,0.8333333333333334,2.0697742283125664,False,title:set & abstract:information
+high,18,15,0.8333333333333334,2.0697742283125664,True,title:programming & abstract:terms
+high,21,17,0.8095238095238095,2.064399849659322,True,title:programming & abstract:approaches
+high,69,47,0.6811594202898551,2.054202719271855,True,title:programming & abstract:paper
+high,32,24,0.75,2.0394720276098037,True,title:programming & abstract:different
+high,32,24,0.75,2.0394720276098037,True,title:learning & abstract:programming
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:programming & abstract:algorithms
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:answer set & abstract:algorithms
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:set & abstract:artificial
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:answer set & abstract:artificial
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:neural networks & abstract:based
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:set programming & abstract:computational
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:set & abstract:computational
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:answer set & abstract:computational
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:programming & abstract:considered
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:neural networks & abstract:deep
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:networks & abstract:deep
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:set & abstract:extension
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:answer set & abstract:extension
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:set & abstract:extensions
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:answer set & abstract:extensions
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:set & abstract:formal
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:neural & abstract:functions
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:probabilistic & abstract:information
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:set & abstract:input
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:set & abstract:intelligence
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:answer set & abstract:intelligence
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:programming & abstract:machine
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:set programming & abstract:model
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:answer & abstract:propositional
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:programming & abstract:provided
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:answer & abstract:significant
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:set programming & abstract:solve
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:networks & abstract:use
+high,11,10,0.9090909090909091,2.0338000637772886,False,title:answer & title:sets
+high,29,22,0.7586206896551724,2.0281000431733434,True,title:learning & abstract:models
+high,26,20,0.7692307692307693,2.0169606228575963,True,title:probabilistic & venue:kr
+high,23,18,0.782608695652174,2.0067125747248116,True,title:programming & abstract:complex
+high,23,18,0.782608695652174,2.0067125747248116,True,title:learning & abstract:reasoning
+high,14,12,0.8571428571428571,2.0023316535380653,False,abstract:interpretability
+high,14,12,0.8571428571428571,2.0023316535380653,False,title:set & abstract:allows
+high,14,12,0.8571428571428571,2.0023316535380653,False,title:answer set & abstract:allows
+high,14,12,0.8571428571428571,2.0023316535380653,False,title:neural & abstract:based
+high,14,12,0.8571428571428571,2.0023316535380653,False,title:answer & abstract:encoding
+high,14,12,0.8571428571428571,2.0023316535380653,False,title:set & abstract:modeling
+high,14,12,0.8571428571428571,2.0023316535380653,False,title:answer set & abstract:modeling
+high,14,12,0.8571428571428571,2.0023316535380653,False,title:answer & abstract:possible
+high,14,12,0.8571428571428571,2.0023316535380653,False,title:set & abstract:tool
+high,14,12,0.8571428571428571,2.0023316535380653,False,title:neural & abstract:use
+high,14,12,0.8571428571428571,2.0023316535380653,False,title:set & abstract:various
+high,17,14,0.8235294117647058,1.9952867212000156,False,title:programming & abstract:tasks
+high,41,29,0.7073170731707317,1.9756095579945598,True,venue:kr & abstract:probabilistic
+high,22,17,0.7727272727272727,1.9441751697499379,True,title:programming & abstract:existing
+high,64,42,0.65625,1.932975844148972,True,abstract:deep
+high,185,109,0.5891891891891892,1.9300175209957722,True,title:programming
+high,19,15,0.7894736842105263,1.928097903910236,True,title:programming & abstract:application
+high,19,15,0.7894736842105263,1.928097903910236,True,title:learning & abstract:methods
+high,19,15,0.7894736842105263,1.928097903910236,False,title:learning & abstract:neural
+high,19,15,0.7894736842105263,1.928097903910236,False,title:asp & abstract:solving
+high,27,20,0.7407407407407407,1.923736897059929,True,title:programming & abstract:learning
+high,10,9,0.9,1.923157187932615,False,title:neural & abstract:analysis
+high,10,9,0.9,1.923157187932615,False,title:approach & abstract:asp
+high,10,9,0.9,1.923157187932615,False,title:programming & abstract:base
+high,10,9,0.9,1.923157187932615,False,title:programming & abstract:causal
+high,10,9,0.9,1.923157187932615,False,title:set & abstract:dynamic
+high,10,9,0.9,1.923157187932615,False,title:answer set & abstract:dynamic
+high,10,9,0.9,1.923157187932615,False,title:programming & abstract:encoding
+high,10,9,0.9,1.923157187932615,False,title:set & abstract:explanation
+high,10,9,0.9,1.923157187932615,False,title:answer set & abstract:explanation
+high,10,9,0.9,1.923157187932615,False,title:answer & abstract:explanation
+high,10,9,0.9,1.923157187932615,False,title:answer set & abstract:formal
+high,10,9,0.9,1.923157187932615,False,title:answer & abstract:formal
+high,10,9,0.9,1.923157187932615,False,title:answer set & abstract:general
+high,10,9,0.9,1.923157187932615,False,title:answer set & abstract:input
+high,10,9,0.9,1.923157187932615,False,title:set programming & abstract:learning
+high,10,9,0.9,1.923157187932615,False,title:set programming & abstract:like
+high,10,9,0.9,1.923157187932615,False,title:set & abstract:limited
+high,10,9,0.9,1.923157187932615,False,title:answer set & abstract:limited
+high,10,9,0.9,1.923157187932615,False,title:answer & abstract:limited
+high,10,9,0.9,1.923157187932615,False,title:networks & abstract:method
+high,10,9,0.9,1.923157187932615,False,title:set programming & abstract:methods
+high,10,9,0.9,1.923157187932615,False,title:set programming & abstract:possible
+high,10,9,0.9,1.923157187932615,False,title:neural networks & abstract:present
+high,10,9,0.9,1.923157187932615,False,title:set & abstract:process
+high,10,9,0.9,1.923157187932615,False,title:explaining & abstract:set
+high,10,9,0.9,1.923157187932615,False,title:answer set & abstract:significant
+high,10,9,0.9,1.923157187932615,False,title:set programming & abstract:solver
+high,10,9,0.9,1.923157187932615,False,title:programming & abstract:state-of-the-art
+high,10,9,0.9,1.923157187932615,False,title:neural networks & abstract:verification
+high,10,9,0.9,1.923157187932615,False,author:markus hecher & title:answer
+high,16,13,0.8125,1.9146325812343716,False,title:programming & abstract:allows
+high,16,13,0.8125,1.9146325812343716,True,title:learning & abstract:large
+high,13,11,0.8461538461538461,1.9086054013462068,False,title:sets & abstract:answer
+high,13,11,0.8461538461538461,1.9086054013462068,False,title:programming & abstract:extensions
+high,13,11,0.8461538461538461,1.9086054013462068,False,title:answer set & abstract:natural
+high,13,11,0.8461538461538461,1.9086054013462068,False,title:answer set & abstract:tool
+high,13,11,0.8461538461538461,1.9086054013462068,False,title:answer & abstract:tool
+high,13,11,0.8461538461538461,1.9086054013462068,False,title:answer set & abstract:various
+high,13,11,0.8461538461538461,1.9086054013462068,False,title:answer & abstract:various
+high,13,11,0.8461538461538461,1.9086054013462068,False,title:learning & title:programming
+high,24,18,0.75,1.9014295353037873,True,title:probabilistic & abstract:inference
+high,24,18,0.75,1.9014295353037873,True,title:programming & abstract:research
+high,29,21,0.7241379310344828,1.8932114035589873,False,year:2019-2022 & abstract:deep
+high,29,21,0.7241379310344828,1.8932114035589873,True,title:programming & abstract:present
+high,46,31,0.6739130434782609,1.8894442607956476,True,title:programming & abstract:work
+high,78,49,0.6282051282051282,1.8830193032224578,True,title:asp
+high,41,28,0.6829268292682927,1.8808692918891732,True,title:programming & abstract:problems
+high,21,16,0.7619047619047619,1.8774949860531922,False,title:programming & abstract:probabilistic
+high,31,22,0.7096774193548387,1.8678014462361106,True,title:programming & abstract:models
+high,26,19,0.7307692307692307,1.867210976540037,True,title:programming & abstract:program
+high,26,19,0.7307692307692307,1.867210976540037,True,title:probabilistic & abstract:reasoning
+high,134,79,0.5895522388059702,1.8671432692652647,False,year:2019-2022 & abstract:answer
+high,52,34,0.6538461538461539,1.8556614983603927,True,venue:lpnmr & abstract:answer
+high,18,14,0.7777777777777778,1.8522952944473332,True,venue:kr & abstract:empirical
+high,18,14,0.7777777777777778,1.8522952944473332,True,title:asp & abstract:program
+high,18,14,0.7777777777777778,1.8522952944473332,True,title:knowledge & abstract:propose
+high,18,14,0.7777777777777778,1.8522952944473332,False,title:learning & abstract:rules
+high,18,14,0.7777777777777778,1.8522952944473332,False,title:probabilistic & title:programming
+high,28,20,0.7142857142857143,1.8393875000440483,True,abstract:explaining
+high,35,24,0.6857142857142857,1.8282962430036631,True,title:programming & abstract:framework
+high,15,12,0.8,1.8270468142129663,False,title:learning & abstract:deep
+high,15,12,0.8,1.8270468142129663,False,title:programming & abstract:novel
+high,15,12,0.8,1.8270468142129663,False,title:programming & abstract:paradigm
+high,15,12,0.8,1.8270468142129663,False,title:asp & abstract:systems
+high,15,12,0.8,1.8270468142129663,False,title:networks & abstract:work
+high,37,25,0.6756756756756757,1.8127953545002107,True,title:programming & abstract:problem
+high,20,15,0.75,1.8062686122547733,False,title:programming & abstract:develop
+high,20,15,0.75,1.8062686122547733,True,title:programming & abstract:possible
+high,20,15,0.75,1.8062686122547733,True,title:programming & abstract:techniques
+high,20,15,0.75,1.8062686122547733,False,title:programming & title:using
+high,12,10,0.8333333333333334,1.805372708573427,False,title:set & abstract:algorithms
+high,12,10,0.8333333333333334,1.805372708573427,False,author:francesco ricca & abstract:answer
+high,12,10,0.8333333333333334,1.805372708573427,False,title:programming & abstract:code
+high,12,10,0.8333333333333334,1.805372708573427,False,title:set & abstract:data
+high,12,10,0.8333333333333334,1.805372708573427,False,venue:lpnmr & abstract:empirical
+high,12,10,0.8333333333333334,1.805372708573427,False,title:set & abstract:encoding
+high,12,10,0.8333333333333334,1.805372708573427,False,title:models & abstract:llms
+high,12,10,0.8333333333333334,1.805372708573427,False,title:set & abstract:method
+high,12,10,0.8333333333333334,1.805372708573427,False,title:logic & abstract:neural
+high,12,10,0.8333333333333334,1.805372708573427,False,title:set & abstract:possible
+high,12,10,0.8333333333333334,1.805372708573427,False,title:using answer & abstract:programming
+high,12,10,0.8333333333333334,1.805372708573427,False,year:>=2023 & abstract:statistical
+high,32,22,0.6875,1.7974067581604796,True,abstract:explainability
+high,32,22,0.6875,1.7974067581604796,True,title:programming & abstract:used
+high,32,22,0.6875,1.7974067581604796,False,title:asp & year:2019-2022
+high,27,19,0.7037037037037037,1.7827095289828163,True,year:2019-2022 & abstract:declarative
+high,27,19,0.7037037037037037,1.7827095289828163,True,title:networks & abstract:network
+high,27,19,0.7037037037037037,1.7827095289828163,True,title:using & abstract:programming
+high,27,19,0.7037037037037037,1.7827095289828163,False,title:programming & abstract:rules
+high,332,174,0.5240963855421686,1.77082495603366,True,abstract:answer
+high,17,13,0.7647058823529411,1.7706395934790882,True,venue:iclp & abstract:definition
+high,17,13,0.7647058823529411,1.7706395934790882,True,title:programming & abstract:like
+high,17,13,0.7647058823529411,1.7706395934790882,False,title:programming & abstract:solvers
+high,51,32,0.6274509803921569,1.7488063594733545,True,venue:lpnmr & year:2019-2022
+high,14,11,0.7857142857142857,1.7316442585926897,False,title:language & abstract:large
+high,14,11,0.7857142857142857,1.7316442585926897,False,title:asp & abstract:performance
+high,14,11,0.7857142857142857,1.7316442585926897,False,title:programming & abstract:various
+high,19,14,0.7368421052631579,1.7300444407726827,True,title:programming & abstract:design
+high,19,14,0.7368421052631579,1.7300444407726827,False,title:language & abstract:natural
+high,19,14,0.7368421052631579,1.7300444407726827,False,title:programming & abstract:performance
+high,26,18,0.6923076923076923,1.7229600510781136,False,title:using & abstract:answer
+high,26,18,0.6923076923076923,1.7229600510781136,False,title:asp & abstract:logic
+high,26,18,0.6923076923076923,1.7229600510781136,True,title:learning & abstract:performance
+high,21,15,0.7142857142857143,1.6999976260261782,True,venue:iclp & abstract:field
+high,21,15,0.7142857142857143,1.6999976260261782,False,title:probabilistic & abstract:systems
+high,252,130,0.5158730158730159,1.6994183793245512,False,venue:iclp & abstract:programming
+high,215,112,0.5209302325581395,1.693348892118565,True,venue:iclp & abstract:set
+high,11,9,0.8181818181818182,1.691180069293483,False,title:programming & abstract:analysis
+high,11,9,0.8181818181818182,1.691180069293483,False,title:approach & abstract:answer
+high,11,9,0.8181818181818182,1.691180069293483,False,title:programming & abstract:calculus
+high,11,9,0.8181818181818182,1.691180069293483,False,title:set & abstract:complexity
+high,11,9,0.8181818181818182,1.691180069293483,False,title:programming & abstract:complexity
+high,11,9,0.8181818181818182,1.691180069293483,False,title:set & abstract:current
+high,11,9,0.8181818181818182,1.691180069293483,False,title:logic & abstract:declarative
+high,11,9,0.8181818181818182,1.691180069293483,False,title:set & abstract:demonstrate
+high,11,9,0.8181818181818182,1.691180069293483,False,title:programming & abstract:evaluate
+high,11,9,0.8181818181818182,1.691180069293483,False,year:2019-2022 & abstract:explaining
+high,11,9,0.8181818181818182,1.691180069293483,False,title:programming & abstract:expressive
+high,11,9,0.8181818181818182,1.691180069293483,False,title:programming & abstract:formal
+high,11,9,0.8181818181818182,1.691180069293483,False,title:networks & abstract:functions
+high,11,9,0.8181818181818182,1.691180069293483,False,title:set & abstract:general
+high,11,9,0.8181818181818182,1.691180069293483,False,title:natural & abstract:language
+high,11,9,0.8181818181818182,1.691180069293483,False,title:knowledge & abstract:model
+high,11,9,0.8181818181818182,1.691180069293483,False,title:programming & abstract:represented
+high,11,9,0.8181818181818182,1.691180069293483,False,title:asp & abstract:semantics
+high,11,9,0.8181818181818182,1.691180069293483,False,author:francesco ricca & abstract:set
+high,11,9,0.8181818181818182,1.691180069293483,False,title:set & abstract:significant
+high,11,9,0.8181818181818182,1.691180069293483,False,title:knowledge & abstract:tasks
+high,45,28,0.6222222222222222,1.6860936136136997,True,abstract:explainable
+high,16,12,0.75,1.6824710194573675,False,title:probabilistic & abstract:different
+high,16,12,0.75,1.6824710194573675,False,venue:lpnmr & abstract:given
+high,16,12,0.75,1.6824710194573675,False,title:programming & abstract:introduce
+high,16,12,0.75,1.6824710194573675,False,title:models & abstract:learning
+high,16,12,0.75,1.6824710194573675,False,title:programming & abstract:methods
+high,32,21,0.65625,1.6812277267457405,False,title:programming & abstract:systems
+high,23,16,0.6956521739130435,1.6773013905980454,True,title:probabilistic & abstract:given
+high,109,60,0.5504587155963303,1.6718911657174025,True,title:probabilistic
+high,25,17,0.68,1.6599023067518328,True,title:learning & abstract:answer
+high,18,13,0.7222222222222222,1.6483174705090893,True,title:reasoning & abstract:analysis
+high,18,13,0.7222222222222222,1.6483174705090893,True,title:programming & abstract:case
+high,18,13,0.7222222222222222,1.6483174705090893,False,title:programming & abstract:domain
+high,18,13,0.7222222222222222,1.6483174705090893,False,title:asp & abstract:language
+high,18,13,0.7222222222222222,1.6483174705090893,False,venue:iclp & abstract:propositional
+high,18,13,0.7222222222222222,1.6483174705090893,False,title:programming & abstract:representation
+high,18,13,0.7222222222222222,1.6483174705090893,False,title:programming & abstract:solve
+high,44,27,0.6136363636363636,1.64646756143404,False,title:probabilistic & abstract:probability
+high,27,18,0.6666666666666666,1.6464238565927936,False,year:>=2023 & abstract:training
+high,52,31,0.5961538461538461,1.6386639386075461,True,title:networks
+high,56,33,0.5892857142857143,1.6369826172100026,True,abstract:empirical
+high,58,34,0.5862068965517241,1.6365225381370063,True,venue:lpnmr & abstract:set
+high,64,37,0.578125,1.6362789342840212,False,venue:kr & abstract:programming
+high,62,36,0.5806451612903226,1.6361967850378965,True,year:2019-2022 & abstract:networks
+high,31,20,0.6451612903225806,1.6276818992618014,False,title:programming & abstract:based
+high,13,10,0.7692307692307693,1.6274008908854227,False,title:goal-directed
+high,13,10,0.7692307692307693,1.6274008908854227,False,author:markus hecher & abstract:answer
+high,13,10,0.7692307692307693,1.6274008908854227,False,title:using answer & abstract:answer
+high,13,10,0.7692307692307693,1.6274008908854227,False,title:programming & abstract:artificial
+high,13,10,0.7692307692307693,1.6274008908854227,False,title:solving & abstract:asp
+high,13,10,0.7692307692307693,1.6274008908854227,False,venue:iclp & abstract:clingo
+high,13,10,0.7692307692307693,1.6274008908854227,False,title:probabilistic & abstract:data
+high,13,10,0.7692307692307693,1.6274008908854227,False,title:based & abstract:different
+high,13,10,0.7692307692307693,1.6274008908854227,False,year:<=2018 & abstract:epistemic
+high,13,10,0.7692307692307693,1.6274008908854227,False,title:programming & abstract:important
+high,13,10,0.7692307692307693,1.6274008908854227,False,title:learning & abstract:inductive
+high,13,10,0.7692307692307693,1.6274008908854227,False,title:programming & abstract:intelligence
+high,13,10,0.7692307692307693,1.6274008908854227,False,title:language & abstract:llms
+high,13,10,0.7692307692307693,1.6274008908854227,False,title:natural & abstract:natural
+high,13,10,0.7692307692307693,1.6274008908854227,False,author:markus hecher & abstract:programming
+high,13,10,0.7692307692307693,1.6274008908854227,False,title:sets & abstract:programming
+high,13,10,0.7692307692307693,1.6274008908854227,False,author:markus hecher & abstract:set
+high,13,10,0.7692307692307693,1.6274008908854227,False,title:using answer & abstract:set
+high,13,10,0.7692307692307693,1.6274008908854227,False,venue:lpnmr & abstract:time
+high,20,14,0.7,1.6239492397764657,True,venue:iclp & abstract:network
+high,20,14,0.7,1.6239492397764657,False,title:programming & abstract:study
+high,35,22,0.6285714285714286,1.616209180089396,True,title:learning & abstract:paper
+high,35,22,0.6285714285714286,1.616209180089396,False,title:probabilistic & year:>=2023
+high,37,23,0.6216216216216216,1.6123121107692688,True,abstract:dataset
+high,22,15,0.6818181818181818,1.6062561336916714,False,title:programming & abstract:computational
+high,22,15,0.6818181818181818,1.6062561336916714,True,venue:kr & abstract:tractable
+high,59,34,0.576271186440678,1.6050998183463139,False,title:knowledge & abstract:knowledge
+high,45,27,0.6,1.6043501696965516,True,title:learning & abstract:approach
+high,49,29,0.5918367346938775,1.603299225711097,True,abstract:training
+high,24,16,0.6666666666666666,1.593279025319977,True,venue:iclp & abstract:generation
+high,24,16,0.6666666666666666,1.593279025319977,True,venue:iclp & abstract:paradigm
+high,24,16,0.6666666666666666,1.593279025319977,False,title:programming & abstract:results
+high,15,11,0.7333333333333333,1.5870421845755247,False,title:framework & abstract:answer
+high,15,11,0.7333333333333333,1.5870421845755247,False,title:programming & abstract:inference
+high,15,11,0.7333333333333333,1.5870421845755247,False,title:programming & abstract:make
+high,15,11,0.7333333333333333,1.5870421845755247,False,title:logic & abstract:networks
+high,15,11,0.7333333333333333,1.5870421845755247,False,title:learning & abstract:networks
+high,15,11,0.7333333333333333,1.5870421845755247,False,venue:iclp & abstract:provided
+high,15,11,0.7333333333333333,1.5870421845755247,False,title:programming & abstract:provides
+high,15,11,0.7333333333333333,1.5870421845755247,False,title:asp & abstract:representation
+high,472,218,0.461864406779661,1.5755898291523434,True,abstract:programming
+high,30,19,0.6333333333333333,1.5716321607922956,True,abstract:employed
+high,30,19,0.6333333333333333,1.5716321607922956,True,title:knowledge & year:2019-2022
+high,79,43,0.5443037974683544,1.5697449710501241,True,abstract:explanations
+high,54,31,0.5740740740740741,1.569721621533443,True,venue:iclp & abstract:natural
+high,32,20,0.625,1.56802195499523,False,title:probabilistic & abstract:semantics
+high,10,8,0.8,1.5642960770014236,False,title:language models
+high,10,8,0.8,1.5642960770014236,False,title:neural network
+high,10,8,0.8,1.5642960770014236,False,title:networks & abstract:accuracy
+high,10,8,0.8,1.5642960770014236,False,title:framework & abstract:asp
+high,10,8,0.8,1.5642960770014236,False,title:programming & abstract:explainable
+high,10,8,0.8,1.5642960770014236,False,title:programming & abstract:explore
+high,10,8,0.8,1.5642960770014236,False,title:logic & abstract:field
+high,10,8,0.8,1.5642960770014236,False,venue:lpnmr & abstract:information
+high,10,8,0.8,1.5642960770014236,False,venue:lpnmr & abstract:input
+high,10,8,0.8,1.5642960770014236,False,title:graph & abstract:knowledge
+high,10,8,0.8,1.5642960770014236,False,title:programming & abstract:lack
+high,10,8,0.8,1.5642960770014236,False,title:natural language & abstract:language
+high,10,8,0.8,1.5642960770014236,False,title:knowledge & abstract:learning
+high,10,8,0.8,1.5642960770014236,False,venue:kr & abstract:majority
+high,10,8,0.8,1.5642960770014236,False,title:networks & abstract:methods
+high,10,8,0.8,1.5642960770014236,False,venue:iclp & abstract:outputs
+high,10,8,0.8,1.5642960770014236,False,title:belief & abstract:postulates
+high,10,8,0.8,1.5642960770014236,False,author:francesco ricca & abstract:programming
+high,10,8,0.8,1.5642960770014236,False,title:programming & abstract:providing
+high,10,8,0.8,1.5642960770014236,False,venue:iclp & abstract:relies
+high,10,8,0.8,1.5642960770014236,False,title:programming & abstract:significant
+high,10,8,0.8,1.5642960770014236,False,title:language & title:models
+high,17,12,0.7058823529411765,1.5605246205782182,False,title:using & abstract:asp
+high,17,12,0.7058823529411765,1.5605246205782182,False,title:programming & abstract:implementation
+high,17,12,0.7058823529411765,1.5605246205782182,True,title:asp & abstract:large
+high,143,72,0.5034965034965035,1.5535833852404821,True,abstract:networks
+high,61,34,0.5573770491803278,1.5458413653395566,False,venue:lpnmr & abstract:programming
+high,19,13,0.6842105263157895,1.5427553015133024,True,title:explaining
+high,19,13,0.6842105263157895,1.5427553015133024,False,title:asp & abstract:knowledge
+high,19,13,0.6842105263157895,1.5427553015133024,True,venue:lpnmr & abstract:problems
+high,19,13,0.6842105263157895,1.5427553015133024,False,title:asp & abstract:propose
+high,19,13,0.6842105263157895,1.5427553015133024,False,title:programming & abstract:proposed
+high,21,14,0.6666666666666666,1.5307884138949797,False,title:sets & abstract:set
+high,21,14,0.6666666666666666,1.5307884138949797,False,title:networks & year:2019-2022
+high,81,43,0.5308641975308642,1.5267782916907249,True,abstract:declarative
+high,43,25,0.5813953488372093,1.5214048263628746,True,venue:iclp & abstract:sets
+high,37,22,0.5945945945945946,1.5151694709867585,True,title:learning & abstract:set
+high,35,21,0.6,1.5137168924198998,True,venue:iclp & abstract:developed
+high,35,21,0.6,1.5137168924198998,True,year:>=2023 & abstract:network
+high,12,9,0.75,1.5131357220658954,False,abstract:clustering
+high,12,9,0.75,1.5131357220658954,False,author:tran cao son & abstract:answer
+high,12,9,0.75,1.5131357220658954,False,title:asp-based & abstract:answer
+high,12,9,0.75,1.5131357220658954,False,title:programming & abstract:combining
+high,12,9,0.75,1.5131357220658954,False,year:2019-2022 & abstract:dataset
+high,12,9,0.75,1.5131357220658954,False,venue:lpnmr & abstract:declarative
+high,12,9,0.75,1.5131357220658954,False,author:carsten lutz & abstract:description
+high,12,9,0.75,1.5131357220658954,False,title:programming & abstract:discuss
+high,12,9,0.75,1.5131357220658954,False,title:programming & abstract:extension
+high,12,9,0.75,1.5131357220658954,False,title:programming & abstract:goal
+high,12,9,0.75,1.5131357220658954,False,title:probabilistic & abstract:knowledge
+high,12,9,0.75,1.5131357220658954,False,title:probabilistic & abstract:learning
+high,12,9,0.75,1.5131357220658954,False,venue:kr & abstract:levels
+high,12,9,0.75,1.5131357220658954,False,title:asp & abstract:natural
+high,12,9,0.75,1.5131357220658954,False,venue:lpnmr & abstract:process
+high,12,9,0.75,1.5131357220658954,False,title:asp & abstract:provide
+high,12,9,0.75,1.5131357220658954,False,author:tran cao son & abstract:set
+high,12,9,0.75,1.5131357220658954,False,venue:lpnmr & abstract:solvers
+high,12,9,0.75,1.5131357220658954,False,title:learning & abstract:tasks
+high,12,9,0.75,1.5131357220658954,False,title:logic programming & abstract:terms
+high,29,18,0.6206896551724138,1.5129182471560627,True,year:>=2023 & abstract:accuracy
+high,31,19,0.6129032258064516,1.512413565889907,True,abstract:llms
+high,52,29,0.5576923076923077,1.4985697730453647,True,abstract:explanation
+high,14,10,0.7142857142857143,1.4835106571783705,False,abstract:images
+high,14,10,0.7142857142857143,1.4835106571783705,False,title:using answer
+high,14,10,0.7142857142857143,1.4835106571783705,False,title:programming & abstract:address
+high,14,10,0.7142857142857143,1.4835106571783705,False,title:asp & abstract:approaches
+high,14,10,0.7142857142857143,1.4835106571783705,False,title:asp & abstract:declarative
+high,14,10,0.7142857142857143,1.4835106571783705,False,title:programming & abstract:finally
+high,14,10,0.7142857142857143,1.4835106571783705,False,title:programming & abstract:generate
+high,14,10,0.7142857142857143,1.4835106571783705,False,venue:kr & abstract:holds
+high,14,10,0.7142857142857143,1.4835106571783705,False,title:models & abstract:large
+high,14,10,0.7142857142857143,1.4835106571783705,False,title:knowledge & abstract:models
+high,14,10,0.7142857142857143,1.4835106571783705,False,title:framework & abstract:programming
+high,14,10,0.7142857142857143,1.4835106571783705,False,title:programming & abstract:solver
+high,14,10,0.7142857142857143,1.4835106571783705,False,title:learning & abstract:symbolic
+high,14,10,0.7142857142857143,1.4835106571783705,False,title:asp & abstract:used
+high,14,10,0.7142857142857143,1.4835106571783705,False,title:networks & abstract:verification
+high,44,25,0.5681818181818182,1.4820034242374902,True,abstract:datasets
+high,68,36,0.5294117647058824,1.4751058121971612,True,venue:kr & abstract:learning
+high,16,11,0.6875,1.4660416307227502,False,abstract:answer-set
+high,16,11,0.6875,1.4660416307227502,False,abstract:expert
+high,16,11,0.6875,1.4660416307227502,False,abstract:limitation
+high,16,11,0.6875,1.4660416307227502,False,title:natural
+high,16,11,0.6875,1.4660416307227502,False,title:programming & abstract:efficient
+high,16,11,0.6875,1.4660416307227502,True,venue:kr & abstract:initial
+high,16,11,0.6875,1.4660416307227502,False,title:programming & abstract:languages
+high,16,11,0.6875,1.4660416307227502,False,title:logic programming & abstract:learning
+high,16,11,0.6875,1.4660416307227502,False,title:reasoning & abstract:problems
+high,16,11,0.6875,1.4660416307227502,False,title:programming & abstract:process
+high,16,11,0.6875,1.4660416307227502,False,venue:iclp & abstract:proposes
+high,16,11,0.6875,1.4660416307227502,False,title:models & abstract:used
+high,16,11,0.6875,1.4660416307227502,False,title:networks & abstract:using
+high,34,20,0.5882352941176471,1.461370984853706,False,title:knowledge & abstract:paper
+high,34,20,0.5882352941176471,1.461370984853706,True,venue:lpnmr & abstract:programs
+high,49,27,0.5510204081632653,1.4560042286674701,False,title:logic programming & abstract:logic
+high,49,27,0.5510204081632653,1.4560042286674701,False,year:>=2023 & abstract:understanding
+high,18,12,0.6666666666666666,1.4559384992548954,False,title:networks & abstract:based
+high,18,12,0.6666666666666666,1.4559384992548954,False,title:learning & abstract:different
+high,18,12,0.6666666666666666,1.4559384992548954,False,title:probabilistic & abstract:languages
+high,18,12,0.6666666666666666,1.4559384992548954,True,title:programming & abstract:logical
+high,18,12,0.6666666666666666,1.4559384992548954,False,venue:iclp & abstract:training
+high,30,18,0.6,1.4542688821466858,True,venue:iclp & abstract:formal
+high,20,13,0.65,1.450523761305682,False,title:programming & abstract:applications
+high,20,13,0.65,1.450523761305682,True,title:probabilistic & abstract:framework
+high,20,13,0.65,1.450523761305682,False,title:learning & abstract:problems
+high,20,13,0.65,1.450523761305682,True,venue:lpnmr & abstract:solving
+high,20,13,0.65,1.450523761305682,False,title:language & year:>=2023
+high,26,16,0.6153846153846154,1.449168255120104,False,abstract:clingo
+high,22,14,0.6363636363636364,1.4481998903474294,False,abstract:interpretable
+high,22,14,0.6363636363636364,1.4481998903474294,True,title:logic & abstract:case
+high,22,14,0.6363636363636364,1.4481998903474294,True,year:>=2023 & abstract:identifying
+high,22,14,0.6363636363636364,1.4481998903474294,False,title:probabilistic & abstract:introduce
+high,22,14,0.6363636363636364,1.4481998903474294,True,title:learning & abstract:new
+high,22,14,0.6363636363636364,1.4481998903474294,False,title:logic & title:probabilistic
+high,24,15,0.625,1.4479655013292196,False,venue:iclp & abstract:networks
+high,24,15,0.625,1.4479655013292196,True,venue:iclp & abstract:require
+high,76,39,0.5131578947368421,1.4458909819571664,True,title:knowledge
+high,134,64,0.47761194029850745,1.4447346001217043,False,year:2019-2022 & abstract:knowledge
+high,102,50,0.49019607843137253,1.4333379982801586,True,title:learning
+high,41,23,0.5609756097560976,1.432639592619426,True,venue:iclp & abstract:solve
+high,41,23,0.5609756097560976,1.432639592619426,False,title:learning & year:2019-2022
+high,77,39,0.5064935064935064,1.425175607305925,False,venue:iclp & abstract:rules
+high,37,21,0.5675675675675675,1.420002909087286,False,title:using & abstract:set
+high,89,44,0.4943820224719101,1.4170663470363314,True,venue:iclp & abstract:used
+high,35,20,0.5714285714285714,1.4134775331320764,False,abstract:humans
+high,85,42,0.49411764705882355,1.4050796642063024,True,venue:iclp & abstract:models
+high,367,155,0.4223433242506812,1.396808964669924,True,abstract:knowledge
+high,107,51,0.4766355140186916,1.3945274823217138,True,title:logic & abstract:paper
+high,42,23,0.5476190476190477,1.393982215787609,True,title:programs & venue:iclp
+high,231,101,0.43722943722943725,1.389740159883696,True,abstract:learning
+high,11,8,0.7272727272727273,1.3874982403691574,False,abstract:literal
+high,11,8,0.7272727272727273,1.3874982403691574,False,abstract:neuro-symbolic
+high,11,8,0.7272727272727273,1.3874982403691574,False,title:asp & abstract:allows
+high,11,8,0.7272727272727273,1.3874982403691574,False,title:networks & abstract:analysis
+high,11,8,0.7272727272727273,1.3874982403691574,False,title:approach & abstract:approaches
+high,11,8,0.7272727272727273,1.3874982403691574,False,venue:lpnmr & abstract:complex
+high,11,8,0.7272727272727273,1.3874982403691574,False,year:>=2023 & abstract:contributions
+high,11,8,0.7272727272727273,1.3874982403691574,False,title:learning & abstract:declarative
+high,11,8,0.7272727272727273,1.3874982403691574,False,title:programming & abstract:define
+high,11,8,0.7272727272727273,1.3874982403691574,False,title:learning & abstract:evaluation
+high,11,8,0.7272727272727273,1.3874982403691574,False,title:networks & abstract:framework
+high,11,8,0.7272727272727273,1.3874982403691574,False,title:learning & abstract:high
+high,11,8,0.7272727272727273,1.3874982403691574,False,title:programming & abstract:inductive
+high,11,8,0.7272727272727273,1.3874982403691574,False,title:programming & abstract:integration
+high,11,8,0.7272727272727273,1.3874982403691574,False,year:2019-2022 & abstract:medical
+high,11,8,0.7272727272727273,1.3874982403691574,False,title:network & abstract:neural
+high,11,8,0.7272727272727273,1.3874982403691574,False,title:ontologies & abstract:ontology
+high,11,8,0.7272727272727273,1.3874982403691574,False,title:models & abstract:performance
+high,11,8,0.7272727272727273,1.3874982403691574,False,title:logic programming & abstract:probabilistic
+high,11,8,0.7272727272727273,1.3874982403691574,False,title:networks & abstract:set
+high,11,8,0.7272727272727273,1.3874982403691574,False,title:asp & abstract:solvers
+high,11,8,0.7272727272727273,1.3874982403691574,False,title:networks & abstract:systems
+high,11,8,0.7272727272727273,1.3874982403691574,False,venue:kr & abstract:takes
+high,11,8,0.7272727272727273,1.3874982403691574,False,venue:lpnmr & abstract:techniques
+high,11,8,0.7272727272727273,1.3874982403691574,False,title:knowledge & abstract:use
+high,11,8,0.7272727272727273,1.3874982403691574,False,title:logic programming & abstract:using
+high,11,8,0.7272727272727273,1.3874982403691574,False,venue:iclp & abstract:utilizes
+high,49,26,0.5306122448979592,1.3838680449036362,False,year:2019-2022 & abstract:tasks
+high,25,15,0.6,1.3803936357880997,False,venue:kr & abstract:probability
+high,63,32,0.5079365079365079,1.3771652962290917,False,venue:iclp & abstract:research
+high,23,14,0.6086956521739131,1.3743957858606513,False,abstract:majority
+high,23,14,0.6086956521739131,1.3743957858606513,True,year:>=2023 & abstract:end
+high,23,14,0.6086956521739131,1.3743957858606513,False,year:>=2023 & abstract:explanation
+high,116,54,0.46551724137931033,1.3712614329064805,True,venue:lpnmr
+high,13,9,0.6923076923076923,1.3709364894174507,False,title:asp-based
+high,13,9,0.6923076923076923,1.3709364894174507,False,title:asp & abstract:capabilities
+high,13,9,0.6923076923076923,1.3709364894174507,False,title:asp & abstract:data
+high,13,9,0.6923076923076923,1.3709364894174507,False,year:>=2023 & abstract:exploring
+high,13,9,0.6923076923076923,1.3709364894174507,False,title:programming & abstract:features
+high,13,9,0.6923076923076923,1.3709364894174507,False,title:asp & abstract:given
+high,13,9,0.6923076923076923,1.3709364894174507,False,venue:kr & abstract:outcome
+high,13,9,0.6923076923076923,1.3709364894174507,False,author:gopal gupta & abstract:programming
+high,13,9,0.6923076923076923,1.3709364894174507,False,title:probabilistic logic & abstract:programs
+high,13,9,0.6923076923076923,1.3709364894174507,False,title:learning & abstract:programs
+high,13,9,0.6923076923076923,1.3709364894174507,False,title:models & abstract:reasoning
+high,13,9,0.6923076923076923,1.3709364894174507,False,title:programming & abstract:recently
+high,13,9,0.6923076923076923,1.3709364894174507,False,venue:iclp & abstract:regarding
+high,13,9,0.6923076923076923,1.3709364894174507,False,title:networks & abstract:results
+high,13,9,0.6923076923076923,1.3709364894174507,False,venue:kr & abstract:understand
+high,21,13,0.6190476190476191,1.3691233234351365,False,year:2019-2022 & abstract:help
+high,21,13,0.6190476190476191,1.3691233234351365,False,year:>=2023 & abstract:integrating
+high,21,13,0.6190476190476191,1.3691233234351365,False,title:probabilistic & abstract:provide
+high,21,13,0.6190476190476191,1.3691233234351365,False,venue:lpnmr & abstract:work
+high,36,20,0.5555555555555556,1.3687119918756356,False,venue:iclp & abstract:understanding
+high,456,186,0.40789473684210525,1.367382505144405,True,venue:iclp
+high,45,24,0.5333333333333333,1.366644833347487,False,title:reasoning & abstract:programming
+high,19,12,0.631578947368421,1.365059603612778,False,year:2019-2022 & abstract:datasets
+high,19,12,0.631578947368421,1.365059603612778,False,venue:iclp & abstract:generates
+high,19,12,0.631578947368421,1.365059603612778,False,title:probabilistic & abstract:properties
+high,15,10,0.6666666666666666,1.3641835912316105,False,abstract:pearl
+high,15,10,0.6666666666666666,1.3641835912316105,False,author:francesco ricca
+high,15,10,0.6666666666666666,1.3641835912316105,False,author:tran cao son
+high,15,10,0.6666666666666666,1.3641835912316105,False,title:programming & abstract:context
+high,15,10,0.6666666666666666,1.3641835912316105,False,title:learning & abstract:domain
+high,15,10,0.6666666666666666,1.3641835912316105,False,title:graph & abstract:graphs
+high,15,10,0.6666666666666666,1.3641835912316105,False,year:2019-2022 & abstract:interface
+high,15,10,0.6666666666666666,1.3641835912316105,False,title:programs & abstract:knowledge
+high,15,10,0.6666666666666666,1.3641835912316105,False,venue:kr & abstract:logic-based
+high,15,10,0.6666666666666666,1.3641835912316105,False,year:2019-2022 & abstract:proposes
+high,15,10,0.6666666666666666,1.3641835912316105,False,title:knowledge & abstract:representation
+high,15,10,0.6666666666666666,1.3641835912316105,False,title:probabilistic & abstract:structure
+high,15,10,0.6666666666666666,1.3641835912316105,False,title:networks & abstract:used
+high,17,11,0.6470588235294118,1.3629812984816694,False,abstract:asp-based
+high,17,11,0.6470588235294118,1.3629812984816694,False,abstract:estimation
+high,17,11,0.6470588235294118,1.3629812984816694,False,abstract:llm
+high,17,11,0.6470588235294118,1.3629812984816694,False,abstract:understood
+high,17,11,0.6470588235294118,1.3629812984816694,False,title:solving & abstract:answer
+high,17,11,0.6470588235294118,1.3629812984816694,False,title:probabilistic & abstract:case
+high,17,11,0.6470588235294118,1.3629812984816694,False,venue:iclp & abstract:causal
+high,17,11,0.6470588235294118,1.3629812984816694,False,venue:iclp & abstract:explanation
+high,17,11,0.6470588235294118,1.3629812984816694,False,title:programming & abstract:method
+high,17,11,0.6470588235294118,1.3629812984816694,False,title:language & abstract:models
+high,17,11,0.6470588235294118,1.3629812984816694,False,title:probabilistic & abstract:propose
+high,17,11,0.6470588235294118,1.3629812984816694,False,title:knowledge & abstract:semantics
+high,17,11,0.6470588235294118,1.3629812984816694,True,venue:kr & abstract:structural
+high,85,41,0.4823529411764706,1.3627571899438795,True,abstract:understanding
+high,34,19,0.5588235294117647,1.3595609425820812,False,year:2019-2022 & abstract:provided
+high,71,35,0.49295774647887325,1.3558693643765243,True,venue:kr & abstract:evaluation
+high,57,29,0.5087719298245614,1.3520656370187603,True,venue:iclp & abstract:representation
+high,41,22,0.5365853658536586,1.3477094153488547,True,title:programs & abstract:set
+high,62,31,0.5,1.3446998206988783,True,abstract:artificial
+high,84,40,0.47619047619047616,1.3378838104736017,False,venue:iclp & abstract:problems
+high,39,21,0.5384615384615384,1.3375102054149344,True,abstract:proposes
+high,53,27,0.5094339622641509,1.3333475405410875,True,venue:iclp & abstract:large
+high,75,36,0.48,1.3238017875237669,True,venue:kr & abstract:methods
+high,44,23,0.5227272727272727,1.3227484143596242,False,title:logic programming & abstract:programming
+high,90,42,0.4666666666666667,1.3200021547805039,True,venue:iclp & abstract:systems
+high,26,15,0.5769230769230769,1.3190431244052623,False,year:>=2023 & abstract:lack
+high,26,15,0.5769230769230769,1.3190431244052623,True,year:>=2023 & abstract:robust
+high,26,15,0.5769230769230769,1.3190431244052623,False,title:learning & venue:iclp
+high,56,28,0.5,1.3163017136845612,True,abstract:intelligence
+high,56,28,0.5,1.3163017136845612,False,venue:iclp & abstract:existing
+high,56,28,0.5,1.3163017136845612,False,venue:iclp & abstract:solving
+high,597,231,0.3869346733668342,1.3156791665131768,True,abstract:set
+high,24,14,0.5833333333333334,1.3079890576571178,False,venue:iclp & abstract:challenges
+high,24,14,0.5833333333333334,1.3079890576571178,False,title:learning & abstract:work
+high,76,36,0.47368421052631576,1.3047266119314158,False,venue:iclp & abstract:program
+high,22,13,0.5909090909090909,1.2966730538766775,False,venue:iclp & abstract:input
+high,120,53,0.44166666666666665,1.291915867297259,True,abstract:network
+high,31,17,0.5483870967741935,1.2907806617169257,True,venue:iclp & abstract:focus
+high,57,28,0.49122807017543857,1.290732631573346,False,venue:kr & abstract:tasks
+high,38,20,0.5263157894736842,1.287378324486847,False,abstract:logic-based
+high,20,12,0.6,1.2852438609746317,False,abstract:black-box
+high,20,12,0.6,1.2852438609746317,False,venue:iclp & abstract:base
+high,20,12,0.6,1.2852438609746317,True,venue:iclp & abstract:text
+high,50,25,0.5,1.2835027499306497,False,venue:iclp & abstract:complex
+high,50,25,0.5,1.2835027499306497,True,year:2019-2022 & abstract:evaluate
+high,137,59,0.4306569343065693,1.2777612708187798,True,abstract:tasks
+high,60,29,0.48333333333333334,1.2773975103418582,False,venue:iclp & abstract:applications
+high,29,16,0.5517241379310345,1.277338556211655,False,title:logic & abstract:learning
+high,29,16,0.5517241379310345,1.277338556211655,False,title:logic & abstract:problems
+high,29,16,0.5517241379310345,1.277338556211655,True,title:learning & venue:kr
+high,36,19,0.5277777777777778,1.2741503867199346,False,venue:iclp & abstract:modeling
+high,18,11,0.6111111111111112,1.273969572641357,False,abstract:named
+high,18,11,0.6111111111111112,1.273969572641357,False,venue:iclp & abstract:crucial
+high,18,11,0.6111111111111112,1.273969572641357,False,venue:iclp & abstract:inductive
+high,18,11,0.6111111111111112,1.273969572641357,False,venue:kr & abstract:local
+high,48,24,0.5,1.2713865080751765,False,abstract:facts
+high,63,30,0.47619047619047616,1.2656180873850427,False,abstract:accuracy
+high,41,21,0.5121951219512195,1.2642821216725175,False,venue:kr & abstract:cases
+high,16,10,0.625,1.2633319561120098,False,abstract:xai
+high,16,10,0.625,1.2633319561120098,False,title:probabilistic & abstract:algorithms
+high,16,10,0.625,1.2633319561120098,False,title:learning & abstract:approaches
+high,16,10,0.625,1.2633319561120098,False,title:logic & abstract:developed
+high,16,10,0.625,1.2633319561120098,False,venue:kr & abstract:identifying
+high,16,10,0.625,1.2633319561120098,False,venue:iclp & abstract:investigate
+high,16,10,0.625,1.2633319561120098,False,year:2019-2022 & abstract:prediction
+high,16,10,0.625,1.2633319561120098,False,title:reasoning & abstract:probabilistic
+high,16,10,0.625,1.2633319561120098,False,venue:iclp & abstract:resulting
+high,16,10,0.625,1.2633319561120098,False,title:approach & abstract:set
+high,16,10,0.625,1.2633319561120098,False,venue:iclp & abstract:supports
+high,16,10,0.625,1.2633319561120098,False,title:probabilistic & abstract:uncertainty
+high,16,10,0.625,1.2633319561120098,False,venue:lpnmr & abstract:used
+high,16,10,0.625,1.2633319561120098,False,title:temporal & year:2019-2022
+high,27,15,0.5555555555555556,1.2630632131337585,False,title:learning & abstract:propose
+high,34,18,0.5294117647058824,1.2600760712733856,False,venue:kr & abstract:complex
+high,34,18,0.5294117647058824,1.2600760712733856,True,venue:kr & abstract:machine
+high,46,23,0.5,1.258586095436616,False,venue:iclp & abstract:domain
+high,46,23,0.5,1.258586095436616,False,venue:kr & abstract:performance
+high,46,23,0.5,1.258586095436616,False,venue:iclp & abstract:process
+high,14,9,0.6428571428571429,1.2542129680304512,False,abstract:activation
+high,14,9,0.6428571428571429,1.2542129680304512,False,abstract:ease
+high,14,9,0.6428571428571429,1.2542129680304512,False,title:learning & abstract:data
+high,14,9,0.6428571428571429,1.2542129680304512,False,title:logic & abstract:discuss
+high,14,9,0.6428571428571429,1.2542129680304512,False,venue:iclp & abstract:focuses
+high,14,9,0.6428571428571429,1.2542129680304512,False,title:programs & abstract:given
+high,14,9,0.6428571428571429,1.2542129680304512,False,venue:kr & abstract:humans
+high,14,9,0.6428571428571429,1.2542129680304512,False,title:language & abstract:logic
+high,14,9,0.6428571428571429,1.2542129680304512,False,title:logic & abstract:means
+high,14,9,0.6428571428571429,1.2542129680304512,False,year:>=2023 & abstract:performing
+high,14,9,0.6428571428571429,1.2542129680304512,False,title:approach & abstract:programming
+high,14,9,0.6428571428571429,1.2542129680304512,False,venue:iclp & abstract:represent
+high,14,9,0.6428571428571429,1.2542129680304512,False,year:>=2023 & abstract:tackle
+high,14,9,0.6428571428571429,1.2542129680304512,False,title:probabilistic & abstract:used
+high,14,9,0.6428571428571429,1.2542129680304512,False,title:learning & title:logic
+high,14,9,0.6428571428571429,1.2542129680304512,False,title:approach & venue:iclp
+high,10,7,0.7,1.2489730327884878,False,abstract:camera
+high,10,7,0.7,1.2489730327884878,False,venue:kr & abstract:achieves
+high,10,7,0.7,1.2489730327884878,False,title:knowledge & abstract:approaches
+high,10,7,0.7,1.2489730327884878,False,title:logic & abstract:associated
+high,10,7,0.7,1.2489730327884878,False,venue:lpnmr & abstract:atoms
+high,10,7,0.7,1.2489730327884878,False,title:probabilistic & abstract:calculus
+high,10,7,0.7,1.2489730327884878,False,venue:kr & abstract:demonstrates
+high,10,7,0.7,1.2489730327884878,False,title:programming & abstract:developed
+high,10,7,0.7,1.2489730327884878,False,title:asp & abstract:different
+high,10,7,0.7,1.2489730327884878,False,venue:lpnmr & abstract:domain
+high,10,7,0.7,1.2489730327884878,False,venue:iclp & abstract:domain-specific
+high,10,7,0.7,1.2489730327884878,False,title:probabilistic & abstract:extended
+high,10,7,0.7,1.2489730327884878,False,title:programming & abstract:finding
+high,10,7,0.7,1.2489730327884878,False,title:networks & abstract:given
+high,10,7,0.7,1.2489730327884878,False,title:programming & abstract:goal-directed
+high,10,7,0.7,1.2489730327884878,False,title:programs & abstract:information
+high,10,7,0.7,1.2489730327884878,False,year:>=2023 & abstract:interpret
+high,10,7,0.7,1.2489730327884878,False,venue:iclp & abstract:intuitive
+high,10,7,0.7,1.2489730327884878,False,title:representation & abstract:knowledge
+high,10,7,0.7,1.2489730327884878,False,title:logic & abstract:local
+high,10,7,0.7,1.2489730327884878,False,venue:iclp & abstract:medical
+high,10,7,0.7,1.2489730327884878,False,title:decision & abstract:models
+high,10,7,0.7,1.2489730327884878,False,title:natural language & abstract:natural
+high,10,7,0.7,1.2489730327884878,False,title:knowledge & abstract:performance
+high,10,7,0.7,1.2489730327884878,False,title:networks & abstract:problems
+high,10,7,0.7,1.2489730327884878,False,title:based & abstract:programming
+high,10,7,0.7,1.2489730327884878,False,title:machine & abstract:programming
+high,10,7,0.7,1.2489730327884878,False,title:counting & abstract:programming
+high,10,7,0.7,1.2489730327884878,False,title:approach & abstract:proposed
+high,10,7,0.7,1.2489730327884878,False,venue:lpnmr & abstract:provides
+high,10,7,0.7,1.2489730327884878,False,title:answering & abstract:reasoning
+high,10,7,0.7,1.2489730327884878,False,title:learning & abstract:requires
+high,10,7,0.7,1.2489730327884878,False,title:programming & abstract:result
+high,10,7,0.7,1.2489730327884878,False,title:programming & abstract:resulting
+high,10,7,0.7,1.2489730327884878,False,venue:kr & abstract:scenario
+high,10,7,0.7,1.2489730327884878,False,year:2019-2022 & abstract:sensor
+high,10,7,0.7,1.2489730327884878,False,year:2019-2022 & abstract:sensors
+high,10,7,0.7,1.2489730327884878,False,title:logic programming & abstract:set
+high,10,7,0.7,1.2489730327884878,False,year:2019-2022 & abstract:splitting
+high,10,7,0.7,1.2489730327884878,False,venue:lpnmr & abstract:state-of-the-art
+high,10,7,0.7,1.2489730327884878,False,venue:kr & abstract:type
+high,10,7,0.7,1.2489730327884878,False,year:2019-2022 & abstract:urban
+high,10,7,0.7,1.2489730327884878,False,title:logic programming & title:probabilistic
+high,10,7,0.7,1.2489730327884878,False,author:pedro cabalar & year:2019-2022
+high,10,7,0.7,1.2489730327884878,False,title:probabilistic logic & year:2019-2022
+high,10,7,0.7,1.2489730327884878,False,title:large & year:>=2023
+high,12,8,0.6666666666666666,1.2482914502306266,False,abstract:ilp
+high,12,8,0.6666666666666666,1.2482914502306266,False,venue:iclp & abstract:automatic
+high,12,8,0.6666666666666666,1.2482914502306266,False,title:programming & abstract:evaluation
+high,12,8,0.6666666666666666,1.2482914502306266,False,title:learning & abstract:features
+high,12,8,0.6666666666666666,1.2482914502306266,False,venue:kr & abstract:global
+high,12,8,0.6666666666666666,1.2482914502306266,False,title:learning & abstract:implementation
+high,12,8,0.6666666666666666,1.2482914502306266,False,year:>=2023 & abstract:inputs
+high,12,8,0.6666666666666666,1.2482914502306266,False,venue:iclp & abstract:justification
+high,12,8,0.6666666666666666,1.2482914502306266,False,year:>=2023 & abstract:map
+high,12,8,0.6666666666666666,1.2482914502306266,False,title:networks & abstract:models
+high,12,8,0.6666666666666666,1.2482914502306266,False,venue:kr & abstract:needed
+high,12,8,0.6666666666666666,1.2482914502306266,False,title:logic programming & abstract:new
+high,12,8,0.6666666666666666,1.2482914502306266,False,title:networks & abstract:novel
+high,12,8,0.6666666666666666,1.2482914502306266,False,venue:iclp & abstract:objects
+high,12,8,0.6666666666666666,1.2482914502306266,False,venue:lpnmr & abstract:proposed
+high,12,8,0.6666666666666666,1.2482914502306266,False,venue:cav & abstract:sensors
+high,12,8,0.6666666666666666,1.2482914502306266,False,venue:iclp & abstract:structured
+high,12,8,0.6666666666666666,1.2482914502306266,False,title:temporal & abstract:study
+high,12,8,0.6666666666666666,1.2482914502306266,False,title:network & venue:cav
+high,12,8,0.6666666666666666,1.2482914502306266,False,title:program & year:2019-2022
+high,25,14,0.56,1.2478820910691637,False,venue:iclp & abstract:capabilities
+high,25,14,0.56,1.2478820910691637,False,venue:iclp & abstract:inference
+high,25,14,0.56,1.2478820910691637,False,title:models & abstract:set
+high,25,14,0.56,1.2478820910691637,False,title:framework & year:2019-2022
+high,32,17,0.53125,1.2450613695924193,False,abstract:prediction
+high,44,22,0.5,1.2450346003021626,False,abstract:vehicles
+high,82,37,0.45121951219512196,1.2437496517177558,True,venue:kr & abstract:novel
+high,59,28,0.4745762711864407,1.2425129062032072,False,venue:iclp & abstract:data
+high,59,28,0.4745762711864407,1.2425129062032072,True,year:<=2018 & abstract:probabilistic
+high,182,74,0.4065934065934066,1.2399472127835203,False,venue:kr & abstract:reasoning
+high,67,31,0.4626865671641791,1.234639629709034,True,abstract:capabilities
+high,23,13,0.5652173913043478,1.231721820075238,False,abstract:trained
+high,23,13,0.5652173913043478,1.231721820075238,False,abstract:worlds
+high,57,27,0.47368421052631576,1.2300950413202747,False,venue:kr & abstract:form
+high,30,16,0.5333333333333333,1.2289973332803106,False,title:logic programs
+high,52,25,0.4807692307692308,1.228861431276814,True,title:programs & abstract:logic
+high,207,82,0.3961352657004831,1.2220304370544106,True,abstract:probabilistic
+high,35,18,0.5142857142857142,1.2195515379444413,False,year:>=2023 & abstract:generated
+high,55,26,0.4727272727272727,1.2170354959744414,False,venue:iclp & abstract:information
+high,40,20,0.5,1.21536121851952,False,abstract:outputs
+high,50,24,0.48,1.2150611239902782,True,abstract:combinatorial
+high,50,24,0.48,1.2150611239902782,False,abstract:decisions
+high,21,12,0.5714285714285714,1.2145147618154846,False,year:2019-2022 & abstract:driving
+high,21,12,0.5714285714285714,1.2145147618154846,False,venue:iclp & abstract:explore
+high,21,12,0.5714285714285714,1.2145147618154846,False,year:2019-2022 & abstract:intelligence
+high,21,12,0.5714285714285714,1.2145147618154846,False,year:>=2023 & abstract:outputs
+high,21,12,0.5714285714285714,1.2145147618154846,False,title:language & abstract:paper
+high,21,12,0.5714285714285714,1.2145147618154846,False,title:language & abstract:programming
+high,21,12,0.5714285714285714,1.2145147618154846,False,venue:iclp & abstract:symbolic
+high,21,12,0.5714285714285714,1.2145147618154846,False,year:2019-2022 & abstract:true
+high,28,15,0.5357142857142857,1.211757053358597,False,title:sets
+high,53,25,0.4716981132075472,1.2032783284053856,False,abstract:aims
+high,66,30,0.45454545454545453,1.2026624733287838,True,abstract:provided
+high,33,17,0.5151515151515151,1.2025406233274185,False,abstract:accurate
+high,33,17,0.5151515151515151,1.2025406233274185,False,abstract:extraction
+high,33,17,0.5151515151515151,1.2025406233274185,False,year:>=2023 & abstract:crucial
+high,33,17,0.5151515151515151,1.2025406233274185,False,venue:iclp & abstract:form
+high,33,17,0.5151515151515151,1.2025406233274185,False,venue:iclp & abstract:method
+high,33,17,0.5151515151515151,1.2025406233274185,False,venue:kr & abstract:semantic
+high,33,17,0.5151515151515151,1.2025406233274185,False,year:2019-2022 & abstract:vehicle
+high,115,48,0.41739130434782606,1.196769887971799,True,title:logic & year:2019-2022
+high,19,11,0.5789473684210527,1.1962124691702847,False,title:probabilistic logic
+high,19,11,0.5789473684210527,1.1962124691702847,False,venue:kr & abstract:characterize
+high,19,11,0.5789473684210527,1.1962124691702847,False,venue:cav & abstract:driving
+high,19,11,0.5789473684210527,1.1962124691702847,False,year:2019-2022 & abstract:explain
+high,19,11,0.5789473684210527,1.1962124691702847,False,venue:kr & abstract:facts
+high,19,11,0.5789473684210527,1.1962124691702847,False,venue:iclp & abstract:integrating
+high,19,11,0.5789473684210527,1.1962124691702847,False,venue:iclp & abstract:learn
+high,19,11,0.5789473684210527,1.1962124691702847,False,venue:kr & abstract:make
+high,19,11,0.5789473684210527,1.1962124691702847,False,title:solving & abstract:programming
+high,19,11,0.5789473684210527,1.1962124691702847,False,title:logic programming & abstract:reasoning
+high,19,11,0.5789473684210527,1.1962124691702847,False,year:>=2023 & abstract:text
+high,19,11,0.5789473684210527,1.1962124691702847,False,title:logic programming & abstract:work
+high,85,37,0.43529411764705883,1.1961796627705124,True,year:>=2023 & abstract:natural
+high,177,70,0.3954802259887006,1.1952212449056192,True,year:>=2023 & abstract:models
+high,200,78,0.39,1.194525719233292,False,abstract:representation
+high,26,14,0.5384615384615384,1.193191960592271,False,abstract:grounding
+high,46,22,0.4782608695652174,1.185008101068545,False,title:reasoning & abstract:set
+high,31,16,0.5161290322580645,1.1842614406563154,False,venue:cav & abstract:vehicle
+high,31,16,0.5161290322580645,1.1842614406563154,False,title:logic & title:programs
+high,41,20,0.4878048780487805,1.1823484633244066,False,title:logic & abstract:study
+high,36,18,0.5,1.1816043394643314,False,abstract:community
+high,36,18,0.5,1.1816043394643314,False,abstract:generates
+high,36,18,0.5,1.1816043394643314,False,venue:iclp & abstract:address
+high,36,18,0.5,1.1816043394643314,False,year:2019-2022 & abstract:improve
+high,36,18,0.5,1.1816043394643314,False,year:2019-2022 & abstract:limited
+high,36,18,0.5,1.1816043394643314,False,year:>=2023 & abstract:probability
+high,17,10,0.5882352941176471,1.1768132029470082,False,abstract:addressing
+high,17,10,0.5882352941176471,1.1768132029470082,False,abstract:regression
+high,17,10,0.5882352941176471,1.1768132029470082,False,author:markus hecher
+high,17,10,0.5882352941176471,1.1768132029470082,False,venue:iclp & abstract:decisions
+high,17,10,0.5882352941176471,1.1768132029470082,False,venue:iclp & abstract:end
+high,17,10,0.5882352941176471,1.1768132029470082,False,venue:iclp & abstract:explain
+high,17,10,0.5882352941176471,1.1768132029470082,False,title:reasoning & abstract:formal
+high,17,10,0.5882352941176471,1.1768132029470082,False,venue:kr & abstract:negative
+high,17,10,0.5882352941176471,1.1768132029470082,False,year:>=2023 & abstract:parameters
+high,17,10,0.5882352941176471,1.1768132029470082,False,title:logic & abstract:providing
+high,17,10,0.5882352941176471,1.1768132029470082,False,venue:lpnmr & abstract:rules
+high,203,78,0.3842364532019704,1.1758986081741705,True,abstract:evaluation
+high,24,13,0.5416666666666666,1.1731273370588986,False,abstract:domain-specific
+high,24,13,0.5416666666666666,1.1731273370588986,False,abstract:goal-directed
+high,24,13,0.5416666666666666,1.1731273370588986,False,venue:kr & abstract:compared
+high,24,13,0.5416666666666666,1.1731273370588986,False,year:>=2023 & abstract:decisions
+high,24,13,0.5416666666666666,1.1731273370588986,False,title:logic programming & abstract:paper
+high,24,13,0.5416666666666666,1.1731273370588986,False,venue:lpnmr & abstract:problem
+high,24,13,0.5416666666666666,1.1731273370588986,False,year:>=2023 & abstract:small
+high,129,52,0.40310077519379844,1.167930921735639,False,venue:kr & abstract:propose
+high,39,19,0.48717948717948717,1.1647865720298183,False,abstract:relationships
+high,39,19,0.48717948717948717,1.1647865720298183,False,venue:iclp & abstract:tasks
+high,52,24,0.46153846153846156,1.1635924112122953,False,abstract:lack
+high,34,17,0.5,1.162885967206712,False,abstract:focuses
+high,34,17,0.5,1.162885967206712,False,abstract:levels
+high,60,27,0.45,1.1627246652881293,False,year:2019-2022 & abstract:machine
+high,113,46,0.40707964601769914,1.1568943728358148,False,year:>=2023 & abstract:data
+high,15,9,0.6,1.1564193636321456,False,author:carsten lutz
+high,15,9,0.6,1.1564193636321456,False,title:ontologies
+high,15,9,0.6,1.1564193636321456,False,venue:iclp & abstract:enable
+high,15,9,0.6,1.1564193636321456,False,title:approach & abstract:knowledge
+high,15,9,0.6,1.1564193636321456,False,title:learning & abstract:method
+high,15,9,0.6,1.1564193636321456,False,venue:lpnmr & abstract:performance
+high,15,9,0.6,1.1564193636321456,False,venue:kr & abstract:precisely
+high,15,9,0.6,1.1564193636321456,False,title:programs & abstract:problems
+high,15,9,0.6,1.1564193636321456,False,title:logic programming & abstract:programs
+high,15,9,0.6,1.1564193636321456,False,title:logic & abstract:search
+high,15,9,0.6,1.1564193636321456,False,venue:kr & abstract:small
+high,15,9,0.6,1.1564193636321456,False,venue:iclp & abstract:specifically
+high,15,9,0.6,1.1564193636321456,False,title:machine & year:2019-2022
+high,85,36,0.4235294117647059,1.1552207979429743,False,year:>=2023 & abstract:methods
+high,22,12,0.5454545454545454,1.1513569938423636,False,title:language & venue:iclp
+high,42,20,0.47619047619047616,1.1511126630947717,False,abstract:interface
+high,58,26,0.4482758620689655,1.1480632541258762,False,abstract:crucial
+high,58,26,0.4482758620689655,1.1480632541258762,False,abstract:paradigm
+high,58,26,0.4482758620689655,1.1480632541258762,False,title:logic & abstract:new
+high,50,23,0.46,1.1475653882869026,False,abstract:learn
+high,50,23,0.46,1.1475653882869026,False,venue:iclp & abstract:application
+high,50,23,0.46,1.1475653882869026,False,title:logic & abstract:set
+high,114,46,0.40350877192982454,1.1460336639308464,False,abstract:probability
+high,83,35,0.42168674698795183,1.1435542897489934,False,year:>=2023 & abstract:large
+high,27,14,0.5185185185185185,1.143198546727495,False,venue:cav & abstract:autonomous
+high,27,14,0.5185185185185185,1.143198546727495,False,venue:kr & abstract:benchmarks
+high,27,14,0.5185185185185185,1.143198546727495,False,venue:kr & abstract:calculus
+high,27,14,0.5185185185185185,1.143198546727495,False,venue:iclp & abstract:discuss
+high,27,14,0.5185185185185185,1.143198546727495,False,venue:iclp & abstract:formalism
+high,32,16,0.5,1.1427323392666064,False,venue:kr & abstract:multiple
+high,45,21,0.4666666666666667,1.1398849955986863,False,abstract:identifying
+high,89,37,0.4157303370786517,1.1382002693900837,False,venue:kr & abstract:proposed
+high,115,46,0.4,1.1353769108561331,False,venue:kr & abstract:models
+high,13,8,0.6153846153846154,1.135362507533703,False,abstract:urban
+high,13,8,0.6153846153846154,1.135362507533703,False,title:natural language
+high,13,8,0.6153846153846154,1.135362507533703,False,venue:iclp & abstract:construct
+high,13,8,0.6153846153846154,1.135362507533703,False,title:logic & abstract:definition
+high,13,8,0.6153846153846154,1.135362507533703,False,title:logic & abstract:design
+high,13,8,0.6153846153846154,1.135362507533703,False,venue:iclp & abstract:despite
+high,13,8,0.6153846153846154,1.135362507533703,False,year:2019-2022 & abstract:false
+high,13,8,0.6153846153846154,1.135362507533703,False,venue:lpnmr & abstract:general
+high,13,8,0.6153846153846154,1.135362507533703,False,year:2019-2022 & abstract:goal-directed
+high,13,8,0.6153846153846154,1.135362507533703,False,year:>=2023 & abstract:grounding
+high,13,8,0.6153846153846154,1.135362507533703,False,title:logic & abstract:implementation
+high,13,8,0.6153846153846154,1.135362507533703,False,title:models & abstract:natural
+high,13,8,0.6153846153846154,1.135362507533703,False,title:probabilistic & abstract:notion
+high,13,8,0.6153846153846154,1.135362507533703,False,venue:kr & abstract:offers
+high,13,8,0.6153846153846154,1.135362507533703,False,title:sets & abstract:paper
+high,13,8,0.6153846153846154,1.135362507533703,False,title:framework & abstract:present
+high,13,8,0.6153846153846154,1.135362507533703,False,venue:lpnmr & abstract:provide
+high,13,8,0.6153846153846154,1.135362507533703,False,title:knowledge & abstract:state-of-the-art
+high,13,8,0.6153846153846154,1.135362507533703,False,year:>=2023 & abstract:taking
+high,13,8,0.6153846153846154,1.135362507533703,False,title:models & abstract:techniques
+high,165,63,0.38181818181818183,1.1347919463091445,False,abstract:complex
+high,40,19,0.475,1.1324603277941458,False,year:2019-2022 & abstract:definition
+high,40,19,0.475,1.1324603277941458,False,venue:kr & abstract:resulting
+high,48,22,0.4583333333333333,1.1305918876523944,False,venue:iclp & abstract:novel
+high,48,22,0.4583333333333333,1.1305918876523944,False,year:>=2023 & abstract:solve
+high,136,53,0.3897058823529412,1.130001033083955,False,abstract:machine
+high,20,11,0.55,1.1276372834467072,False,abstract:outcome
+high,20,11,0.55,1.1276372834467072,False,author:torsten schaub
+high,20,11,0.55,1.1276372834467072,False,venue:iclp & abstract:alternative
+high,20,11,0.55,1.1276372834467072,False,title:learning & abstract:case
+high,20,11,0.55,1.1276372834467072,False,venue:iclp & abstract:directly
+high,20,11,0.55,1.1276372834467072,False,venue:iclp & abstract:generating
+high,20,11,0.55,1.1276372834467072,False,year:>=2023 & abstract:processing
+high,20,11,0.55,1.1276372834467072,False,venue:iclp & abstract:processing
+high,20,11,0.55,1.1276372834467072,False,venue:iclp & abstract:real-world
+high,20,11,0.55,1.1276372834467072,False,year:2019-2022 & abstract:scenario
+high,20,11,0.55,1.1276372834467072,False,title:solving & abstract:set
+high,20,11,0.55,1.1276372834467072,False,year:2019-2022 & abstract:situation
+high,20,11,0.55,1.1276372834467072,False,title:learning & abstract:systems
+high,20,11,0.55,1.1276372834467072,False,title:based & year:2019-2022
+high,35,17,0.4857142857142857,1.1258106792192157,False,abstract:statistical
+high,35,17,0.4857142857142857,1.1258106792192157,False,title:reasoning & abstract:present
+high,35,17,0.4857142857142857,1.1258106792192157,False,venue:kr & abstract:solve
+high,209,77,0.3684210526315789,1.1230947208953737,False,abstract:rules
+high,62,27,0.43548387096774194,1.1218200387263157,False,year:>=2023 & abstract:research
+high,43,20,0.46511627906976744,1.1215113212157515,False,abstract:tractable
+high,30,15,0.5,1.1209501345521402,False,year:2019-2022 & abstract:autonomous
+high,25,13,0.52,1.1199753165523292,False,year:2019-2022 & abstract:challenges
+high,25,13,0.52,1.1199753165523292,False,venue:lpnmr & abstract:different
+high,25,13,0.52,1.1199753165523292,False,venue:iclp & abstract:encoding
+high,25,13,0.52,1.1199753165523292,False,venue:iclp & abstract:experimental
+high,82,34,0.4146341463414634,1.116540873150905,False,abstract:small
+high,11,7,0.6363636363636364,1.1144939327432657,False,abstract:discovery
+high,11,7,0.6363636363636364,1.1144939327432657,False,abstract:non-experts
+high,11,7,0.6363636363636364,1.1144939327432657,False,abstract:predicting
+high,11,7,0.6363636363636364,1.1144939327432657,False,title:probabilistic & abstract:abstract
+high,11,7,0.6363636363636364,1.1144939327432657,False,venue:kr & abstract:applying
+high,11,7,0.6363636363636364,1.1144939327432657,False,title:reasoning & abstract:calculus
+high,11,7,0.6363636363636364,1.1144939327432657,False,venue:cav & abstract:classification
+high,11,7,0.6363636363636364,1.1144939327432657,False,venue:iclp & abstract:configuration
+high,11,7,0.6363636363636364,1.1144939327432657,False,title:probabilistic & abstract:constraints
+high,11,7,0.6363636363636364,1.1144939327432657,False,title:logic & abstract:construction
+high,11,7,0.6363636363636364,1.1144939327432657,False,year:2019-2022 & abstract:determining
+high,11,7,0.6363636363636364,1.1144939327432657,False,title:reasoning & abstract:discuss
+high,11,7,0.6363636363636364,1.1144939327432657,False,venue:kr & abstract:extract
+high,11,7,0.6363636363636364,1.1144939327432657,False,title:logic & abstract:focus
+high,11,7,0.6363636363636364,1.1144939327432657,False,year:>=2023 & abstract:focused
+high,11,7,0.6363636363636364,1.1144939327432657,False,title:learning & abstract:instances
+high,11,7,0.6363636363636364,1.1144939327432657,False,title:systems & abstract:knowledge
+high,11,7,0.6363636363636364,1.1144939327432657,False,title:machine learning & abstract:learning
+high,11,7,0.6363636363636364,1.1144939327432657,False,title:machine & abstract:learning
+high,11,7,0.6363636363636364,1.1144939327432657,False,title:probabilistic & abstract:linear
+high,11,7,0.6363636363636364,1.1144939327432657,False,title:models & abstract:methods
+high,11,7,0.6363636363636364,1.1144939327432657,False,title:machine & abstract:performance
+high,11,7,0.6363636363636364,1.1144939327432657,False,venue:iclp & abstract:popular
+high,11,7,0.6363636363636364,1.1144939327432657,False,year:>=2023 & abstract:problem-solving
+high,11,7,0.6363636363636364,1.1144939327432657,False,title:tool & abstract:programming
+high,11,7,0.6363636363636364,1.1144939327432657,False,title:knowledge & abstract:proposed
+high,11,7,0.6363636363636364,1.1144939327432657,False,venue:iclp & abstract:required
+high,11,7,0.6363636363636364,1.1144939327432657,False,title:probabilistic & abstract:result
+high,11,7,0.6363636363636364,1.1144939327432657,False,title:learning & abstract:small
+high,11,7,0.6363636363636364,1.1144939327432657,False,title:solving & abstract:solve
+high,11,7,0.6363636363636364,1.1144939327432657,False,title:knowledge & abstract:systems
+high,11,7,0.6363636363636364,1.1144939327432657,False,title:probabilistic & abstract:terms
+high,11,7,0.6363636363636364,1.1144939327432657,False,title:learning & abstract:trained
+high,11,7,0.6363636363636364,1.1144939327432657,False,year:<=2018 & abstract:unlike
+high,11,7,0.6363636363636364,1.1144939327432657,False,title:argumentation & abstract:used
+high,11,7,0.6363636363636364,1.1144939327432657,False,venue:iclp & abstract:widely
+high,11,7,0.6363636363636364,1.1144939327432657,False,title:based & venue:iclp
+high,11,7,0.6363636363636364,1.1144939327432657,False,title:machine learning & year:2019-2022
+high,46,21,0.45652173913043476,1.1125781292899857,False,title:language
+high,91,37,0.4065934065934066,1.111290250971334,False,year:>=2023 & abstract:formal
+high,470,159,0.3382978723404255,1.111091162879236,True,abstract:reasoning
+high,661,218,0.329803328290469,1.1107603936135733,True,venue:kr
+high,60,26,0.43333333333333335,1.1063229281484845,False,title:logic & venue:kr
+high,160,60,0.375,1.10548071142287,False,abstract:domain
+high,49,22,0.4489795918367347,1.105243110863421,False,year:2019-2022 & abstract:solution
+high,33,16,0.48484848484848486,1.104069651144834,False,abstract:distributions
+high,33,16,0.48484848484848486,1.104069651144834,False,abstract:employ
+high,33,16,0.48484848484848486,1.104069651144834,False,abstract:external
+high,33,16,0.48484848484848486,1.104069651144834,False,abstract:legal
+high,83,34,0.40963855421686746,1.1020370428724091,False,abstract:represent
+high,41,19,0.4634146341463415,1.1019084403045216,False,year:2019-2022 & abstract:search
+high,18,10,0.5555555555555556,1.1016812141843961,False,author:gopal gupta
+high,18,10,0.5555555555555556,1.1016812141843961,False,title:machine learning
+high,18,10,0.5555555555555556,1.1016812141843961,False,title:scheduling
+high,18,10,0.5555555555555556,1.1016812141843961,False,title:logic & abstract:evaluation
+high,18,10,0.5555555555555556,1.1016812141843961,False,year:>=2023 & abstract:ontology
+high,18,10,0.5555555555555556,1.1016812141843961,False,title:logic & abstract:techniques
+high,18,10,0.5555555555555556,1.1016812141843961,False,title:programs & abstract:used
+high,18,10,0.5555555555555556,1.1016812141843961,False,title:learning & title:machine
+high,52,23,0.4423076923076923,1.0991917486872174,False,title:programs & year:2019-2022
+high,66,28,0.42424242424242425,1.0991609877560091,False,venue:kr & abstract:recent
+high,28,14,0.5,1.0973074958023294,False,abstract:map
+high,28,14,0.5,1.0973074958023294,False,title:machine
+high,98,39,0.3979591836734694,1.0967205076092925,False,venue:kr & abstract:use
+high,217,78,0.35944700460829493,1.0961780937468109,False,abstract:methods
+high,128,49,0.3828125,1.0948717270266648,False,venue:kr & abstract:work
+high,119,46,0.3865546218487395,1.094677542153693,False,venue:kr & abstract:present
+high,23,12,0.5217391304347826,1.094584778224787,False,year:2019-2022 & abstract:derive
+high,23,12,0.5217391304347826,1.094584778224787,False,venue:kr & abstract:effects
+high,23,12,0.5217391304347826,1.094584778224787,False,venue:kr & abstract:evaluated
+high,23,12,0.5217391304347826,1.094584778224787,False,venue:lpnmr & abstract:language
+high,23,12,0.5217391304347826,1.094584778224787,False,venue:iclp & abstract:limitations
+high,23,12,0.5217391304347826,1.094584778224787,False,venue:kr & abstract:world
+high,55,24,0.43636363636363634,1.094183131166237,False,venue:kr & abstract:techniques
+high,72,30,0.4166666666666667,1.094047525588935,False,abstract:explore
+high,165,61,0.3696969696969697,1.0916035280131358,False,abstract:input
+high,36,17,0.4722222222222222,1.091065955657573,False,abstract:learned
+high,156,58,0.3717948717948718,1.089965631932656,False,year:2019-2022 & abstract:propose
+high,47,21,0.44680851063829785,1.0865676618652556,False,abstract:robust
+high,47,21,0.44680851063829785,1.0865676618652556,False,year:2019-2022 & abstract:extended
+high,286,99,0.34615384615384615,1.084705500756199,False,abstract:data
+high,163,60,0.36809815950920244,1.083974421965803,False,abstract:research
+high,64,27,0.421875,1.0837298413242238,False,title:logic & abstract:programs
+high,39,18,0.46153846153846156,1.080936937376424,False,abstract:vehicle
+high,39,18,0.46153846153846156,1.080936937376424,False,venue:kr & abstract:concept
+high,39,18,0.46153846153846156,1.080936937376424,False,venue:iclp & abstract:methods
+high,39,18,0.46153846153846156,1.080936937376424,False,year:>=2023 & abstract:require
+high,39,18,0.46153846153846156,1.080936937376424,False,title:using & abstract:using
+high,31,15,0.4838709677419355,1.0805576297947794,False,abstract:medical
+high,31,15,0.4838709677419355,1.0805576297947794,False,title:graph
+high,76,31,0.40789473684210525,1.0765641737244678,False,abstract:base
+high,53,23,0.4339622641509434,1.076522814997371,False,abstract:explain
+high,376,126,0.3351063829787234,1.0762016413697768,False,year:2019-2022 & abstract:paper
+high,85,34,0.4,1.074142408542195,False,venue:kr & abstract:approaches
+high,94,37,0.39361702127659576,1.0732516173042914,False,venue:kr & abstract:problems
+high,16,9,0.5625,1.0731550450768976,False,abstract:bayesian
+high,16,9,0.5625,1.0731550450768976,False,abstract:predictive
+high,16,9,0.5625,1.0731550450768976,False,title:logic & abstract:complex
+high,16,9,0.5625,1.0731550450768976,False,venue:iclp & abstract:consider
+high,16,9,0.5625,1.0731550450768976,False,year:>=2023 & abstract:distribution
+high,16,9,0.5625,1.0731550450768976,False,venue:iclp & abstract:engine
+high,16,9,0.5625,1.0731550450768976,False,year:2019-2022 & abstract:generates
+high,16,9,0.5625,1.0731550450768976,False,title:logic & abstract:graphs
+high,16,9,0.5625,1.0731550450768976,False,venue:iclp & abstract:obtain
+high,16,9,0.5625,1.0731550450768976,False,venue:iclp & abstract:operator
+high,16,9,0.5625,1.0731550450768976,False,venue:kr & abstract:parameters
+high,16,9,0.5625,1.0731550450768976,False,venue:iclp & abstract:shows
+high,16,9,0.5625,1.0731550450768976,False,year:2019-2022 & abstract:unified
+high,26,13,0.5,1.0715235550467328,False,title:using & abstract:knowledge
+high,378,126,0.3333333333333333,1.0702900071655912,False,abstract:models
+high,45,20,0.4444444444444444,1.0667158360823712,False,year:2019-2022 & abstract:task
+high,45,20,0.4444444444444444,1.0667158360823712,False,title:logic & abstract:using
+high,21,11,0.5238095238095238,1.0666662322006033,False,year:>=2023 & abstract:applying
+high,21,11,0.5238095238095238,1.0666662322006033,False,title:logic & abstract:form
+high,21,11,0.5238095238095238,1.0666662322006033,False,venue:kr & abstract:human
+high,21,11,0.5238095238095238,1.0666662322006033,False,venue:kr & abstract:positive
+high,21,11,0.5238095238095238,1.0666662322006033,False,venue:iclp & abstract:powerful
+high,80,32,0.4,1.0610661136295672,False,venue:kr & abstract:possible
+high,37,17,0.4594594594594595,1.058434688628671,False,venue:iclp & abstract:search
+high,37,17,0.4594594594594595,1.058434688628671,False,title:using & venue:iclp
+high,202,71,0.35148514851485146,1.0574391806014085,False,abstract:sets
+high,29,14,0.4827586206896552,1.0550231505483405,False,abstract:heuristics
+high,29,14,0.4827586206896552,1.0550231505483405,False,year:>=2023 & abstract:supports
+high,284,96,0.3380281690140845,1.0544019075232745,False,title:logic
+high,111,42,0.3783783783783784,1.0532101764669566,False,abstract:inference
+high,40,18,0.45,1.051143845070118,False,venue:kr & abstract:inference
+high,40,18,0.45,1.051143845070118,False,title:logic & abstract:results
+high,40,18,0.45,1.051143845070118,False,venue:kr & abstract:state-of-the-art
+high,102,39,0.38235294117647056,1.050755193179126,False,year:2019-2022 & abstract:method
+high,60,25,0.4166666666666667,1.0505525708206231,False,venue:kr & abstract:allows
+high,69,28,0.4057971014492754,1.0474817125782543,False,abstract:challenges
+high,24,12,0.5,1.0432542549542234,False,abstract:driving
+high,24,12,0.5,1.0432542549542234,False,abstract:entities
+high,24,12,0.5,1.0432542549542234,False,abstract:performing
+high,24,12,0.5,1.0432542549542234,False,venue:iclp & abstract:combining
+high,24,12,0.5,1.0432542549542234,False,year:>=2023 & abstract:global
+high,24,12,0.5,1.0432542549542234,False,title:logic & abstract:particular
+high,32,15,0.46875,1.0430220267858379,False,venue:iclp & abstract:case
+high,32,15,0.46875,1.0430220267858379,False,venue:kr & abstract:database
+high,32,15,0.46875,1.0430220267858379,False,venue:kr & abstract:explore
+high,32,15,0.46875,1.0430220267858379,False,year:>=2023 & abstract:perform
+high,32,15,0.46875,1.0430220267858379,False,title:logic & abstract:probabilistic
+high,109,41,0.3761467889908257,1.0420684921914047,False,abstract:agents
+high,14,8,0.5714285714285714,1.0416841351294257,False,abstract:develops
+high,14,8,0.5714285714285714,1.0416841351294257,False,abstract:differentiable
+high,14,8,0.5714285714285714,1.0416841351294257,False,venue:iclp & abstract:boolean
+high,14,8,0.5714285714285714,1.0416841351294257,False,venue:lpnmr & abstract:constraints
+high,14,8,0.5714285714285714,1.0416841351294257,False,venue:kr & abstract:deal
+high,14,8,0.5714285714285714,1.0416841351294257,False,year:2019-2022 & abstract:deal
+high,14,8,0.5714285714285714,1.0416841351294257,False,venue:iclp & abstract:extending
+high,14,8,0.5714285714285714,1.0416841351294257,False,venue:iclp & abstract:focused
+high,14,8,0.5714285714285714,1.0416841351294257,False,venue:kr & abstract:implicit
+high,14,8,0.5714285714285714,1.0416841351294257,False,title:answering & abstract:language
+high,14,8,0.5714285714285714,1.0416841351294257,False,title:using & abstract:learning
+high,14,8,0.5714285714285714,1.0416841351294257,False,venue:iclp & abstract:patterns
+high,14,8,0.5714285714285714,1.0416841351294257,False,venue:iclp & abstract:probability
+high,14,8,0.5714285714285714,1.0416841351294257,False,title:counting & abstract:set
+high,14,8,0.5714285714285714,1.0416841351294257,False,title:knowledge & abstract:using
+high,14,8,0.5714285714285714,1.0416841351294257,False,title:framework & venue:iclp
+high,131,48,0.366412213740458,1.0415518893098241,False,abstract:solve
+high,338,111,0.32840236686390534,1.0399719724836036,False,abstract:different
+high,49,21,0.42857142857142855,1.0380778777458608,False,title:reasoning & abstract:logic
+high,138,50,0.36231884057971014,1.0361812916746205,False,year:2019-2022 & abstract:programs
+high,19,10,0.5263157894736842,1.0357695151138944,False,abstract:outcomes
+high,19,10,0.5263157894736842,1.0357695151138944,False,title:revision
+high,19,10,0.5263157894736842,1.0357695151138944,False,venue:kr & abstract:definition
+high,19,10,0.5263157894736842,1.0357695151138944,False,year:2019-2022 & abstract:engine
+high,19,10,0.5263157894736842,1.0357695151138944,False,venue:kr & abstract:generate
+high,19,10,0.5263157894736842,1.0357695151138944,False,title:models & abstract:language
+high,19,10,0.5263157894736842,1.0357695151138944,False,title:reasoning & abstract:representation
+high,19,10,0.5263157894736842,1.0357695151138944,False,title:models & abstract:using
+high,52,22,0.4230769230769231,1.0356681156674976,False,abstract:ontology
+high,52,22,0.4230769230769231,1.0356681156674976,False,abstract:patterns
+high,52,22,0.4230769230769231,1.0356681156674976,False,title:logic & abstract:approach
+high,148,53,0.3581081081081081,1.0330871282107739,False,year:2019-2022 & abstract:framework
+high,79,31,0.3924050632911392,1.0325864968116931,False,abstract:definition
+high,110,41,0.37272727272727274,1.0319777554540182,False,year:>=2023 & abstract:approaches
+high,73,29,0.3972602739726027,1.0315954994395777,False,abstract:epistemic
+high,73,29,0.3972602739726027,1.0315954994395777,False,venue:kr & abstract:time
+high,230,78,0.3391304347826087,1.0313075260584417,False,abstract:performance
+high,67,27,0.40298507462686567,1.0312595168218837,False,year:2019-2022 & abstract:process
+high,67,27,0.40298507462686567,1.0312595168218837,False,title:logic & abstract:reasoning
+high,38,17,0.4473684210526316,1.0277264603656133,False,title:logic & abstract:systems
+high,27,13,0.48148148148148145,1.0271621753373676,False,abstract:unified
+high,27,13,0.48148148148148145,1.0271621753373676,False,title:reasoning & abstract:language
+high,27,13,0.48148148148148145,1.0271621753373676,False,venue:iclp & abstract:like
+high,27,13,0.48148148148148145,1.0271621753373676,False,venue:iclp & abstract:limited
+high,27,13,0.48148148148148145,1.0271621753373676,False,year:2019-2022 & abstract:testing
+high,27,13,0.48148148148148145,1.0271621753373676,False,venue:kr & abstract:tool
+high,41,18,0.43902439024390244,1.0229713008788708,False,venue:kr & abstract:implementation
+high,86,33,0.38372093023255816,1.0211406295468446,False,abstract:generate
+high,47,20,0.425531914893617,1.0170913003138418,False,abstract:enable
+high,240,80,0.3333333333333333,1.0161941575147284,False,abstract:applications
+high,30,14,0.4666666666666667,1.0159283705302848,False,year:2019-2022 & abstract:associated
+high,30,14,0.4666666666666667,1.0159283705302848,False,title:logic & abstract:data
+high,30,14,0.4666666666666667,1.0159283705302848,False,venue:iclp & abstract:design
+high,30,14,0.4666666666666667,1.0159283705302848,False,year:>=2023 & abstract:generation
+high,30,14,0.4666666666666667,1.0159283705302848,False,venue:kr & abstract:program
+high,30,14,0.4666666666666667,1.0159283705302848,False,venue:iclp & abstract:reason
+high,50,21,0.42,1.0154400208142191,False,abstract:atoms
+high,50,21,0.42,1.0154400208142191,False,abstract:processing
+high,68,27,0.39705882352941174,1.0148920046065075,False,abstract:human
+high,711,215,0.30239099859353025,1.0148309864629006,False,abstract:logic
+high,53,22,0.41509433962264153,1.0144056990743189,False,abstract:essential
+high,53,22,0.41509433962264153,1.0144056990743189,False,abstract:needed
+high,65,26,0.4,1.0142762692463827,False,year:>=2023 & abstract:application
+high,59,24,0.4067796610169492,1.0137059306447793,False,title:framework
+high,22,11,0.5,1.0120728113299602,False,abstract:classifiers
+high,22,11,0.5,1.0120728113299602,False,venue:kr & abstract:end
+high,22,11,0.5,1.0120728113299602,False,venue:kr & abstract:existence
+high,22,11,0.5,1.0120728113299602,False,year:>=2023 & abstract:generalization
+high,22,11,0.5,1.0120728113299602,False,title:using & abstract:model
+high,22,11,0.5,1.0120728113299602,False,venue:iclp & abstract:predicates
+high,22,11,0.5,1.0120728113299602,False,title:framework & abstract:set
+high,211,71,0.33649289099526064,1.0101701667794514,False,abstract:information
+high,106,39,0.36792452830188677,1.0085173849999978,False,year:2019-2022 & abstract:existing
+high,33,15,0.45454545454545453,1.0080452545926213,False,abstract:extract
+high,33,15,0.45454545454545453,1.0080452545926213,False,abstract:incomplete
+high,33,15,0.45454545454545453,1.0080452545926213,False,abstract:integrating
+high,12,7,0.5833333333333334,1.0068874194990893,False,abstract:aircraft
+high,12,7,0.5833333333333334,1.0068874194990893,False,abstract:architectures
+high,12,7,0.5833333333333334,1.0068874194990893,False,abstract:dnn
+high,12,7,0.5833333333333334,1.0068874194990893,False,abstract:raises
+high,12,7,0.5833333333333334,1.0068874194990893,False,venue:kr & abstract:community
+high,12,7,0.5833333333333334,1.0068874194990893,False,year:2019-2022 & abstract:default
+high,12,7,0.5833333333333334,1.0068874194990893,False,venue:kr & abstract:developing
+high,12,7,0.5833333333333334,1.0068874194990893,False,title:knowledge & abstract:different
+high,12,7,0.5833333333333334,1.0068874194990893,False,title:logic & abstract:enables
+high,12,7,0.5833333333333334,1.0068874194990893,False,title:logic & abstract:explore
+high,12,7,0.5833333333333334,1.0068874194990893,False,venue:kr & abstract:expressivity
+high,12,7,0.5833333333333334,1.0068874194990893,False,title:logics & abstract:extension
+high,12,7,0.5833333333333334,1.0068874194990893,False,year:>=2023 & abstract:external
+high,12,7,0.5833333333333334,1.0068874194990893,False,venue:iclp & abstract:external
+high,12,7,0.5833333333333334,1.0068874194990893,False,venue:iclp & abstract:goals
+high,12,7,0.5833333333333334,1.0068874194990893,False,year:>=2023 & abstract:heuristics
+high,12,7,0.5833333333333334,1.0068874194990893,False,year:2019-2022 & abstract:industrial
+high,12,7,0.5833333333333334,1.0068874194990893,False,title:based & abstract:knowledge
+high,12,7,0.5833333333333334,1.0068874194990893,False,title:large & abstract:large
+high,12,7,0.5833333333333334,1.0068874194990893,False,year:>=2023 & abstract:levels
+high,12,7,0.5833333333333334,1.0068874194990893,False,title:logical & abstract:logic
+high,12,7,0.5833333333333334,1.0068874194990893,False,title:tool & abstract:paper
+high,12,7,0.5833333333333334,1.0068874194990893,False,venue:kr & abstract:prediction
+high,12,7,0.5833333333333334,1.0068874194990893,False,title:models & abstract:propose
+high,12,7,0.5833333333333334,1.0068874194990893,False,title:answering & abstract:question
+high,12,7,0.5833333333333334,1.0068874194990893,False,year:>=2023 & abstract:reliability
+high,12,7,0.5833333333333334,1.0068874194990893,False,venue:kr & abstract:robustness
+high,12,7,0.5833333333333334,1.0068874194990893,False,venue:cav & abstract:sensor
+high,12,7,0.5833333333333334,1.0068874194990893,False,venue:kr & abstract:sequences
+high,12,7,0.5833333333333334,1.0068874194990893,False,venue:iclp & abstract:specifications
+high,12,7,0.5833333333333334,1.0068874194990893,False,title:learning & abstract:tool
+high,12,7,0.5833333333333334,1.0068874194990893,False,venue:iclp & abstract:true
+high,12,7,0.5833333333333334,1.0068874194990893,False,year:2019-2022 & abstract:turn
+high,391,123,0.3145780051150895,1.0054335720024936,False,abstract:propose
+high,113,41,0.36283185840707965,1.0028535749303873,False,year:2019-2022 & abstract:program
+high,36,16,0.4444444444444444,1.0025431297509126,False,year:2019-2022 & abstract:best
+high,36,16,0.4444444444444444,1.0025431297509126,False,title:logic & abstract:framework
+high,36,16,0.4444444444444444,1.0025431297509126,False,title:logic & abstract:terms
+high,206,69,0.33495145631067963,1.001371861166216,False,abstract:natural
+high,17,9,0.5294117647058824,1.0013249085507103,False,abstract:producing
+high,17,9,0.5294117647058824,1.0013249085507103,False,abstract:reasoner
+high,17,9,0.5294117647058824,1.0013249085507103,False,abstract:visual
+high,17,9,0.5294117647058824,1.0013249085507103,False,year:<=2018 & abstract:agents
+high,17,9,0.5294117647058824,1.0013249085507103,False,venue:kr & abstract:aims
+high,17,9,0.5294117647058824,1.0013249085507103,False,year:2019-2022 & abstract:aims
+high,17,9,0.5294117647058824,1.0013249085507103,False,year:2019-2022 & abstract:capturing
+high,17,9,0.5294117647058824,1.0013249085507103,False,venue:kr & abstract:compilation
+high,17,9,0.5294117647058824,1.0013249085507103,False,year:2019-2022 & abstract:consists
+high,17,9,0.5294117647058824,1.0013249085507103,False,venue:kr & abstract:determine
+high,17,9,0.5294117647058824,1.0013249085507103,False,venue:kr & abstract:increase
+high,17,9,0.5294117647058824,1.0013249085507103,False,title:argumentation & abstract:logic
+high,17,9,0.5294117647058824,1.0013249085507103,False,year:2019-2022 & abstract:quality
+high,17,9,0.5294117647058824,1.0013249085507103,False,title:framework & abstract:reasoning
+high,17,9,0.5294117647058824,1.0013249085507103,False,title:planning & abstract:set
+high,17,9,0.5294117647058824,1.0013249085507103,False,title:language & abstract:set
+high,17,9,0.5294117647058824,1.0013249085507103,False,venue:iclp & abstract:temporal
+high,17,9,0.5294117647058824,1.0013249085507103,False,venue:kr & abstract:uses
+high,17,9,0.5294117647058824,1.0013249085507103,False,venue:iclp & abstract:well-known
+high,94,35,0.3723404255319149,1.000472084703858,False,abstract:modeling
+read,91,89,0.978021978021978,1.40355238054868,True,title:programming & abstract:answer
+read,119,115,0.9663865546218487,1.4007168396198562,True,title:answer set
+read,130,125,0.9615384615384616,1.3969866645875586,True,title:answer
+read,91,88,0.967032967032967,1.3778145746558172,True,title:programming & abstract:set
+read,63,62,0.9841269841269841,1.376093325857843,True,title:programming & abstract:asp
+read,125,119,0.952,1.3733230575161808,True,title:set
+read,86,83,0.9651162790697675,1.3676313964785503,True,title:set programming
+read,78,75,0.9615384615384616,1.3488529476941682,True,title:asp
+read,138,127,0.9202898550724637,1.3165582861512588,True,title:programming & abstract:programming
+read,60,57,0.95,1.2902656116553148,True,title:logic & venue:kr
+read,109,99,0.908256880733945,1.2725800761342299,True,title:probabilistic
+read,223,196,0.8789237668161435,1.2720019624798709,True,abstract:asp
+read,69,64,0.927536231884058,1.261210274276269,True,title:programming & abstract:paper
+read,45,43,0.9555555555555556,1.2583655500306703,True,title:neural
+read,52,49,0.9423076923076923,1.2528064813060715,True,venue:lpnmr & abstract:answer
+read,26,26,1.0,1.2488367599028978,True,title:probabilistic & venue:kr
+read,35,34,0.9714285714285714,1.2477063928941337,True,title:probabilistic & abstract:programming
+read,35,34,0.9714285714285714,1.2477063928941337,False,title:probabilistic & year:>=2023
+read,58,54,0.9310344827586207,1.2451429904601972,True,venue:lpnmr & abstract:set
+read,50,47,0.94,1.2418077794074096,True,title:programming & abstract:using
+read,64,59,0.921875,1.2398473710486133,True,venue:kr & abstract:programming
+read,225,193,0.8577777777777778,1.234505225850615,True,title:logic & abstract:logic
+read,33,32,0.9696969696969697,1.2316207653977802,True,title:logic & abstract:complexity
+read,107,95,0.8878504672897196,1.2315695489172893,True,title:logic & abstract:paper
+read,24,24,1.0,1.2280290083600827,False,title:programming & abstract:research
+read,111,98,0.8828828828828829,1.2257073114644783,True,abstract:neural
+read,61,56,0.9180327868852459,1.225540500012607,True,venue:lpnmr & abstract:programming
+read,40,38,0.95,1.2254696078939957,True,title:programming & abstract:knowledge
+read,54,50,0.9259259259259259,1.2241669378589675,True,venue:iclp & abstract:natural
+read,47,44,0.9361702127659575,1.223791608164613,True,title:logic & abstract:present
+read,32,31,0.96875,1.2229560648940723,False,title:learning & abstract:programming
+read,79,71,0.8987341772151899,1.2201247164824844,True,abstract:explanations
+read,31,30,0.967741935483871,1.2138329420957656,True,title:programming & abstract:models
+read,31,30,0.967741935483871,1.2138329420957656,True,title:programming & abstract:semantics
+read,118,103,0.8728813559322034,1.212740830088734,True,title:reasoning & abstract:reasoning
+read,52,48,0.9230769230769231,1.2126234713369197,True,abstract:explanation
+read,52,48,0.9230769230769231,1.2126234713369197,True,title:programming & abstract:reasoning
+read,71,64,0.9014084507042254,1.2124086638252445,True,title:programming & abstract:logic
+read,45,42,0.9333333333333333,1.2106337086987042,False,abstract:explainable
+read,45,42,0.9333333333333333,1.2106337086987042,True,title:learning & abstract:approach
+read,45,42,0.9333333333333333,1.2106337086987042,True,title:reasoning & abstract:programming
+read,22,22,1.0,1.2043147175926534,True,venue:iclp & abstract:compared
+read,22,22,1.0,1.2043147175926534,True,title:programming & abstract:existing
+read,22,22,1.0,1.2043147175926534,False,title:logic & title:probabilistic
+read,30,29,0.9666666666666667,1.2042140670886168,True,title:neural networks
+read,30,29,0.9666666666666667,1.2042140670886168,False,venue:kr & abstract:asp
+read,30,29,0.9666666666666667,1.2042140670886168,True,title:networks & abstract:neural
+read,37,35,0.9459459459459459,1.2021490348436539,True,title:reasoning & abstract:answer
+read,472,384,0.8135593220338984,1.1962880794216666,True,abstract:programming
+read,29,28,0.9655172413793104,1.1940579495298567,False,title:learning & abstract:models
+read,29,28,0.9655172413793104,1.1940579495298567,True,title:programming & abstract:present
+read,29,28,0.9655172413793104,1.1940579495298567,False,title:probabilistic & venue:iclp
+read,49,45,0.9183673469387755,1.193779917656353,True,title:logic & abstract:knowledge
+read,36,34,0.9444444444444444,1.1936538159903392,False,venue:iclp & abstract:modeling
+read,21,21,1.0,1.1911704205056124,True,venue:iclp & abstract:optimization
+read,21,21,1.0,1.1911704205056124,False,title:programming & venue:kr
+read,82,72,0.8780487804878049,1.184836262870758,True,title:logic & abstract:programming
+read,35,33,0.9428571428571428,1.1847549765973668,True,title:programming & abstract:framework
+read,35,33,0.9428571428571428,1.1847549765973668,False,venue:kr & abstract:underlying
+read,41,38,0.926829268292683,1.1810538737626979,False,venue:kr & abstract:probabilistic
+read,41,38,0.926829268292683,1.1810538737626979,True,title:logic & abstract:study
+read,182,152,0.8351648351648352,1.180054028786828,True,venue:kr & abstract:reasoning
+read,332,270,0.8132530120481928,1.179151455113114,True,abstract:answer
+read,64,57,0.890625,1.1779785847775721,True,abstract:deep
+read,20,20,1.0,1.177039157836113,False,title:probabilistic & abstract:framework
+read,52,47,0.9038461538461539,1.1740226412918677,True,title:logic & abstract:problem
+read,46,42,0.9130434782608695,1.1728298162907962,True,title:reasoning & abstract:set
+read,27,26,0.9629629629629629,1.1719435476521927,True,title:using & abstract:programming
+read,27,26,0.9629629629629629,1.1719435476521927,False,title:programming & abstract:rules
+read,215,177,0.8232558139534883,1.1707666670707382,True,venue:iclp & abstract:set
+read,78,68,0.8717948717948718,1.1672103070040318,True,venue:iclp & abstract:model
+read,39,36,0.9230769230769231,1.1643513310899358,False,abstract:preferences
+read,19,19,1.0,1.1618054309642813,False,title:probabilistic logic
+read,19,19,1.0,1.1618054309642813,False,venue:kr & abstract:declarative
+read,19,19,1.0,1.1618054309642813,False,title:logic & abstract:inference
+read,19,19,1.0,1.1618054309642813,False,title:language & abstract:natural
+read,19,19,1.0,1.1618054309642813,False,title:logic & abstract:satisfiability
+read,19,19,1.0,1.1618054309642813,False,title:programming & abstract:sets
+read,50,45,0.9,1.1604012744243246,False,venue:iclp & abstract:complex
+read,26,25,0.9615384615384616,1.1598755778229801,False,title:probabilistic & abstract:reasoning
+read,26,25,0.9615384615384616,1.1598755778229801,False,title:logic & abstract:temporal
+read,267,216,0.8089887640449438,1.1597232468890923,True,venue:kr & abstract:paper
+read,367,293,0.7983651226158038,1.1589573065945555,True,abstract:knowledge
+read,81,70,0.8641975308641975,1.1574940708715942,True,abstract:declarative
+read,38,35,0.9210526315789473,1.1554484385187673,True,abstract:logic-based
+read,38,35,0.9210526315789473,1.1554484385187673,True,venue:kr & abstract:networks
+read,32,30,0.9375,1.1553278692855253,False,venue:kr & abstract:neural
+read,32,30,0.9375,1.1553278692855253,True,title:argumentation & abstract:reasoning
+read,183,150,0.819672131147541,1.1532648253280082,True,venue:kr & abstract:logic
+read,85,73,0.8588235294117647,1.1531056629941154,True,venue:iclp & abstract:models
+read,199,162,0.8140703517587939,1.1495232022184034,True,venue:iclp & abstract:logic
+read,212,172,0.8113207547169812,1.1491178145527083,False,year:>=2023 & abstract:reasoning
+read,59,52,0.8813559322033898,1.1490123585190462,True,title:knowledge & abstract:knowledge
+read,64,56,0.875,1.1481771752688499,True,title:logic & abstract:programs
+read,25,24,0.96,1.1470491856159286,False,abstract:truth
+read,25,24,0.96,1.1470491856159286,False,venue:kr & abstract:probability
+read,37,34,0.918918918918919,1.1461448108945362,False,abstract:dataset
+read,37,34,0.918918918918919,1.1461448108945362,False,title:programming & abstract:problem
+read,18,18,1.0,1.145334988279493,False,abstract:predictions
+read,18,18,1.0,1.145334988279493,False,author:gopal gupta
+read,18,18,1.0,1.145334988279493,False,title:networks & abstract:approach
+read,18,18,1.0,1.145334988279493,False,title:argumentation & abstract:knowledge
+read,18,18,1.0,1.145334988279493,False,title:logic & abstract:number
+read,18,18,1.0,1.145334988279493,False,venue:iclp & abstract:propositional
+read,18,18,1.0,1.145334988279493,False,venue:iclp & abstract:relevant
+read,18,18,1.0,1.145334988279493,False,title:programming & abstract:terms
+read,18,18,1.0,1.145334988279493,False,title:probabilistic & abstract:use
+read,18,18,1.0,1.145334988279493,False,title:probabilistic & title:programming
+read,31,29,0.9354838709677419,1.1444895717810797,False,title:graph
+read,31,29,0.9354838709677419,1.1444895717810797,False,title:logic & abstract:different
+read,31,29,0.9354838709677419,1.1444895717810797,True,title:logic & abstract:general
+read,31,29,0.9354838709677419,1.1444895717810797,True,title:logic & abstract:provide
+read,31,29,0.9354838709677419,1.1444895717810797,False,title:logic & title:programs
+read,42,38,0.9047619047619048,1.1409626581290035,False,title:logic & abstract:introduce
+read,42,38,0.9047619047619048,1.1409626581290035,True,title:logic & abstract:models
+read,87,74,0.8505747126436781,1.1406033449236301,False,year:2019-2022 & abstract:learning
+read,67,58,0.8656716417910447,1.1367656068107093,True,title:logic & abstract:reasoning
+read,52,46,0.8846153846153846,1.1366938479576598,True,title:networks
+read,52,46,0.8846153846153846,1.1366938479576598,True,title:programs & abstract:logic
+read,36,33,0.9166666666666666,1.136412884352945,False,title:logic & abstract:framework
+read,36,33,0.9166666666666666,1.136412884352945,True,title:logic & abstract:terms
+read,57,50,0.8771929824561403,1.1361884003769285,True,title:logic & abstract:semantics
+read,24,23,0.9583333333333334,1.1333906871281214,False,title:logic & abstract:formula
+read,24,23,0.9583333333333334,1.1333906871281214,False,title:probabilistic & abstract:inference
+read,24,23,0.9583333333333334,1.1333906871281214,False,title:probabilistic & abstract:program
+read,24,23,0.9583333333333334,1.1333906871281214,False,title:knowledge & abstract:reasoning
+read,30,28,0.9333333333333333,1.13306755333762,False,title:logic programs
+read,30,28,0.9333333333333333,1.13306755333762,False,title:reasoning & abstract:different
+read,41,37,0.9024390243902439,1.1321785965462585,True,title:programming & abstract:problems
+read,41,37,0.9024390243902439,1.1321785965462585,True,title:learning & year:2019-2022
+read,46,41,0.8913043478260869,1.1301323106196168,False,title:programming & abstract:work
+read,51,45,0.8823529411764706,1.1293982963344564,False,title:programming & abstract:language
+read,51,45,0.8823529411764706,1.1293982963344564,False,venue:lpnmr & year:2019-2022
+read,75,64,0.8533333333333334,1.128241747333985,False,venue:kr & abstract:methods
+read,17,17,1.0,1.1274708581029305,False,title:solving & abstract:answer
+read,17,17,1.0,1.1274708581029305,False,venue:iclp & abstract:definition
+read,17,17,1.0,1.1274708581029305,False,venue:iclp & abstract:explanation
+read,17,17,1.0,1.1274708581029305,False,title:programming & abstract:explanations
+read,17,17,1.0,1.1274708581029305,False,title:programming & abstract:like
+read,17,17,1.0,1.1274708581029305,False,title:probabilistic & abstract:propose
+read,17,17,1.0,1.1274708581029305,False,title:probabilistic & abstract:time
+read,35,32,0.9142857142857143,1.1262225221526392,False,title:learning & abstract:paper
+read,35,32,0.9142857142857143,1.1262225221526392,True,title:programming & abstract:programs
+read,140,114,0.8142857142857143,1.1225734848277507,True,venue:kr & abstract:semantics
+read,50,44,0.88,1.1218526416307897,False,title:programs & abstract:programming
+read,29,27,0.9310344827586207,1.1210135280034448,False,year:>=2023 & abstract:accuracy
+read,29,27,0.9310344827586207,1.1210135280034448,False,venue:kr & abstract:function
+read,143,116,0.8111888111888111,1.1189720504590988,True,abstract:networks
+read,23,22,0.9565217391304348,1.1188165586968375,False,title:programming & abstract:complex
+read,23,22,0.9565217391304348,1.1188165586968375,False,title:logic & abstract:finally
+read,126,103,0.8174603174603174,1.1188158950643894,False,venue:iclp & abstract:using
+read,34,31,0.9117647058823529,1.1155407096082635,False,title:approach & abstract:approach
+read,34,31,0.9117647058823529,1.1155407096082635,False,venue:lpnmr & abstract:programs
+read,68,58,0.8529411764705882,1.1151593771422579,False,title:logic & abstract:model
+read,49,43,0.8775510204081632,1.1140438796265015,False,title:logic programming & abstract:logic
+read,116,95,0.8189655172413793,1.1137428850824114,True,venue:lpnmr
+read,44,39,0.8863636363636364,1.1132533160440548,True,venue:iclp & abstract:logical
+read,128,104,0.8125,1.1115430084806084,True,venue:kr & abstract:work
+read,185,147,0.7945945945945946,1.1106647295576069,True,title:programming
+read,102,84,0.8235294117647058,1.109052234290621,True,title:learning
+read,53,46,0.8679245283018868,1.108042315002142,True,title:temporal
+read,16,16,1.0,1.1080283300683431,False,abstract:bayesian
+read,16,16,1.0,1.1080283300683431,False,abstract:limitation
+read,16,16,1.0,1.1080283300683431,False,title:model & abstract:allows
+read,16,16,1.0,1.1080283300683431,False,title:programming & abstract:allows
+read,16,16,1.0,1.1080283300683431,False,title:logic & abstract:constraints
+read,16,16,1.0,1.1080283300683431,False,title:probabilistic & abstract:general
+read,16,16,1.0,1.1080283300683431,False,title:programming & abstract:introduce
+read,16,16,1.0,1.1080283300683431,False,venue:kr & abstract:real
+read,16,16,1.0,1.1080283300683431,False,title:abstract & abstract:reasoning
+read,16,16,1.0,1.1080283300683431,False,title:approach & abstract:set
+read,48,42,0.875,1.105958096089105,False,abstract:facts
+read,470,357,0.7595744680851064,1.1057753066995257,True,abstract:reasoning
+read,33,30,0.9090909090909091,1.1043312050238017,False,title:logic & abstract:prove
+read,38,34,0.8947368421052632,1.1035238354070138,False,title:programming & abstract:use
+read,22,21,0.9545454545454546,1.1032317437355663,False,title:programming & abstract:computational
+read,22,21,0.9545454545454546,1.1032317437355663,False,title:logic & abstract:existing
+read,22,21,0.9545454545454546,1.1032317437355663,False,title:programming & abstract:given
+read,22,21,0.9545454545454546,1.1032317437355663,False,venue:iclp & abstract:input
+read,22,21,0.9545454545454546,1.1032317437355663,False,venue:iclp & abstract:predicates
+read,22,21,0.9545454545454546,1.1032317437355663,False,title:logic & abstract:recent
+read,113,92,0.8141592920353983,1.1027555056715106,False,year:>=2023 & abstract:data
+read,129,104,0.8062015503875969,1.1012443417933762,False,venue:kr & abstract:framework
+read,141,113,0.8014184397163121,1.1007710312602155,False,venue:iclp & abstract:language
+read,52,45,0.8653846153846154,1.1004256300316921,False,title:logic & abstract:approach
+read,65,55,0.8461538461538461,1.0968135153816172,True,year:>=2023 & abstract:constraints
+read,82,68,0.8292682926829268,1.095342143510957,False,year:>=2023 & abstract:proposed
+read,42,37,0.8809523809523809,1.0950266277199898,False,title:logic & abstract:use
+read,27,25,0.9259259259259259,1.0947882796807484,False,year:>=2023 & abstract:facts
+read,27,25,0.9259259259259259,1.0947882796807484,False,venue:iclp & abstract:formalism
+read,37,33,0.8918918918918919,1.0931195495682022,False,title:using & abstract:set
+read,32,29,0.90625,1.0925541391521592,False,title:programming & abstract:different
+read,32,29,0.90625,1.0925541391521592,False,title:programming & abstract:systems
+read,114,92,0.8070175438596491,1.091097033439019,True,abstract:probability
+read,122,98,0.8032786885245902,1.0910296499656011,True,venue:kr & abstract:different
+read,46,40,0.8695652173913043,1.0888947680955567,False,title:reasoning & abstract:knowledge
+read,55,47,0.8545454545454545,1.0887684749063091,False,venue:iclp & abstract:information
+read,55,47,0.8545454545454545,1.0887684749063091,False,venue:kr & abstract:natural
+read,89,73,0.8202247191011236,1.088587478766139,False,venue:kr & abstract:systems
+read,129,103,0.7984496124031008,1.0877732257775712,False,venue:iclp & abstract:approach
+read,101,82,0.8118811881188119,1.0874712555142592,False,venue:kr & abstract:data
+read,15,15,1.0,1.0867885447470669,False,title:learning & abstract:asp
+read,15,15,1.0,1.0867885447470669,False,title:reasoning & abstract:cases
+read,15,15,1.0,1.0867885447470669,False,title:logics & abstract:knowledge
+read,15,15,1.0,1.0867885447470669,False,venue:kr & abstract:logic-based
+read,15,15,1.0,1.0867885447470669,False,title:programming & abstract:modeling
+read,15,15,1.0,1.0867885447470669,False,title:logic & abstract:networks
+read,15,15,1.0,1.0867885447470669,False,title:programming & abstract:novel
+read,15,15,1.0,1.0867885447470669,False,title:programming & abstract:order
+read,15,15,1.0,1.0867885447470669,False,title:programming & abstract:paradigm
+read,15,15,1.0,1.0867885447470669,False,title:programs & abstract:problems
+read,15,15,1.0,1.0867885447470669,False,title:probabilistic & abstract:structure
+read,15,15,1.0,1.0867885447470669,False,title:programming & abstract:understanding
+read,15,15,1.0,1.0867885447470669,False,title:networks & abstract:used
+read,21,20,0.9523809523809523,1.086527599380508,False,title:programming & abstract:approaches
+read,21,20,0.9523809523809523,1.086527599380508,False,title:logic & abstract:form
+read,21,20,0.9523809523809523,1.086527599380508,False,title:approach & abstract:paper
+read,21,20,0.9523809523809523,1.086527599380508,False,title:programming & abstract:probabilistic
+read,21,20,0.9523809523809523,1.086527599380508,False,title:programming & abstract:way
+read,21,20,0.9523809523809523,1.086527599380508,False,title:logic & title:temporal
+read,59,50,0.847457627118644,1.0859049351749164,False,title:reasoning & abstract:paper
+read,231,178,0.7705627705627706,1.0852891511859035,True,abstract:learning
+read,50,43,0.86,1.0844135824954875,False,abstract:decisions
+read,63,53,0.8412698412698413,1.0837387165381196,False,venue:kr & abstract:queries
+read,36,32,0.8888888888888888,1.0822405763390095,False,venue:lpnmr & abstract:approach
+read,36,32,0.8888888888888888,1.0822405763390095,False,title:logic & abstract:linear
+read,36,32,0.8888888888888888,1.0822405763390095,False,venue:iclp & abstract:understanding
+read,177,138,0.7796610169491526,1.08181103477375,False,year:>=2023 & abstract:models
+read,71,59,0.8309859154929577,1.0808953856834138,False,year:>=2023 & abstract:complex
+read,71,59,0.8309859154929577,1.0808953856834138,True,venue:kr & abstract:evaluation
+read,26,24,0.9230769230769231,1.0804899562238433,False,title:using & abstract:answer
+read,26,24,0.9230769230769231,1.0804899562238433,False,venue:iclp & abstract:evaluate
+read,26,24,0.9230769230769231,1.0804899562238433,False,title:using & abstract:knowledge
+read,26,24,0.9230769230769231,1.0804899562238433,False,year:>=2023 & abstract:lack
+read,26,24,0.9230769230769231,1.0804899562238433,False,title:logic & abstract:way
+read,31,28,0.9032258064516129,1.0801655542525053,False,title:logic & abstract:logical
+read,45,39,0.8666666666666667,1.0798840803539103,False,title:programming & abstract:approach
+read,45,39,0.8666666666666667,1.0798840803539103,False,title:logic & abstract:using
+read,597,440,0.7370184254606366,1.0787686401317529,True,abstract:set
+read,58,49,0.8448275862068966,1.0786957767965237,False,title:logic & abstract:new
+read,95,77,0.8105263157894737,1.078622084491096,False,venue:iclp & abstract:framework
+read,456,339,0.743421052631579,1.0777134263034902,True,venue:iclp
+read,40,35,0.875,1.075285358854865,False,title:logic & abstract:results
+read,661,484,0.7322239031770046,1.0748971297448486,True,venue:kr
+read,94,76,0.8085106382978723,1.0739442035412106,True,venue:kr & abstract:general
+read,206,158,0.7669902912621359,1.0714543583710612,False,abstract:natural
+read,57,48,0.8421052631578947,1.0712690277999402,False,venue:iclp & abstract:representation
+read,57,48,0.8421052631578947,1.0712690277999402,False,venue:kr & abstract:tasks
+read,35,31,0.8857142857142857,1.070853912357211,False,year:>=2023 & abstract:network
+read,35,31,0.8857142857142857,1.070853912357211,False,title:reasoning & abstract:present
+read,44,38,0.8636363636363636,1.070529877442206,False,abstract:datasets
+read,44,38,0.8636363636363636,1.070529877442206,False,title:logic programming & abstract:programming
+read,209,160,0.7655502392344498,1.0700403953573134,False,abstract:rules
+read,284,214,0.7535211267605634,1.069640420138104,True,title:logic
+read,89,72,0.8089887640449438,1.0687774875099345,False,venue:iclp & abstract:used
+read,20,19,0.95,1.0685793909933048,False,abstract:incorporate
+read,20,19,0.95,1.0685793909933048,False,venue:kr & abstract:capabilities
+read,20,19,0.95,1.0685793909933048,False,year:<=2018 & abstract:concepts
+read,20,19,0.95,1.0685793909933048,False,title:logic & abstract:description
+read,20,19,0.95,1.0685793909933048,False,title:programming & abstract:develop
+read,20,19,0.95,1.0685793909933048,False,title:logic & abstract:method
+read,20,19,0.95,1.0685793909933048,False,venue:iclp & abstract:neural
+read,20,19,0.95,1.0685793909933048,False,year:2019-2022 & abstract:observations
+read,20,19,0.95,1.0685793909933048,False,title:learning & abstract:problems
+read,20,19,0.95,1.0685793909933048,False,year:>=2023 & abstract:processing
+read,20,19,0.95,1.0685793909933048,False,title:logic & abstract:propositional
+read,20,19,0.95,1.0685793909933048,False,venue:iclp & abstract:state-of-the-art
+read,20,19,0.95,1.0685793909933048,False,title:programming & abstract:techniques
+read,20,19,0.95,1.0685793909933048,False,title:programming & title:using
+read,48,41,0.8541666666666666,1.0672724880775553,False,venue:iclp & abstract:novel
+read,48,41,0.8541666666666666,1.0672724880775553,False,year:<=2018 & abstract:representation
+read,30,27,0.9,1.067116872047286,False,abstract:decision-making
+read,30,27,0.9,1.067116872047286,False,venue:iclp & abstract:reason
+read,30,27,0.9,1.067116872047286,False,venue:kr & abstract:role
+read,134,105,0.7835820895522388,1.0655618248269865,False,venue:kr & abstract:new
+read,25,23,0.92,1.0653034091302052,False,title:programming & abstract:constraints
+read,25,23,0.92,1.0653034091302052,False,venue:lpnmr & abstract:different
+read,25,23,0.92,1.0653034091302052,False,venue:iclp & abstract:inference
+read,25,23,0.92,1.0653034091302052,False,venue:kr & abstract:search
+read,52,44,0.8461538461538461,1.065066199478158,False,abstract:lack
+read,52,44,0.8461538461538461,1.065066199478158,False,venue:kr & abstract:theory
+read,56,47,0.8392857142857143,1.0636147753411462,False,abstract:intelligence
+read,56,47,0.8392857142857143,1.0636147753411462,False,venue:iclp & abstract:existing
+read,14,14,1.0,1.0634902194105005,False,abstract:images
+read,14,14,1.0,1.0634902194105005,False,abstract:incrementally
+read,14,14,1.0,1.0634902194105005,False,abstract:interpretability
+read,14,14,1.0,1.0634902194105005,False,title:logic & abstract:counting
+read,14,14,1.0,1.0634902194105005,False,title:learning & abstract:data
+read,14,14,1.0,1.0634902194105005,False,year:2019-2022 & abstract:deal
+read,14,14,1.0,1.0634902194105005,False,title:logic & abstract:discuss
+read,14,14,1.0,1.0634902194105005,False,title:programming & abstract:finally
+read,14,14,1.0,1.0634902194105005,False,venue:kr & abstract:holds
+read,14,14,1.0,1.0634902194105005,False,title:language & abstract:logic
+read,14,14,1.0,1.0634902194105005,False,venue:iclp & abstract:probability
+read,14,14,1.0,1.0634902194105005,False,venue:iclp & abstract:represent
+read,14,14,1.0,1.0634902194105005,False,title:learning & abstract:techniques
+read,14,14,1.0,1.0634902194105005,False,title:programming & abstract:various
+read,14,14,1.0,1.0634902194105005,False,title:learning & title:logic
+read,84,68,0.8095238095238095,1.0631590152156394,False,venue:iclp & abstract:problems
+read,129,101,0.7829457364341085,1.061049417722609,False,venue:kr & abstract:propose
+read,43,37,0.8604651162790697,1.0608123065610806,False,title:reasoning & abstract:based
+read,91,73,0.8021978021978022,1.0593615330979818,False,year:>=2023 & abstract:formal
+read,34,30,0.8823529411764706,1.0589234535539773,False,title:description
+read,34,30,0.8823529411764706,1.0589234535539773,False,title:programs & abstract:answer
+read,211,160,0.7582938388625592,1.0584986868112842,False,abstract:information
+read,157,121,0.7707006369426752,1.0571043779043385,True,title:reasoning
+read,75,61,0.8133333333333334,1.056371482543892,False,year:>=2023 & abstract:logical
+read,55,46,0.8363636363636363,1.0557225024818775,False,title:logics
+read,63,52,0.8253968253968254,1.0552346357748617,False,abstract:accuracy
+read,38,33,0.868421052631579,1.0538341829825923,False,venue:kr & abstract:develop
+read,116,91,0.7844827586206896,1.0537377907719019,False,abstract:argumentation
+read,29,26,0.896551724137931,1.0533542777228784,False,title:logic & abstract:problems
+read,29,26,0.896551724137931,1.0533542777228784,False,venue:kr & abstract:showing
+read,42,36,0.8571428571428571,1.0507099734600458,False,title:programs & venue:iclp
+read,42,36,0.8571428571428571,1.0507099734600458,False,title:reasoning & venue:iclp
+read,115,90,0.782608695652174,1.0496821734519348,False,year:>=2023 & abstract:different
+read,115,90,0.782608695652174,1.0496821734519348,False,venue:kr & abstract:models
+read,286,212,0.7412587412587412,1.0496647502672025,False,abstract:data
+read,19,18,0.9473684210526315,1.0492432150596698,False,title:deep
+read,19,18,0.9473684210526315,1.0492432150596698,False,title:explaining
+read,19,18,0.9473684210526315,1.0492432150596698,False,title:programming & abstract:application
+read,19,18,0.9473684210526315,1.0492432150596698,False,year:2019-2022 & abstract:datasets
+read,19,18,0.9473684210526315,1.0492432150596698,False,title:programming & abstract:design
+read,19,18,0.9473684210526315,1.0492432150596698,False,venue:iclp & abstract:generates
+read,19,18,0.9473684210526315,1.0492432150596698,False,venue:kr & abstract:integration
+read,19,18,0.9473684210526315,1.0492432150596698,False,title:reasoning & abstract:introduce
+read,19,18,0.9473684210526315,1.0492432150596698,False,title:learning & abstract:methods
+read,19,18,0.9473684210526315,1.0492432150596698,False,title:programming & abstract:performance
+read,19,18,0.9473684210526315,1.0492432150596698,False,title:programming & abstract:proposed
+read,19,18,0.9473684210526315,1.0492432150596698,False,title:logic & abstract:simple
+read,200,151,0.755,1.0491804047538105,False,abstract:representation
+read,24,22,0.9166666666666666,1.0491437116260227,False,year:>=2023 & abstract:decisions
+read,24,22,0.9166666666666666,1.0491437116260227,False,title:logic & abstract:define
+read,24,22,0.9166666666666666,1.0491437116260227,False,venue:iclp & abstract:generation
+read,24,22,0.9166666666666666,1.0491437116260227,False,venue:iclp & abstract:help
+read,24,22,0.9166666666666666,1.0491437116260227,False,venue:iclp & abstract:networks
+read,24,22,0.9166666666666666,1.0491437116260227,False,venue:iclp & abstract:require
+read,24,22,0.9166666666666666,1.0491437116260227,False,title:programming & abstract:results
+read,46,39,0.8478260869565217,1.0488797089381057,False,venue:iclp & abstract:allows
+read,46,39,0.8478260869565217,1.0488797089381057,False,venue:kr & abstract:context
+read,46,39,0.8478260869565217,1.0488797089381057,False,venue:iclp & abstract:domain
+read,46,39,0.8478260869565217,1.0488797089381057,False,venue:kr & abstract:domains
+read,46,39,0.8478260869565217,1.0488797089381057,False,venue:iclp & abstract:process
+read,66,54,0.8181818181818182,1.0486510160655254,False,venue:kr & abstract:recent
+read,50,42,0.84,1.0479266036950035,False,title:logic & abstract:set
+read,85,68,0.8,1.0478645314803996,False,year:>=2023 & abstract:methods
+read,58,48,0.8275862068965517,1.0476628505072871,False,venue:kr & abstract:logical
+read,54,45,0.8333333333333334,1.047581042235808,False,venue:iclp & abstract:approaches
+read,54,45,0.8333333333333334,1.047581042235808,False,venue:kr & abstract:define
+read,711,507,0.7130801687763713,1.046460890072679,True,abstract:logic
+read,33,29,0.8787878787878788,1.046409627563761,False,venue:kr & abstract:conditions
+read,37,32,0.8648648648648649,1.0423970631150303,False,abstract:leverage
+read,37,32,0.8648648648648649,1.0423970631150303,False,title:logic & abstract:time
+read,37,32,0.8648648648648649,1.0423970631150303,False,title:using & venue:iclp
+read,378,275,0.7275132275132276,1.0423942710281775,False,abstract:models
+read,120,93,0.775,1.0407400817186694,False,abstract:network
+read,127,98,0.7716535433070866,1.040328383103235,False,year:2019-2022 & abstract:problems
+read,415,300,0.7228915662650602,1.0394942364321424,False,abstract:framework
+read,53,44,0.8301886792452831,1.0391785274569572,False,venue:iclp & abstract:particular
+read,45,38,0.8444444444444444,1.0391707297234212,False,venue:kr & abstract:extensions
+read,45,38,0.8444444444444444,1.0391707297234212,False,year:>=2023 & abstract:formalism
+read,45,38,0.8444444444444444,1.0391707297234212,False,year:>=2023 & abstract:search
+read,45,38,0.8444444444444444,1.0391707297234212,False,year:2019-2022 & abstract:task
+read,165,125,0.7575757575757576,1.0389317223780914,False,abstract:complex
+read,49,41,0.8367346938775511,1.0389143056580523,False,abstract:training
+read,49,41,0.8367346938775511,1.0389143056580523,False,year:2019-2022 & abstract:temporal
+read,28,25,0.8928571428571429,1.03881800448146,False,abstract:explaining
+read,28,25,0.8928571428571429,1.03881800448146,False,venue:lpnmr & abstract:use
+read,137,105,0.7664233576642335,1.0382689685979647,False,abstract:tasks
+read,13,13,1.0,1.0378188454776818,False,abstract:ontology-based
+read,13,13,1.0,1.0378188454776818,False,title:asp-based
+read,13,13,1.0,1.0378188454776818,False,title:goal-directed
+read,13,13,1.0,1.0378188454776818,False,title:set programs
+read,13,13,1.0,1.0378188454776818,False,title:logic & abstract:abstract
+read,13,13,1.0,1.0378188454776818,False,title:logic & abstract:algorithms
+read,13,13,1.0,1.0378188454776818,False,title:sets & abstract:answer
+read,13,13,1.0,1.0378188454776818,False,title:solving & abstract:asp
+read,13,13,1.0,1.0378188454776818,False,title:reasoning & abstract:certain
+read,13,13,1.0,1.0378188454776818,False,title:probabilistic & abstract:computational
+read,13,13,1.0,1.0378188454776818,False,title:logic & abstract:design
+read,13,13,1.0,1.0378188454776818,False,year:<=2018 & abstract:epistemic
+read,13,13,1.0,1.0378188454776818,False,title:programming & abstract:examples
+read,13,13,1.0,1.0378188454776818,False,title:probabilistic & abstract:existing
+read,13,13,1.0,1.0378188454776818,False,year:2019-2022 & abstract:explainable
+read,13,13,1.0,1.0378188454776818,False,title:reasoning & abstract:extensions
+read,13,13,1.0,1.0378188454776818,False,title:programming & abstract:extensions
+read,13,13,1.0,1.0378188454776818,False,year:>=2023 & abstract:integrate
+read,13,13,1.0,1.0378188454776818,False,title:description & abstract:knowledge
+read,13,13,1.0,1.0378188454776818,False,title:logic & abstract:like
+read,13,13,1.0,1.0378188454776818,False,title:natural & abstract:natural
+read,13,13,1.0,1.0378188454776818,False,title:markov & abstract:probabilistic
+read,13,13,1.0,1.0378188454776818,False,title:knowledge & abstract:problem
+read,13,13,1.0,1.0378188454776818,False,title:planning & abstract:problems
+read,13,13,1.0,1.0378188454776818,False,title:sets & abstract:programming
+read,13,13,1.0,1.0378188454776818,False,year:>=2023 & abstract:resolution
+read,13,13,1.0,1.0378188454776818,False,title:knowledge & abstract:state-of-the-art
+read,13,13,1.0,1.0378188454776818,False,title:learning & title:programming
+read,13,13,1.0,1.0378188454776818,False,title:framework & title:reasoning
+read,94,74,0.7872340425531915,1.0369592644578691,False,venue:kr & abstract:problems
+read,68,55,0.8088235294117647,1.0360735472360005,False,abstract:integration
+read,32,28,0.875,1.0332689736994194,False,abstract:explainability
+read,32,28,0.875,1.0332689736994194,False,title:learning & abstract:logic
+read,32,28,0.875,1.0332689736994194,False,year:>=2023 & abstract:perform
+read,32,28,0.875,1.0332689736994194,False,title:logic & abstract:probabilistic
+read,32,28,0.875,1.0332689736994194,False,title:logic & abstract:rules
+read,32,28,0.875,1.0332689736994194,False,venue:iclp & abstract:task
+read,32,28,0.875,1.0332689736994194,False,title:programming & abstract:used
+read,217,161,0.7419354838709677,1.0330920423272831,False,abstract:methods
+read,86,68,0.7906976744186046,1.0330593029878232,False,venue:kr & abstract:consider
+read,60,49,0.8166666666666667,1.0330588960074787,False,venue:kr & abstract:allows
+read,60,49,0.8166666666666667,1.0330588960074787,False,year:2019-2022 & abstract:machine
+read,601,426,0.7088186356073212,1.033038826316729,False,abstract:approach
+read,23,21,0.9130434782608695,1.0319148478578255,False,abstract:trained
+read,23,21,0.9130434782608695,1.0319148478578255,False,title:explanations
+read,23,21,0.9130434782608695,1.0319148478578255,False,title:logic & abstract:formulas
+read,23,21,0.9130434782608695,1.0319148478578255,False,venue:lpnmr & abstract:language
+read,23,21,0.9130434782608695,1.0319148478578255,False,title:learning & abstract:machine
+read,23,21,0.9130434782608695,1.0319148478578255,False,title:problems & abstract:problem
+read,23,21,0.9130434782608695,1.0319148478578255,False,title:reasoning & abstract:provide
+read,23,21,0.9130434782608695,1.0319148478578255,False,title:learning & abstract:reasoning
+read,23,21,0.9130434782608695,1.0319148478578255,False,venue:iclp & abstract:represented
+read,23,21,0.9130434782608695,1.0319148478578255,False,title:learning & abstract:use
+read,23,21,0.9130434782608695,1.0319148478578255,False,venue:kr & abstract:values
+read,23,21,0.9130434782608695,1.0319148478578255,False,title:programs & year:>=2023
+read,114,88,0.7719298245614035,1.0305713211669847,False,abstract:search
+read,36,31,0.8611111111111112,1.030443104687729,False,abstract:learned
+read,48,40,0.8333333333333334,1.0295865647161748,False,abstract:help
+read,40,34,0.85,1.029256818756451,False,venue:kr & abstract:process
+read,40,34,0.85,1.029256818756451,False,venue:kr & abstract:resulting
+read,67,54,0.8059701492537313,1.0291473968980143,False,abstract:capabilities
+read,44,37,0.8409090909090909,1.0290944221887266,False,title:logic & abstract:based
+read,44,37,0.8409090909090909,1.0290944221887266,False,venue:iclp & abstract:introduce
+read,18,17,0.9444444444444444,1.0283521940912754,False,abstract:enhancing
+read,18,17,0.9444444444444444,1.0283521940912754,False,title:machine learning
+read,18,17,0.9444444444444444,1.0283521940912754,False,title:reasoning & abstract:analysis
+read,18,17,0.9444444444444444,1.0283521940912754,False,title:reasoning & abstract:approaches
+read,18,17,0.9444444444444444,1.0283521940912754,False,title:reasoning & abstract:complexity
+read,18,17,0.9444444444444444,1.0283521940912754,False,title:programming & abstract:domain
+read,18,17,0.9444444444444444,1.0283521940912754,False,title:logic & abstract:evaluation
+read,18,17,0.9444444444444444,1.0283521940912754,False,venue:iclp & abstract:formulas
+read,18,17,0.9444444444444444,1.0283521940912754,False,venue:kr & abstract:inspired
+read,18,17,0.9444444444444444,1.0283521940912754,False,title:programming & abstract:logical
+read,18,17,0.9444444444444444,1.0283521940912754,False,title:knowledge & abstract:propose
+read,18,17,0.9444444444444444,1.0283521940912754,False,title:programming & abstract:representation
+read,18,17,0.9444444444444444,1.0283521940912754,False,title:learning & title:machine
+read,18,17,0.9444444444444444,1.0283521940912754,False,title:planning & year:2019-2022
+read,85,67,0.788235294117647,1.0274714844062012,False,venue:kr & abstract:approaches
+read,338,244,0.7218934911242604,1.0272279209867137,False,abstract:different
+read,59,48,0.8135593220338984,1.0252379028647596,False,abstract:aim
+read,59,48,0.8135593220338984,1.0252379028647596,False,venue:iclp & abstract:data
+read,81,64,0.7901234567901234,1.025136493229083,False,abstract:require
+read,207,153,0.7391304347826086,1.025123038472266,False,abstract:probabilistic
+read,70,56,0.8,1.0243856610722684,False,venue:kr & abstract:method
+read,109,84,0.7706422018348624,1.0239484620937331,False,abstract:agents
+read,27,24,0.8888888888888888,1.0234414999265375,False,title:learning & abstract:propose
+read,55,45,0.8181818181818182,1.0233372089432955,False,title:approach
+read,55,45,0.8181818181818182,1.0233372089432955,False,title:logic & abstract:language
+read,193,143,0.7409326424870466,1.023067652837861,False,abstract:constraints
+read,51,42,0.8235294117647058,1.0215390316616484,False,year:2019-2022 & abstract:extensions
+read,51,42,0.8235294117647058,1.0215390316616484,False,venue:iclp & abstract:performance
+read,73,58,0.7945205479452054,1.02015780269496,False,venue:kr & abstract:time
+read,47,39,0.8297872340425532,1.0199267174602562,False,venue:kr & abstract:complete
+read,62,50,0.8064516129032258,1.0196352886729654,False,abstract:artificial
+read,31,27,0.8709677419354839,1.0194536618480565,False,abstract:llms
+read,31,27,0.8709677419354839,1.0194536618480565,False,abstract:medical
+read,31,27,0.8709677419354839,1.0194536618480565,False,venue:iclp & abstract:simple
+read,31,27,0.8709677419354839,1.0194536618480565,False,title:using & year:>=2023
+read,175,130,0.7428571428571429,1.0188824200701097,False,abstract:logical
+read,94,73,0.776595744680851,1.018692682629979,False,abstract:modeling
+read,43,36,0.8372093023255814,1.0186297796113912,False,title:logic & abstract:extension
+read,35,30,0.8571428571428571,1.0179368468630834,False,abstract:humans
+read,35,30,0.8571428571428571,1.0179368468630834,False,title:logic & abstract:algorithm
+read,35,30,0.8571428571428571,1.0179368468630834,False,year:2019-2022 & abstract:propositional
+read,39,33,0.8461538461538461,1.0178540616941099,False,title:logic & abstract:program
+read,39,33,0.8461538461538461,1.0178540616941099,False,year:>=2023 & abstract:real-world
+read,58,47,0.8103448275862069,1.0171867585071686,False,abstract:crucial
+read,964,663,0.6877593360995851,1.0160003795329149,False,abstract:paper
+read,83,65,0.7831325301204819,1.015941047275715,False,abstract:showing
+read,134,101,0.753731343283582,1.0148598659531742,False,abstract:task
+read,65,52,0.8,1.014744149032507,False,venue:iclp & abstract:constraints
+read,22,20,0.9090909090909091,1.0135078657367411,False,year:>=2023 & abstract:aspects
+read,22,20,0.9090909090909091,1.0135078657367411,False,year:2019-2022 & abstract:derived
+read,22,20,0.9090909090909091,1.0135078657367411,False,venue:kr & abstract:end
+read,22,20,0.9090909090909091,1.0135078657367411,False,title:programming & abstract:model
+read,22,20,0.9090909090909091,1.0135078657367411,False,title:learning & abstract:new
+read,22,20,0.9090909090909091,1.0135078657367411,False,title:logic & abstract:novel
+read,22,20,0.9090909090909091,1.0135078657367411,False,title:programming & abstract:provide
+read,22,20,0.9090909090909091,1.0135078657367411,False,title:logic & abstract:structure
+read,22,20,0.9090909090909091,1.0135078657367411,False,title:programming & abstract:time
+read,110,84,0.7636363636363637,1.0129578943496003,False,year:>=2023 & abstract:approaches
+read,50,41,0.82,1.0122742974111583,False,abstract:learn
+read,50,41,0.82,1.0122742974111583,False,abstract:processing
+read,46,38,0.8260869565217391,1.0099169249382551,False,title:language
+read,12,12,1.0,1.0093924079582632,False,author:katsumi inoue
+read,12,12,1.0,1.0093924079582632,False,year:2019-2022 & abstract:admit
+read,12,12,1.0,1.0093924079582632,False,author:francesco ricca & abstract:answer
+read,12,12,1.0,1.0093924079582632,False,year:2019-2022 & abstract:dataset
+read,12,12,1.0,1.0093924079582632,False,venue:lpnmr & abstract:declarative
+read,12,12,1.0,1.0093924079582632,False,title:programming & abstract:discuss
+read,12,12,1.0,1.0093924079582632,False,title:logic & abstract:enables
+read,12,12,1.0,1.0093924079582632,False,venue:iclp & abstract:first-order
+read,12,12,1.0,1.0093924079582632,False,title:programming & abstract:goal
+read,12,12,1.0,1.0093924079582632,False,title:probabilistic & abstract:knowledge
+read,12,12,1.0,1.0093924079582632,False,title:machine learning & abstract:machine
+read,12,12,1.0,1.0093924079582632,False,title:logic & abstract:neural
+read,12,12,1.0,1.0093924079582632,False,title:networks & abstract:novel
+read,12,12,1.0,1.0093924079582632,False,title:probabilistic & abstract:number
+read,12,12,1.0,1.0093924079582632,False,venue:lpnmr & abstract:process
+read,12,12,1.0,1.0093924079582632,False,title:using answer & abstract:programming
+read,12,12,1.0,1.0093924079582632,False,title:using & abstract:provide
+read,12,12,1.0,1.0093924079582632,False,title:logic & abstract:query
+read,12,12,1.0,1.0093924079582632,False,title:abstract argumentation & abstract:reasoning
+read,12,12,1.0,1.0093924079582632,False,title:knowledge & abstract:results
+read,12,12,1.0,1.0093924079582632,False,author:torsten schaub & abstract:set
+read,12,12,1.0,1.0093924079582632,False,year:>=2023 & abstract:statistical
+read,12,12,1.0,1.0093924079582632,False,title:logic & abstract:strong
+read,12,12,1.0,1.0093924079582632,False,title:learning & abstract:tasks
+read,12,12,1.0,1.0093924079582632,False,title:logic programming & abstract:terms
+read,12,12,1.0,1.0093924079582632,False,venue:iclp & abstract:test
+read,12,12,1.0,1.0093924079582632,False,title:probabilistic & abstract:theory
+read,12,12,1.0,1.0093924079582632,False,title:network & venue:cav
+read,57,46,0.8070175438596491,1.0088952796467399,False,venue:kr & abstract:form
+read,57,46,0.8070175438596491,1.0088952796467399,False,venue:iclp & abstract:given
+read,391,276,0.7058823529411765,1.008706349521865,False,abstract:propose
+read,42,35,0.8333333333333334,1.0077541885363321,False,abstract:involves
+read,42,35,0.8333333333333334,1.0077541885363321,False,venue:kr & abstract:languages
+read,430,302,0.7023255813953488,1.007632065600747,False,abstract:language
+read,85,66,0.7764705882352941,1.007266813393287,False,abstract:understanding
+read,26,23,0.8846153846153846,1.007150451617776,False,abstract:clingo
+read,26,23,0.8846153846153846,1.007150451617776,False,venue:kr & abstract:allowing
+read,26,23,0.8846153846153846,1.007150451617776,False,title:programming & abstract:new
+read,26,23,0.8846153846153846,1.007150451617776,False,title:learning & abstract:performance
+read,26,23,0.8846153846153846,1.007150451617776,False,title:programming & abstract:program
+read,26,23,0.8846153846153846,1.007150451617776,False,year:>=2023 & abstract:robust
+read,26,23,0.8846153846153846,1.007150451617776,False,title:learning & venue:iclp
+read,102,78,0.7647058823529411,1.0071009405465559,False,abstract:propositional
+read,78,61,0.782051282051282,1.0067540943274293,False,abstract:designed
+read,38,32,0.8421052631578947,1.0059622746806527,False,abstract:reinforcement
+read,38,32,0.8421052631578947,1.0059622746806527,False,title:logic & abstract:systems
+read,53,43,0.8113207547169812,1.005827174687234,False,venue:iclp & abstract:large
+read,17,16,0.9411764705882353,1.0057117371752973,False,abstract:asp-based
+read,17,16,0.9411764705882353,1.0057117371752973,False,year:2019-2022 & abstract:aims
+read,17,16,0.9411764705882353,1.0057117371752973,False,title:using & abstract:asp
+read,17,16,0.9411764705882353,1.0057117371752973,False,venue:kr & abstract:compilation
+read,17,16,0.9411764705882353,1.0057117371752973,False,title:programming & abstract:declarative
+read,17,16,0.9411764705882353,1.0057117371752973,False,venue:kr & abstract:determine
+read,17,16,0.9411764705882353,1.0057117371752973,False,venue:iclp & abstract:explain
+read,17,16,0.9411764705882353,1.0057117371752973,False,title:reasoning & abstract:formal
+read,17,16,0.9411764705882353,1.0057117371752973,False,year:>=2023 & abstract:includes
+read,17,16,0.9411764705882353,1.0057117371752973,False,venue:lpnmr & abstract:introduce
+read,17,16,0.9411764705882353,1.0057117371752973,False,venue:kr & abstract:lack
+read,17,16,0.9411764705882353,1.0057117371752973,False,title:argumentation & abstract:logic
+read,17,16,0.9411764705882353,1.0057117371752973,False,venue:kr & abstract:obtaining
+read,17,16,0.9411764705882353,1.0057117371752973,False,title:framework & abstract:reasoning
+read,17,16,0.9411764705882353,1.0057117371752973,False,title:logic & abstract:resulting
+read,17,16,0.9411764705882353,1.0057117371752973,False,venue:lpnmr & abstract:rules
+read,17,16,0.9411764705882353,1.0057117371752973,False,title:programs & abstract:rules
+read,17,16,0.9411764705882353,1.0057117371752973,False,title:programming & abstract:tasks
+read,30,26,0.8666666666666667,1.0049109400678546,False,venue:kr & abstract:able
+read,30,26,0.8666666666666667,1.0049109400678546,False,title:logic & abstract:data
+read,30,26,0.8666666666666667,1.0049109400678546,False,venue:iclp & abstract:formal
+read,30,26,0.8666666666666667,1.0049109400678546,False,venue:kr & abstract:program
+read,34,29,0.8529411764705882,1.004839559666003,False,title:knowledge & abstract:paper
+read,342,242,0.7076023391812866,1.0044544130226973,False,abstract:problems
+read,98,75,0.7653061224489796,1.003926579273844,False,abstract:formalism
+read,49,40,0.8163265306122449,1.0026928652527944,False,abstract:prolog
+read,111,84,0.7567567567567568,1.0022226908615681,False,abstract:inference
+read,163,120,0.7361963190184049,1.0021570155570292,False,abstract:research
+read,104,79,0.7596153846153846,1.0004839218561634,False,title:programs
+skip,58,58,1.0,2.4783561999855337,True,title:conference
+skip,56,56,1.0,2.469302314809138,True,title:proceedings
+skip,49,49,1.0,2.432487565794595,True,title:international conference
+skip,57,56,0.9824561403508771,2.392794380992606,True,title:international
+skip,39,39,1.0,2.3603035853775274,True,title:july
+skip,26,26,1.0,2.2003314341146294,True,title:cav
+skip,22,22,1.0,2.1218878357584847,True,title:workshop
+skip,19,19,1.0,2.0469905212227815,True,title:conference logic
+skip,18,18,1.0,2.0179711698257736,True,title:july proceedings
+skip,18,18,1.0,2.0179711698257736,True,title:proceedings international
+skip,18,18,1.0,2.0179711698257736,True,title:verification international
+skip,18,18,1.0,2.0179711698257736,False,title:computer & venue:cav
+skip,30,28,0.9333333333333333,1.9963571177853305,True,title:computer
+skip,17,17,1.0,1.9864962738004013,True,title:aided
+skip,17,17,1.0,1.9864962738004013,True,title:aided verification
+skip,17,17,1.0,1.9864962738004013,True,title:computer aided
+skip,17,17,1.0,1.9864962738004013,False,title:iclp
+skip,17,17,1.0,1.9864962738004013,False,title:computer & title:verification
+skip,16,16,1.0,1.9522403910727952,False,title:conference cav
+skip,16,16,1.0,1.9522403910727952,False,title:usa
+skip,16,16,1.0,1.9522403910727952,False,venue:cav & abstract:conference
+skip,15,15,1.0,1.9148179121734035,False,title:co-located
+skip,15,15,1.0,1.9148179121734035,False,title:september
+skip,14,14,1.0,1.8737684818185012,False,title:co-located international
+skip,14,14,1.0,1.8737684818185012,False,title:programming iclp
+skip,14,14,1.0,1.8737684818185012,False,year:2019-2022 & abstract:smart
+skip,19,18,0.9473684210526315,1.8486666170098947,True,abstract:conference
+skip,13,13,1.0,1.82853796584163,False,title:ieee
+skip,13,13,1.0,1.82853796584163,False,year:2019-2022 & abstract:contract
+skip,12,12,1.0,1.7784532902121781,False,title:lics
+skip,12,12,1.0,1.7784532902121781,False,title:symposium
+skip,11,11,1.0,1.7226887198472232,False,title:computer & abstract:cav
+skip,11,11,1.0,1.7226887198472232,False,title:verification & abstract:presented
+skip,11,11,1.0,1.7226887198472232,False,title:computer & abstract:set
+skip,11,11,1.0,1.7226887198472232,False,title:computer & abstract:systems
+skip,11,11,1.0,1.7226887198472232,False,title:logic & title:science
+skip,15,14,0.9333333333333333,1.6812594188661865,False,year:2019-2022 & abstract:constructions
+skip,15,14,0.9333333333333333,1.6812594188661865,False,year:2019-2022 & abstract:contracts
+skip,10,10,1.0,1.6602199752537916,False,abstract:reviewed
+skip,10,10,1.0,1.6602199752537916,False,title:acm
+skip,10,10,1.0,1.6602199752537916,False,title:acm ieee
+skip,10,10,1.0,1.6602199752537916,False,title:annual
+skip,10,10,1.0,1.6602199752537916,False,title:annual acm
+skip,10,10,1.0,1.6602199752537916,False,title:ieee symposium
+skip,10,10,1.0,1.6602199752537916,False,title:logic computer
+skip,10,10,1.0,1.6602199752537916,False,title:symposium logic
+skip,10,10,1.0,1.6602199752537916,False,title:virtual
+skip,10,10,1.0,1.6602199752537916,False,title:computer & abstract:access
+skip,10,10,1.0,1.6602199752537916,False,title:verification & abstract:conference
+skip,10,10,1.0,1.6602199752537916,False,title:computer & abstract:conference
+skip,10,10,1.0,1.6602199752537916,False,title:computer & abstract:constitutes
+skip,10,10,1.0,1.6602199752537916,False,venue:cav & abstract:held
+skip,10,10,1.0,1.6602199752537916,False,title:verification & abstract:international
+skip,10,10,1.0,1.6602199752537916,False,title:computer & abstract:international
+skip,10,10,1.0,1.6602199752537916,False,title:verification & abstract:july
+skip,10,10,1.0,1.6602199752537916,False,title:computer & abstract:july
+skip,10,10,1.0,1.6602199752537916,False,title:computer & abstract:open
+skip,10,10,1.0,1.6602199752537916,False,title:computer & abstract:papers
+skip,10,10,1.0,1.6602199752537916,False,title:computer & abstract:presented
+skip,10,10,1.0,1.6602199752537916,False,title:verification & abstract:proceedings
+skip,10,10,1.0,1.6602199752537916,False,title:computer & abstract:proceedings
+skip,10,10,1.0,1.6602199752537916,False,title:computer science & title:logic
+skip,10,10,1.0,1.6602199752537916,False,title:principles & venue:kr
+skip,22,19,0.8636363636363636,1.6403562301455887,False,year:>=2023 & abstract:quantum
+skip,13,12,0.9230769230769231,1.5723456066800716,False,venue:cav & abstract:international
+skip,42,32,0.7619047619047619,1.5600350170680055,True,abstract:quantum
+skip,12,11,0.9166666666666666,1.509275568448254,False,title:verification & abstract:cav
+skip,12,11,0.9166666666666666,1.509275568448254,False,venue:cav & abstract:constitutes
+skip,12,11,0.9166666666666666,1.509275568448254,False,title:type theory & abstract:homotopy
+skip,12,11,0.9166666666666666,1.509275568448254,False,title:theory & abstract:homotopy
+skip,12,11,0.9166666666666666,1.509275568448254,False,venue:cav & abstract:july
+skip,12,11,0.9166666666666666,1.509275568448254,False,venue:cav & abstract:proceedings
+skip,24,19,0.7916666666666666,1.4616099419473894,True,venue:cav & abstract:procedures
+skip,21,17,0.8095238095238095,1.4608543786625765,True,venue:cav & abstract:concurrency
+skip,11,10,0.9090909090909091,1.439200709583264,False,title:computer science
+skip,11,10,0.9090909090909091,1.439200709583264,False,title:verification & abstract:constitutes
+skip,11,10,0.9090909090909091,1.439200709583264,False,venue:cav & abstract:papers
+skip,11,10,0.9090909090909091,1.439200709583264,False,venue:cav & abstract:selected
+skip,11,10,0.9090909090909091,1.439200709583264,False,title:science & venue:lics
+skip,26,20,0.7692307692307693,1.427284427470658,False,title:quantum
+skip,14,12,0.8571428571428571,1.416932366124943,False,title:verification & abstract:access
+skip,20,16,0.8,1.414312022735477,False,abstract:cav
+skip,17,14,0.8235294117647058,1.411947081779413,False,abstract:proceedings
+skip,17,14,0.8235294117647058,1.411947081779413,True,title:verification & abstract:security
+skip,17,14,0.8235294117647058,1.411947081779413,False,title:quantum & venue:lics
+skip,19,15,0.7894736842105263,1.364401506753755,True,venue:lics & abstract:central
+skip,27,20,0.7407407407407407,1.3613154786503816,False,abstract:homotopy
+skip,10,9,0.9,1.3609052525901895,False,title:homotopy
+skip,10,9,0.9,1.3609052525901895,False,title:verification & abstract:aided
+skip,10,9,0.9,1.3609052525901895,False,title:verification & abstract:carefully
+skip,10,9,0.9,1.3609052525901895,False,title:verification & abstract:concurrency
+skip,16,13,0.8125,1.3548728897107014,False,title:verification & abstract:open
+skip,13,11,0.8461538461538461,1.3506078089260534,False,abstract:july
+skip,13,11,0.8461538461538461,1.3506078089260534,False,title:science
+skip,13,11,0.8461538461538461,1.3506078089260534,False,venue:cav & abstract:carefully
+skip,13,11,0.8461538461538461,1.3506078089260534,False,year:2019-2022 & abstract:dimension
+skip,13,11,0.8461538461538461,1.3506078089260534,False,title:type & abstract:homotopy
+skip,132,79,0.5984848484848485,1.3434462469916102,True,venue:lics & abstract:result
+skip,34,24,0.7058823529411765,1.3397734944376798,True,abstract:concurrency
+skip,29,21,0.7241379310344828,1.3397143819204795,True,venue:lics & abstract:characterization
+skip,21,16,0.7619047619047619,1.3285927974396343,False,venue:cav & abstract:blockchain
+skip,21,16,0.7619047619047619,1.3285927974396343,True,venue:cav & abstract:contract
+skip,38,26,0.6842105263157895,1.3133407106747588,True,abstract:protocol
+skip,18,14,0.7777777777777778,1.3107604575324983,False,year:2019-2022 & abstract:blockchain
+skip,20,15,0.75,1.2781900810972315,False,venue:cav & abstract:cost
+skip,20,15,0.75,1.2781900810972315,False,venue:lics & abstract:technical
+skip,12,10,0.8333333333333334,1.2775561027446511,False,abstract:lics
+skip,12,10,0.8333333333333334,1.2775561027446511,False,title:communications
+skip,12,10,0.8333333333333334,1.2775561027446511,False,title:principles
+skip,12,10,0.8333333333333334,1.2775561027446511,False,venue:cav & abstract:aided
+skip,12,10,0.8333333333333334,1.2775561027446511,False,title:verification & abstract:computer
+skip,12,10,0.8333333333333334,1.2775561027446511,False,venue:cav & abstract:effects
+skip,50,32,0.64,1.2662738132665747,False,venue:cav & abstract:automata
+skip,94,55,0.5851063829787234,1.2507321169369274,True,venue:lics & abstract:known
+skip,75,45,0.6,1.2482775419402494,False,abstract:security
+skip,40,26,0.65,1.2358863251301742,False,venue:cav & abstract:concurrent
+skip,24,17,0.7083333333333334,1.2343168291853255,False,venue:cav & abstract:contracts
+skip,24,17,0.7083333333333334,1.2343168291853255,False,venue:cav & abstract:underlying
+skip,80,47,0.5875,1.227364577245979,True,venue:lics & abstract:main
+skip,14,11,0.7857142857142857,1.2253828142200762,False,year:2019-2022 & abstract:assistant
+skip,14,11,0.7857142857142857,1.2253828142200762,False,venue:lics & abstract:minimal
+skip,14,11,0.7857142857142857,1.2253828142200762,False,year:<=2018 & abstract:parity
+skip,19,14,0.7368421052631579,1.224250717224523,False,venue:cav & abstract:architecture
+skip,19,14,0.7368421052631579,1.224250717224523,False,venue:cav & abstract:defined
+skip,46,29,0.6304347826086957,1.2202635712606742,False,year:<=2018 & abstract:including
+skip,132,73,0.553030303030303,1.2199036577740434,True,abstract:automata
+skip,11,9,0.8181818181818182,1.1967486869086774,False,abstract:pages
+skip,11,9,0.8181818181818182,1.1967486869086774,False,venue:cav & abstract:characteristics
+skip,11,9,0.8181818181818182,1.1967486869086774,False,title:ltl & abstract:linear
+skip,11,9,0.8181818181818182,1.1967486869086774,False,venue:lics & abstract:major
+skip,11,9,0.8181818181818182,1.1967486869086774,False,title:ltl & venue:cav
+skip,11,9,0.8181818181818182,1.1967486869086774,False,title:representation reasoning & venue:kr
+skip,45,28,0.6222222222222222,1.193149301327967,False,venue:lics & abstract:game
+skip,16,12,0.75,1.1905858044665092,False,title:problem & venue:lics
+skip,51,31,0.6078431372549019,1.185683566011395,True,venue:cav & abstract:semantics
+skip,157,83,0.5286624203821656,1.179253734521665,False,venue:cav & abstract:tool
+skip,174,91,0.5229885057471264,1.1777006886298422,False,venue:cav & year:<=2018
+skip,604,288,0.4768211920529801,1.1738262690208687,True,venue:lics
+skip,18,13,0.7222222222222222,1.1664173462406513,False,abstract:channel
+skip,18,13,0.7222222222222222,1.1664173462406513,False,venue:cav & abstract:developing
+skip,124,66,0.532258064516129,1.1548972919633655,False,venue:lics & abstract:given
+skip,31,20,0.6451612903225806,1.151814765922803,False,venue:cav & abstract:open
+skip,13,10,0.7692307692307693,1.1516159128192525,False,abstract:aided
+skip,13,10,0.7692307692307693,1.1516159128192525,False,year:>=2023 & abstract:categories
+skip,13,10,0.7692307692307693,1.1516159128192525,False,year:>=2023 & abstract:communication
+skip,13,10,0.7692307692307693,1.1516159128192525,False,year:<=2018 & abstract:hardware
+skip,13,10,0.7692307692307693,1.1516159128192525,False,venue:cav & abstract:platform
+skip,93,51,0.5483870967741935,1.1508705696054828,False,year:<=2018 & abstract:result
+skip,20,14,0.7,1.1491733823002896,False,title:ltl
+skip,20,14,0.7,1.1491733823002896,False,title:smt & venue:cav
+skip,33,21,0.6363636363636364,1.1472551385946204,False,venue:lics & abstract:respect
+skip,83,46,0.5542168674698795,1.1459228358904219,False,venue:lics & abstract:work
+skip,35,22,0.6285714285714286,1.1436961972061175,False,year:>=2023 & abstract:game
+skip,73,41,0.5616438356164384,1.1411764936686821,False,abstract:concurrent
+skip,22,15,0.6818181818181818,1.136653011549256,False,abstract:cryptographic
+skip,59,34,0.576271186440678,1.1358347551752985,False,abstract:characterization
+skip,51,30,0.5882352941176471,1.1345191422830139,False,venue:cav & abstract:software
+skip,24,16,0.6666666666666666,1.127469875060316,False,abstract:blockchain
+skip,24,16,0.6666666666666666,1.127469875060316,False,abstract:contract
+skip,24,16,0.6666666666666666,1.127469875060316,False,venue:cav & abstract:smart
+skip,657,300,0.45662100456621,1.124767984025759,True,venue:cav
+skip,15,11,0.7333333333333333,1.1230564296165673,False,venue:cav & abstract:build
+skip,15,11,0.7333333333333333,1.1230564296165673,False,venue:cav & abstract:performed
+skip,15,11,0.7333333333333333,1.1230564296165673,False,venue:lics & abstract:reason
+skip,15,11,0.7333333333333333,1.1230564296165673,False,venue:lics & abstract:useful
+skip,26,17,0.6538461538461539,1.1207104365125442,False,abstract:parity
+skip,28,18,0.6428571428571429,1.1157506849132433,False,abstract:contracts
+skip,28,18,0.6428571428571429,1.1157506849132433,False,title:problem
+skip,28,18,0.6428571428571429,1.1157506849132433,False,year:>=2023 & abstract:software
+skip,28,18,0.6428571428571429,1.1157506849132433,False,venue:cav & abstract:static
+skip,124,64,0.5161290322580645,1.1121515452776112,False,venue:cav & abstract:checking
+skip,96,51,0.53125,1.1111878854530415,False,venue:cav & abstract:tools
+skip,79,43,0.5443037974683544,1.1108162087497557,False,abstract:game
+skip,50,29,0.58,1.108695827789678,False,abstract:categories
+skip,34,21,0.6176470588235294,1.1078536113820443,False,venue:lics & abstract:conditions
+skip,10,8,0.8,1.1069603468481835,False,abstract:channels
+skip,10,8,0.8,1.1069603468481835,False,abstract:diagrammatic
+skip,10,8,0.8,1.1069603468481835,False,abstract:worst
+skip,10,8,0.8,1.1069603468481835,False,venue:lics & abstract:allowed
+skip,10,8,0.8,1.1069603468481835,False,year:>=2023 & abstract:consequently
+skip,10,8,0.8,1.1069603468481835,False,venue:kr & abstract:cryptographic
+skip,10,8,0.8,1.1069603468481835,False,venue:lics & abstract:exhibit
+skip,10,8,0.8,1.1069603468481835,False,title:type & abstract:higher
+skip,10,8,0.8,1.1069603468481835,False,year:>=2023 & abstract:homotopy
+skip,10,8,0.8,1.1069603468481835,False,title:analysis & abstract:method
+skip,10,8,0.8,1.1069603468481835,False,title:smt & abstract:present
+skip,10,8,0.8,1.1069603468481835,False,year:<=2018 & abstract:protocol
+skip,10,8,0.8,1.1069603468481835,False,venue:lics & abstract:running
+skip,10,8,0.8,1.1069603468481835,False,title:ltl & abstract:temporal
+skip,10,8,0.8,1.1069603468481835,False,venue:lics & abstract:unary
+skip,10,8,0.8,1.1069603468481835,False,title:abstraction & venue:cav
+skip,10,8,0.8,1.1069603468481835,False,title:ltl & year:>=2023
+skip,36,22,0.6111111111111112,1.106747248130685,False,abstract:assistant
+skip,36,22,0.6111111111111112,1.106747248130685,False,abstract:constructions
+skip,17,12,0.7058823529411765,1.1042915089141545,False,venue:cav & abstract:built
+skip,17,12,0.7058823529411765,1.1042915089141545,False,venue:lics & abstract:parity
+skip,19,13,0.6842105263157895,1.0917172067187157,False,venue:cav & abstract:competition
+skip,19,13,0.6842105263157895,1.0917172067187157,False,year:2019-2022 & abstract:connected
+skip,19,13,0.6842105263157895,1.0917172067187157,False,venue:lics & abstract:proposed
+skip,19,13,0.6842105263157895,1.0917172067187157,False,venue:cav & abstract:timed
+skip,19,13,0.6842105263157895,1.0917172067187157,False,title:calculus & venue:lics
+skip,102,53,0.5196078431372549,1.0907444908655437,False,venue:cav & abstract:logic
+skip,51,29,0.5686274509803921,1.084019919891359,False,venue:lics & abstract:including
+skip,21,14,0.6666666666666666,1.0832489440519293,False,abstract:call-by-value
+skip,21,14,0.6666666666666666,1.0832489440519293,False,abstract:iterative
+skip,21,14,0.6666666666666666,1.0832489440519293,False,venue:cav & abstract:computer
+skip,21,14,0.6666666666666666,1.0832489440519293,False,venue:lics & abstract:condition
+skip,83,44,0.5301204819277109,1.082878607940674,False,abstract:implementations
+skip,49,28,0.5714285714285714,1.0820848946479598,False,venue:cav & abstract:important
+skip,112,57,0.5089285714285714,1.077681674439417,False,venue:cav & abstract:programs
+skip,41,24,0.5853658536585366,1.0749716829756666,False,venue:cav & abstract:computing
+skip,25,16,0.64,1.0739557588425117,False,abstract:international
+skip,27,17,0.6296296296296297,1.0717495859913397,False,venue:lics & abstract:solving
+skip,35,21,0.6,1.0711684321775372,False,venue:cav & abstract:ltl
+skip,12,9,0.75,1.070757172093142,False,abstract:cryptography
+skip,12,9,0.75,1.070757172093142,False,abstract:delay
+skip,12,9,0.75,1.070757172093142,False,abstract:expansion
+skip,12,9,0.75,1.070757172093142,False,abstract:restricting
+skip,12,9,0.75,1.070757172093142,False,title:model checker
+skip,12,9,0.75,1.070757172093142,False,title:representation reasoning
+skip,12,9,0.75,1.070757172093142,False,venue:cav & abstract:exploration
+skip,12,9,0.75,1.070757172093142,False,venue:lics & abstract:length
+skip,12,9,0.75,1.070757172093142,False,venue:lics & abstract:making
+skip,12,9,0.75,1.070757172093142,False,title:ltl & abstract:problem
+skip,12,9,0.75,1.070757172093142,False,title:semantics & abstract:results
+skip,12,9,0.75,1.070757172093142,False,title:ltl & abstract:synthesis
+skip,12,9,0.75,1.070757172093142,False,title:checker & title:model
+skip,12,9,0.75,1.070757172093142,False,title:knowledge representation & title:reasoning
+skip,12,9,0.75,1.070757172093142,False,title:reasoning & title:representation
+skip,12,9,0.75,1.070757172093142,False,title:time & venue:lics
+skip,29,18,0.6206896551724138,1.0706032778878452,False,venue:lics & abstract:higher
+skip,92,47,0.5108695652173914,1.0508474315821965,False,year:<=2018 & abstract:analysis
+skip,72,38,0.5277777777777778,1.0506080211061015,False,abstract:ltl
+skip,14,10,0.7142857142857143,1.0497932557441625,False,abstract:counterpart
+skip,14,10,0.7142857142857143,1.0497932557441625,False,abstract:inside
+skip,14,10,0.7142857142857143,1.0497932557441625,False,title:weak
+skip,14,10,0.7142857142857143,1.0497932557441625,False,venue:cav & abstract:consistency
+skip,14,10,0.7142857142857143,1.0497932557441625,False,venue:lics & abstract:dimension
+skip,14,10,0.7142857142857143,1.0497932557441625,False,venue:cav & abstract:effort
+skip,14,10,0.7142857142857143,1.0497932557441625,False,title:automata & abstract:given
+skip,14,10,0.7142857142857143,1.0497932557441625,False,title:languages & venue:lics
+skip,14,10,0.7142857142857143,1.0497932557441625,False,title:games & year:<=2018
+skip,40,23,0.575,1.042759194648104,False,venue:lics & abstract:boolean
+skip,102,51,0.5,1.0396509364309174,False,year:<=2018 & abstract:algorithm
+skip,16,11,0.6875,1.0374314529699196,False,abstract:held
+skip,16,11,0.6875,1.0374314529699196,False,venue:lics & abstract:combinatorial
+skip,16,11,0.6875,1.0374314529699196,False,venue:cav & abstract:compiler
+skip,16,11,0.6875,1.0374314529699196,False,venue:lics & abstract:implementation
+skip,16,11,0.6875,1.0374314529699196,False,year:<=2018 & abstract:loop
+skip,16,11,0.6875,1.0374314529699196,False,title:games & abstract:results
+skip,16,11,0.6875,1.0374314529699196,False,venue:cav & abstract:written
+skip,36,21,0.5833333333333334,1.0369159514166946,False,abstract:scheme
+skip,36,21,0.5833333333333334,1.0369159514166946,False,venue:lics & abstract:upper
+skip,64,34,0.53125,1.0366385245463248,False,venue:lics & abstract:open
+skip,128,62,0.484375,1.0334865794399566,False,year:<=2018 & abstract:results
+skip,32,19,0.59375,1.0314953333642185,False,venue:cav & abstract:define
+skip,32,19,0.59375,1.0314953333642185,False,venue:cav & abstract:presents
+skip,49,27,0.5510204081632653,1.030328573774655,False,abstract:procedures
+skip,18,12,0.6666666666666666,1.0302820609345273,False,abstract:carefully
+skip,18,12,0.6666666666666666,1.0302820609345273,False,abstract:identity
+skip,18,12,0.6666666666666666,1.0302820609345273,False,venue:cav & abstract:feature
+skip,226,103,0.4557522123893805,1.0298880049567192,False,abstract:known
+skip,30,18,0.6,1.0291005710871897,False,abstract:real-time
+skip,30,18,0.6,1.0291005710871897,False,venue:cav & abstract:extend
+skip,30,18,0.6,1.0291005710871897,False,year:>=2023 & abstract:ltl
+skip,30,18,0.6,1.0291005710871897,False,year:<=2018 & abstract:reachability
+skip,30,18,0.6,1.0291005710871897,False,venue:lics & abstract:strictly
+skip,28,17,0.6071428571428571,1.027049173332478,False,year:2019-2022 & abstract:verified
+skip,20,13,0.65,1.0264503692960474,False,abstract:compatible
+skip,20,13,0.65,1.0264503692960474,False,venue:lics & abstract:closure
+skip,20,13,0.65,1.0264503692960474,False,venue:cav & abstract:cyber-physical
+skip,20,13,0.65,1.0264503692960474,False,venue:cav & abstract:presented
+skip,26,16,0.6153846153846154,1.0254911572776817,False,year:2019-2022 & abstract:code
+skip,26,16,0.6153846153846154,1.0254911572776817,False,venue:lics & abstract:following
+skip,22,14,0.6363636363636364,1.0248059024717688,False,title:smt
+skip,22,14,0.6363636363636364,1.0248059024717688,False,venue:lics & abstract:axioms
+skip,22,14,0.6363636363636364,1.0248059024717688,False,venue:lics & abstract:connection
+skip,22,14,0.6363636363636364,1.0248059024717688,False,title:model & abstract:properties
+skip,22,14,0.6363636363636364,1.0248059024717688,False,venue:lics & abstract:required
+skip,22,14,0.6363636363636364,1.0248059024717688,False,title:formal & year:2019-2022
+skip,24,15,0.625,1.0246400391465906,False,venue:cav & abstract:access
+skip,24,15,0.625,1.0246400391465906,False,venue:cav & abstract:refinement
+skip,24,15,0.625,1.0246400391465906,False,venue:cav & abstract:useful
+skip,85,43,0.5058823529411764,1.0244322810630637,False,year:2019-2022 & abstract:known
+skip,139,66,0.4748201438848921,1.0201588068508924,False,abstract:open
+skip,43,24,0.5581395348837209,1.0181014916784021,False,abstract:communication
+skip,43,24,0.5581395348837209,1.0181014916784021,False,venue:cav & abstract:bounded
+skip,43,24,0.5581395348837209,1.0181014916784021,False,venue:lics & abstract:states
+skip,61,32,0.5245901639344263,1.0101268671748471,False,venue:cav & abstract:correctness
+skip,295,129,0.43728813559322033,1.0083152016961106,False,abstract:verification
+skip,50,27,0.54,1.0071288623612709,False,year:<=2018 & abstract:tools
+skip,68,35,0.5147058823529411,1.0063532601182572,False,venue:cav & abstract:efficient
+skip,37,21,0.5675675675675675,1.0048525569288769,False,venue:cav & abstract:hybrid
+skip,75,38,0.5066666666666667,1.0041834345345029,False,abstract:software
